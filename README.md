@@ -2,7 +2,7 @@
 
 Curadoria de **Fernanda Haltenburg**, pela marca **SETia** (saúde que aponta para o futuro).
 
-Página com cursos, eventos, pós-graduação, hackathons, bolsas e chamadas para profissionais de saúde que atuam em tecnologia e dados, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima.
+Página com cursos, eventos, pós-graduação, hackathons, bolsas e chamadas em saúde pública, com destaque para tecnologia e dados, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. Uma aba própria reúne as oportunidades em Saúde Única (endereço terminado em `#saude-unica`). Há itens para todos os níveis de formação; quando há exigência de titulação ou perfil, a observação começa com "Requisito".
 
 Página publicada: https://fehaltenburg1.github.io/radar_oportunidades/
 
