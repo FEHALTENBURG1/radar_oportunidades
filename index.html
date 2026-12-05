@@ -51,8 +51,12 @@ button,select,input{font:inherit;font-size:16px}
 .brand img{height:60px;width:auto;flex:none;margin-left:-6px}
 .cur{font-size:13px;color:#9fc3df;border-left:1px solid #2b4d70;padding-left:16px;line-height:1.3}
 .cur b{display:block;font-size:17px;font-weight:600;color:#fff}
-@media(max-width:600px){.seg{display:flex}.seg button{flex:1;padding:0 6px;font-size:14px;white-space:nowrap}.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
+@media(max-width:600px){.seg{display:flex}.tab{flex:1;justify-content:center;padding:0 6px}.seg button{flex:1;padding:0 6px;font-size:14px;white-space:nowrap}.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
 :root{--gold:#d4a843}
+.tabs{display:flex;gap:4px;margin-bottom:16px;border-bottom:1px solid #2b4d70}
+.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tab[aria-current=page]{color:#fff;border-color:var(--sun);font-weight:600}
+.seg[hidden]{display:none!important}
 .seg{display:inline-flex;border:1px solid #2b4d70;border-radius:24px;padding:3px;margin-bottom:22px}
 .seg button{min-height:44px;padding:0 18px;border:0;border-radius:21px;background:transparent;color:#cfe6f7;cursor:pointer;font-size:16px}
 .seg button[aria-pressed=true]{background:var(--sky);color:var(--sea);font-weight:600}
@@ -65,9 +69,10 @@ button,select,input{font:inherit;font-size:16px}
         <img src="assets/SETia_logo_fundo_escuro.svg" width="182" height="60" alt="SETia, saúde que aponta para o futuro">
         <span class="cur">Curadoria<b>Fernanda Haltenburg</b></span>
       </a>
+      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="geral" aria-current="page">Radar geral</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a></nav>
       <div class="seg" role="group" aria-label="Região"><button data-r="df" aria-pressed="true">Brasília</button><button data-r="rj" aria-pressed="false">Rio de Janeiro</button><button data-r="sp" aria-pressed="false">São Paulo</button></div>
-      <h1>Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
-      <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
+      <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
+      <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
       <ul class="kpis">
         <li><b id="k1">–</b><span>oportunidades no radar</span></li>
         <li><b id="k2">–</b><span>prazos nos próximos 30 dias</span></li>
@@ -144,6 +149,10 @@ select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 
 .notes h2{font-size:26px;color:var(--ink);margin-bottom:12px}
 .notes ul{padding-left:20px;max-width:80ch}
 .notes li{margin-bottom:6px}
+.cafe{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--ink)}
+.cafe p{margin:0;flex:1 1 260px}
+.cafe code{font-size:14px;overflow-wrap:anywhere;background:light-dark(#f1f5f9,#132b45);padding:2px 6px;border-radius:6px}
+.cafe button{min-height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--sea);color:#fff;font-weight:600;cursor:pointer}
 .sign img{vertical-align:middle;margin-right:10px;border-radius:6px}
 .sign{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink)}
 .sign b span{color:#b8892a}
@@ -153,6 +162,7 @@ select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 
     <h2>Método, limitações e vieses</h2>
     <div id="nota"></div>
     <p class="sign"><img src="assets/SETia_icone_arredondado.svg" width="28" height="28" alt="">Radar de oportunidades com curadoria de <b>Fernanda Haltenburg</b> · <b>SET<span>ia</span></b>, saúde que aponta para o futuro · <a href="https://github.com/FEHALTENBURG1/radar_oportunidades" target="_blank" rel="noopener">github.com/FEHALTENBURG1</a></p>
+    <div class="cafe"><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
   </div>
 </footer>
 
@@ -172,11 +182,21 @@ const fmt=s=>{const d=pd(s);return d?d.toLocaleDateString('pt-BR',{day:'2-digit'
 let TODOS=[],ITENS=[],st={q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:true,reg:'df'};
 const REG={df:{local:'Brasília/DF',nome:'Brasília',txt:'Brasília'},rj:{local:'Rio de Janeiro/RJ',nome:'Rio de Janeiro',txt:'Município e estado do Rio de Janeiro'},sp:{local:'São Paulo/SP',nome:'São Paulo',txt:'Estado de São Paulo'}};
 const LOCAIS=Object.values(REG).map(r=>r.local);
+const H1G='Radar de cursos, eventos e chamadas em saúde, dados e inteligência';
+function marcaAba(t){st.aba=t;document.querySelectorAll('.tab').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelector('.seg').hidden=t==='su'}
+function abaSU(){
+  marcaAba('su');ITENS=TODOS.filter(i=>(i.areas||[]).includes('Saúde Única'));
+  document.getElementById('h1').textContent='Oportunidades em Saúde Única';
+  document.getElementById('lede').textContent='Zoonoses, interface humano-animal-ambiente, resistência antimicrobiana, vigilância de patógenos, vetores e saúde ambiental. Brasília, Rio de Janeiro, São Paulo, Brasil, América Latina, países lusófonos e internacional.';
+  st.abr='';popula();kpis();tudo();
+}
+function rota(){const h=location.hash;if(h==='#saude-unica')abaSU();else regiao(h==='#rio'?'rj':h==='#sp'?'sp':'df')}
 function regiao(r){
-  st.reg=REG[r]?r:'df';const R=REG[st.reg];
+  marcaAba('geral');document.getElementById('h1').textContent=H1G;
+  st.reg=REG[r]?r:'df';const R=REG[st.reg];document.querySelector('.tab[data-t=geral]').setAttribute('href',{df:'#brasilia',rj:'#rio',sp:'#sp'}[st.reg]);
   ITENS=TODOS.filter(i=>!LOCAIS.includes(i.abrangencia)||i.abrangencia===R.local);
   document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===st.reg));
-  document.getElementById('lede').textContent=`Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. ${R.txt}, Brasil, América Latina, países lusófonos e internacional.`;
+  document.getElementById('lede').textContent=`Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. ${R.txt}, Brasil, América Latina, países lusófonos e internacional.`;
   st.abr='';popula();kpis();tudo();
 }
 const chave=i=>i.prazo||i.data_inicio;
@@ -241,7 +261,7 @@ function radar(){
 function popula(){
   const uniq=f=>[...new Set(ITENS.flatMap(f))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'pt'));
   const add=(id,vals)=>{const el=document.getElementById(id);el.innerHTML=el.options[0].outerHTML+vals.map(v=>`<option>${esc(v)}</option>`).join('')};
-  add('fArea',uniq(i=>i.areas||[]));add('fAbr',[REG[st.reg].local,'Brasil','América Latina e lusófonos','Internacional'].filter(v=>ITENS.some(i=>i.abrangencia===v)));
+  add('fArea',uniq(i=>i.areas||[]));add('fAbr',(st.aba==='su'?[...LOCAIS]:[REG[st.reg].local]).concat(['Brasil','América Latina e lusófonos','Internacional']).filter(v=>ITENS.some(i=>i.abrangencia===v)));
   add('fMod',uniq(i=>[i.mb]));add('fCusto',uniq(i=>[i.custo]));
   document.getElementById('tipos').innerHTML=['',...TIPOS.map(t=>t.k)].map(k=>`<button class="chip" data-t="${esc(k)}" aria-pressed="${st.tipo===k}">${k?esc(TIPOS.find(t=>t.k===k).lab):'Todos os tipos'}</button>`).join('');
   document.getElementById('leg').innerHTML=TIPOS.map(t=>`<span><i style="background:${t.c}"></i>${esc(t.lab)}</span>`).join('')+'<span>Centro = prazo mais próximo</span>';
@@ -261,14 +281,18 @@ document.getElementById('tipos').addEventListener('click',e=>{const b=e.target.c
 document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
   document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const h={df:'#brasilia',rj:'#rio',sp:'#sp'}[b.dataset.r];if(location.hash!==h)location.hash=h;else regiao(b.dataset.r)});
-addEventListener('hashchange',()=>{if(TODOS.length)regiao(location.hash==='#rio'?'rj':location.hash==='#sp'?'sp':'df')});
+addEventListener('hashchange',()=>{if(TODOS.length)rota()});
+document.getElementById('copiaPix').addEventListener('click',e=>{const bt=e.currentTarget,k=document.getElementById('pix').textContent;
+  const ok=()=>{bt.textContent='Chave copiada';setTimeout(()=>bt.textContent='Copiar chave Pix',2500)};
+  const manual=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('pix'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);bt.textContent='Selecionada: copie com Ctrl+C'};
+  try{navigator.clipboard.writeText(k).then(ok,manual)}catch(_){manual()}});
 const ro=new ResizeObserver(radar);ro.observe(document.getElementById('radar'));
 fetch('radar.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(D=>{
   const modb=m=>{m=String(m||'');return /^h[íi]brido|presencial e online/i.test(m)?'Híbrido':/^online/i.test(m)?'Online':/^presencial/i.test(m)?'Presencial':'A confirmar'};
   TODOS=(D.itens||[]).map((i,n)=>({...i,id:'i'+n,g:grupo(i.tipo),mb:modb(i.modalidade)}));
   document.getElementById('meta').textContent=`Período: ${fmt(D.periodo_inicio)} a ${fmt(D.periodo_fim)} · Atualizado em ${fmt(D.atualizado_em)} · Busca diária automática com conferência em fontes oficiais`;
   document.getElementById('nota').innerHTML=(D.notas||[]).length?'<ul>'+D.notas.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>':'';
-  regiao(location.hash==='#rio'?'rj':location.hash==='#sp'?'sp':'df');
+  rota();
 }).catch(err=>{document.getElementById('meta').textContent='Não foi possível carregar os dados ('+err.message+').'});
 }
 </script>
