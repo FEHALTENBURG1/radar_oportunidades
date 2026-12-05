@@ -1,5 +1,7 @@
 # Radar de oportunidades
 
+Curadoria de **Fernanda Haltenburg**, pela marca **SETia** (saúde que aponta para o futuro).
+
 Página com cursos, eventos, pós-graduação, hackathons, bolsas e chamadas para profissionais de saúde que atuam em tecnologia e dados, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima.
 
 Página publicada: https://fehaltenburg1.github.io/radar_oportunidades/
