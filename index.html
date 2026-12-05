@@ -51,7 +51,7 @@ button,select,input{font:inherit;font-size:16px}
 .brand img{height:60px;width:auto;flex:none;margin-left:-6px}
 .cur{font-size:13px;color:#9fc3df;border-left:1px solid #2b4d70;padding-left:16px;line-height:1.3}
 .cur b{display:block;font-size:17px;font-weight:600;color:#fff}
-@media(max-width:600px){.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
+@media(max-width:600px){.seg{display:flex}.seg button{flex:1;padding:0 6px;font-size:14px;white-space:nowrap}.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
 :root{--gold:#d4a843}
 .seg{display:inline-flex;border:1px solid #2b4d70;border-radius:24px;padding:3px;margin-bottom:22px}
 .seg button{min-height:44px;padding:0 18px;border:0;border-radius:21px;background:transparent;color:#cfe6f7;cursor:pointer;font-size:16px}
@@ -65,7 +65,7 @@ button,select,input{font:inherit;font-size:16px}
         <img src="assets/SETia_logo_fundo_escuro.svg" width="182" height="60" alt="SETia, saúde que aponta para o futuro">
         <span class="cur">Curadoria<b>Fernanda Haltenburg</b></span>
       </a>
-      <div class="seg" role="group" aria-label="Região"><button data-r="df" aria-pressed="true">Brasília</button><button data-r="rj" aria-pressed="false">Rio de Janeiro</button></div>
+      <div class="seg" role="group" aria-label="Região"><button data-r="df" aria-pressed="true">Brasília</button><button data-r="rj" aria-pressed="false">Rio de Janeiro</button><button data-r="sp" aria-pressed="false">São Paulo</button></div>
       <h1>Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
       <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
       <ul class="kpis">
@@ -170,13 +170,13 @@ const pd=s=>{if(!s)return null;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);return
 const dias=s=>{const d=pd(s);return d?Math.round((d-hoje)/864e5):null};
 const fmt=s=>{const d=pd(s);return d?d.toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'}).replace(/\./g,''):''};
 let TODOS=[],ITENS=[],st={q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:true,reg:'df'};
-const REG={df:{local:'Brasília/DF',nome:'Brasília'},rj:{local:'Rio de Janeiro/RJ',nome:'Rio de Janeiro'}};
+const REG={df:{local:'Brasília/DF',nome:'Brasília',txt:'Brasília'},rj:{local:'Rio de Janeiro/RJ',nome:'Rio de Janeiro',txt:'Município e estado do Rio de Janeiro'},sp:{local:'São Paulo/SP',nome:'São Paulo',txt:'Estado de São Paulo'}};
 const LOCAIS=Object.values(REG).map(r=>r.local);
 function regiao(r){
   st.reg=REG[r]?r:'df';const R=REG[st.reg];
   ITENS=TODOS.filter(i=>!LOCAIS.includes(i.abrangencia)||i.abrangencia===R.local);
   document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===st.reg));
-  document.getElementById('lede').textContent=`Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. ${st.reg==='rj'?'Município e estado do Rio de Janeiro':'Brasília'}, Brasil, América Latina, países lusófonos e internacional.`;
+  document.getElementById('lede').textContent=`Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde e saúde e clima. ${R.txt}, Brasil, América Latina, países lusófonos e internacional.`;
   st.abr='';popula();kpis();tudo();
 }
 const chave=i=>i.prazo||i.data_inicio;
@@ -260,15 +260,15 @@ document.getElementById('tipos').addEventListener('click',e=>{const b=e.target.c
 [['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo']].forEach(([id,k])=>document.getElementById(id).addEventListener('change',e=>{st[k]=e.target.value;tudo()}));
 document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
   document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const h=b.dataset.r==='rj'?'#rio':'#brasilia';if(location.hash!==h)location.hash=h;else regiao(b.dataset.r)});
-addEventListener('hashchange',()=>{if(TODOS.length)regiao(location.hash==='#rio'?'rj':'df')});
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const h={df:'#brasilia',rj:'#rio',sp:'#sp'}[b.dataset.r];if(location.hash!==h)location.hash=h;else regiao(b.dataset.r)});
+addEventListener('hashchange',()=>{if(TODOS.length)regiao(location.hash==='#rio'?'rj':location.hash==='#sp'?'sp':'df')});
 const ro=new ResizeObserver(radar);ro.observe(document.getElementById('radar'));
 fetch('radar.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(D=>{
   const modb=m=>{m=String(m||'');return /^h[íi]brido|presencial e online/i.test(m)?'Híbrido':/^online/i.test(m)?'Online':/^presencial/i.test(m)?'Presencial':'A confirmar'};
   TODOS=(D.itens||[]).map((i,n)=>({...i,id:'i'+n,g:grupo(i.tipo),mb:modb(i.modalidade)}));
   document.getElementById('meta').textContent=`Período: ${fmt(D.periodo_inicio)} a ${fmt(D.periodo_fim)} · Atualizado em ${fmt(D.atualizado_em)} · Busca diária automática com conferência em fontes oficiais`;
   document.getElementById('nota').innerHTML=(D.notas||[]).length?'<ul>'+D.notas.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>':'';
-  regiao(location.hash==='#rio'?'rj':'df');
+  regiao(location.hash==='#rio'?'rj':location.hash==='#sp'?'sp':'df');
 }).catch(err=>{document.getElementById('meta').textContent='Não foi possível carregar os dados ('+err.message+').'});
 }
 </script>

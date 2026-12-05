@@ -8,8 +8,8 @@ Página publicada: https://fehaltenburg1.github.io/radar_oportunidades/
 
 ## Cobertura
 
-- Regiões locais: Brasília/DF e Rio de Janeiro/RJ (município e estado), com seletor na própria página. O endereço terminado em `#rio` abre direto no Rio.
-- Itens nacionais, da América Latina, de países lusófonos e internacionais aparecem nas duas regiões.
+- Regiões locais: Brasília/DF, Rio de Janeiro/RJ e São Paulo/SP (município e estado), com seletor na própria página. O endereço terminado em `#rio` abre direto no Rio, e o terminado em `#sp`, em São Paulo.
+- Itens nacionais, da América Latina, de países lusófonos e internacionais aparecem nas três regiões.
 - Janela móvel de seis meses a partir da data de atualização. Também entram oportunidades com evento posterior cujo prazo de inscrição ou submissão caia dentro da janela.
 
 ## Arquivos
