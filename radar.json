@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-05",
- "periodo_inicio": "2026-12-05",
- "periodo_fim": "2027-06-05",
+ "atualizado_em": "2026-12-07",
+ "periodo_inicio": "2026-12-07",
+ "periodo_fim": "2027-06-07",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -205,7 +205,7 @@
    "prazo_tipo": "Fluxo contínuo",
    "custo": "Com bolsa",
    "link": "https://www.who.int/careers/internships",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Vagas publicadas continuamente com prazos próprios (a data acima é só o fim da janela do radar); exige 20+ anos, matrícula em curso ou conclusão há até 18 meses e 3 anos de estudo superior; auxílio de subsistência conforme necessidade."
   },
@@ -228,7 +228,7 @@
    "prazo_tipo": "submissão",
    "custo": "Gratuito",
    "link": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Financiamento de pesquisa; requisitos do proponente (titulação, vínculo) não foram lidos no edital – conferir; pode servir a projetos de vigilância de violências com equipe/orientador elegível. Alerta: Chamada de pesquisa; em regra o proponente precisa de titulação e vínculo institucional. Participação provável só como integrante de equipe."
   },
@@ -276,7 +276,7 @@
    "prazo_tipo": "Fluxo contínuo",
    "custo": "Gratuito",
    "link": "https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Competição de prática sem prêmio, em fluxo contínuo; aberta a qualquer pessoa maior de 18 anos; previsão semanal de casos de dengue em San Juan e Iquitos."
   },
@@ -299,7 +299,7 @@
    "prazo_tipo": "Fluxo contínuo",
    "custo": "Gratuito",
    "link": "https://www.drivendata.org/competitions/66/flu-shot-learning/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Competição de prática para iniciantes, sem prêmio e em fluxo contínuo; aberta a pessoas físicas maiores de 18 anos; prever adesão às vacinas H1N1 e sazonal a partir de dados de inquérito."
   },
@@ -346,7 +346,7 @@
    "prazo_tipo": "Participação por delegação eleita nas etapas municipais (nov/2026 a fev/2027)",
    "custo": "Não informado",
    "link": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/conferencias/18a-conferencia-nacional-de-saude/resolucoes-18a-conferencia-nacional-de-saude/resolucao-no-813-de-11-de-junho-de-2026",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "A Resolução CNS 813/2026 fixa só o período (março a maio de 2027) para as etapas estaduais/DF; a data exata da etapa do DF não foi encontrada. A etapa nacional será em julho de 2027, em Brasília."
   },
@@ -391,7 +391,7 @@
    "prazo_tipo": null,
    "custo": "Pago",
    "link": "https://www.hospitalar.com/en/congresses/congress-ciss/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "A página dá duas datas diferentes: o FAQ fala em 19 e 20/05 e o cabeçalho em 18 a 21/05. Os temas são qualidade, acreditação, eficiência e humanização do cuidado."
   },
@@ -414,7 +414,7 @@
    "prazo_tipo": null,
    "custo": "Pago",
    "link": "https://www.hospitalar.com/en/congresses/congress-ctisd/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "A página dá duas datas diferentes: o FAQ fala em 19 e 20/05 e o cabeçalho em 18 a 21/05. Os temas são transformação digital, acreditação (ONA, Qmentum, JCI) e hospitais inteligentes."
   },
@@ -638,7 +638,7 @@
    "prazo_tipo": "Chamada de propostas (palestras, charlas em espanhol, tutoriais e pôsteres)",
    "custo": "Pago",
    "link": "https://us.pycon.org/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "alta",
    "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo."
   },
@@ -775,7 +775,7 @@
    "prazo_tipo": "Fim da inscrição early bird (resumos encerrados em 2026-09-30)",
    "custo": "Pago",
    "link": "https://icn.ch/events/icn-congress-2027-worlds-largest-international-gathering-nurses",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "O evento é em julho (fora da janela), mas o prazo early bird cai nela; a data do early bird vem da chamada divulgada pela DBfK, entidade-membro do ICN. Alerta: A data do early bird vem de fonte secundária (DBfK); a página do ICN não a mostra em texto. Confirmar no site do congresso."
   },
@@ -798,9 +798,9 @@
    "prazo_tipo": "Submissão de resumos (via EasyChair)",
    "custo": "Pago",
    "link": "https://conferenciasp.rcm.upr.edu/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "alta",
-   "obs": "Tema 'Transformar para trascender'; o prazo de resumos fecha em 9/12/2026 e os apresentadores aceitos pagam inscrição."
+   "obs": "Tema 'Transformar para trascender'; o prazo de resumos fecha em 9/12/2026 e os apresentadores aceitos pagam inscrição. Alerta: página não verificável em 2026-12-07."
   },
   {
    "titulo": "CAIS 2027 – Congreso Argentino de Informática y Salud (56 JAIIO)",
@@ -821,7 +821,7 @@
    "prazo_tipo": "Submissão de resumo (trabalho completo até 29/03/2027)",
    "custo": "Não informado",
    "link": "https://56jaiio.sadio.org.ar/cais-congreso-argentino-de-informatica-y-salud/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Simpósio de informática em saúde dentro das 56 JAIIO (ITBA, Buenos Aires); o site ainda traz informação preliminar e exige inscrição de um autor até 28/06/2027. Alerta: Os prazos (19/03 e 29/03/2027) são os gerais das 56 JAIIO (página /fechas); a página do CAIS ainda traz o texto da edição 2026 (55 JAIIO, La Plata)."
   },
@@ -873,7 +873,7 @@
    "link": "https://whoacademy.org/coursewares/course-v1:WHOA+0073_PHIF_EN+2025",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Curso público indicado na página de treinamento do EIOS; carga horária e certificado não confirmados (plataforma exige JavaScript).",
+   "obs": "Curso público indicado na página de treinamento do EIOS; carga horária e certificado não confirmados (plataforma exige JavaScript). Alerta: página não verificável em 2026-12-07.",
    "nivel": "Curso"
   },
   {
@@ -1000,7 +1000,7 @@
    "carga_horaria": "10 h",
    "certificado": true,
    "link": "https://profepi.saude.gov.br/mod/page/view.php?id=120",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Oferta em turmas de 4 semanas com botão de inscrição ativo; datas da turma não informadas na página.",
    "nivel": "Curso"
@@ -1027,7 +1027,7 @@
    "carga_horaria": "45 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/46814",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-07",
    "confianca": "alta",
    "obs": "Oferta 2026A com 50 mil vagas; matrícula até 10/12/2026 (há versões em inglês e espanhol).",
    "nivel": "Curso"
@@ -1081,7 +1081,7 @@
    "carga_horaria": "45 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/46809",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-06",
    "confianca": "alta",
    "obs": "Cenários de risco e planos de resposta a emergências de saúde pública; matrícula até 10/12/2026.",
    "nivel": "Curso"
@@ -1180,15 +1180,15 @@
    "idioma": "Português",
    "data_inicio": null,
    "data_fim": null,
-   "prazo": "2026-12-10",
+   "prazo": "2026-12-14",
    "prazo_tipo": "inscrição",
    "custo": "Gratuito",
    "carga_horaria": "15 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47136",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 10/12/2026. Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico).",
+   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico).",
    "nivel": "Curso"
   },
   {
@@ -1213,9 +1213,9 @@
    "carga_horaria": "45 h",
    "certificado": true,
    "link": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/infoparaosus",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Autoinstrucional, aberto a residentes; certificado por e-mail aos aprovados; página não informa prazo (5.822 de 10.000 vagas ocupadas).",
+   "obs": "Autoinstrucional, aberto a residentes; certificado por e-mail aos aprovados; página não informa prazo (5.836 de 10.000 vagas ocupadas).",
    "nivel": "Curso"
   },
   {
@@ -1602,7 +1602,7 @@
    "carga_horaria": "~2 meses a 10 h/semana",
    "certificado": true,
    "link": "https://www.coursera.org/specializations/infectious-disease-modelling",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-07",
    "confianca": "media",
    "obs": "Nível intermediário; modelagem de doenças infecciosas. Inscrição gratuita (modo ouvinte); certificado exige assinatura paga ou auxílio financeiro. Alerta: A página da Coursera informa que o curso não pode ser feito gratuitamente; há auxílio financeiro mediante pedido.",
    "nivel": "Curso"
@@ -1842,7 +1842,7 @@
    "data_inicio": "2027-01-18",
    "data_fim": "2027-02-05",
    "prazo": "2026-12-11",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-07",
    "titulo": "Programa de Verão 2027 da FSP-USP (34ª edição) – cursos de extensão em saúde pública",
    "organizador": "Faculdade de Saúde Pública da USP (FSP-USP)",
    "areas": [
@@ -1921,7 +1921,7 @@
    "data_inicio": null,
    "data_fim": "2026-12-13",
    "prazo": "2026-12-13",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "titulo": "Transformação Digital em Saúde: dos conceitos à prática",
    "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
    "areas": [
@@ -1947,7 +1947,7 @@
    "data_inicio": null,
    "data_fim": "2026-12-13",
    "prazo": "2026-12-13",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-06",
    "titulo": "Saúde e Tecnologia: caminhos para o futuro digital",
    "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
    "areas": [
@@ -2091,7 +2091,7 @@
    "certificado": false,
    "link": "https://learning.ecdc.europa.eu/enrol/index.php?id=199",
    "confianca": "media",
-   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado."
+   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado. Alerta: página não verificável em 2026-12-07."
   },
   {
    "tipo": "Curso/Certificação",
@@ -2263,7 +2263,7 @@
    "prazo_tipo": "previsão",
    "custo": "Com bolsa",
    "link": "https://www.lshtm.ac.uk/study/fees-and-funding/funding-scholarships/masters-funding",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-07",
    "confianca": "media",
    "obs": "Edital 2027-28 ainda não localizado; no ciclo anterior o prazo foi 04/03/2026 (anuidade + £22 mil), restrito a nacionais/residentes de países de renda baixa e média (confirmar se Brasil se enquadra); Commonwealth Shared 2027-28 NÃO aceita Brasil. Data em data_inicio informada só como mês (2027-09). Alerta: A página de bolsas de mestrado da LSHTM não menciona o LSHTM Fund Scholarship nem a elegibilidade do Brasil; item não verificável."
   },
@@ -2526,7 +2526,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://www.ufmg.br/prpg/wp-content/uploads/2021/08/Edital-Regular_MP_GSS_2026-1.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-07",
    "confianca": "media",
    "obs": "Previsão feita pelo ciclo anterior (edital de 10/12/2025, inscrições de 29/01 a 27/02/2026, taxa de R$ 230,70, 24 vagas em Política, Planejamento e Avaliação e em Tecnologias Gerenciais); aceita graduados de qualquer área com experiência em gestão de serviços de saúde; o edital não diz a modalidade e o prazo marca só o mês (fevereiro)."
   },
@@ -2574,7 +2574,7 @@
    "prazo_tipo": "inscrição",
    "custo": "Gratuito",
    "link": "https://www.ufmg.br/prpg/wp-content/uploads/2021/08/Enfermagem-2027.pdf",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-07",
    "confianca": "alta",
    "obs": "30 vagas de mestrado e 20 de doutorado (linhas Saúde Coletiva e Gestão e Educação na Saúde); exige projeto de pesquisa e taxa de R$ 241,22. O doutorado também recebe inscrições de 15/03 a 30/09/2027, se sobrarem vagas. Data em data_inicio informada só como mês (matrícula em março de 2027)."
   },
@@ -2598,7 +2598,7 @@
    "prazo_tipo": "submissão",
    "custo": "Não informado",
    "link": "https://dphconf.org/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-07",
    "confianca": "alta",
    "obs": "Temas incluem vigilância de doenças e preparação para pandemias, IA em saúde pública, Saúde Única digital e governança de dados. Pôsteres, demonstrações e Student Track até 09/12/2026 (a página do EasyChair também menciona 16/12/2026; adotou-se a data mais restritiva); oficinas com chamada própria até 23/12/2026; early bird até 31/03/2027. Valores de inscrição não informados na página consultada. Dia do estudante em 14/06 e conferência principal de 15 a 17/06/2027."
   },
@@ -2768,7 +2768,7 @@
    "prazo_tipo": "registro no Zoom até o evento",
    "custo": "Não informado",
    "link": "https://www.paho.org/es/eventos/lanzamiento-hoja-ruta-para-accion-sobre-calidad-aire-salud-america-latina-caribe-2026-2031",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-06",
    "confianca": "alta",
    "obs": "Webinar via Zoom em 10/12/2026, das 16h às 17h30 (horário de Brasília), com registro prévio obrigatório e interpretação espanhol/inglês. O público-alvo declarado é institucional (ministérios da saúde, instituições acadêmicas e agências de cooperação); a página não informa custo nem afirma que a participação é aberta ao público em geral."
   },
@@ -3190,7 +3190,7 @@
    "pais": "Brasil",
    "abrangencia": "Brasil",
    "idioma": "Português",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "titulo": "IV KIC Saúde 2027 – Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde",
    "tipo": "Congresso/Evento",
    "nivel": "Seminário internacional",
@@ -3274,8 +3274,8 @@
    "prazo": "2026-12-15",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
-   "verificado_em": "2026-12-05",
+   "link": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar."
   },
@@ -3299,7 +3299,7 @@
    "prazo": "2027-01-23",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/terminologia-do-direito-e-da-saude-publica-termodisp-estudo-diacronico-em-prol-da-acessibilidade-terminologica/10091/",
+   "link": "https://oportunidades.fapesp.br/terminologia-do-direito-e-da-saude-publica-termodisp-estudo-diacronico-em-prol-da-acessibilidade-terminologica/10091/",
    "verificado_em": "2026-12-05",
    "confianca": "media",
    "obs": "Mestrado (R$ 3.270/mês) aberto a graduados de qualquer área, com dedicação integral; constrói ontologia em português sobre arboviroses. O projeto TermoDisp consta na Biblioteca Virtual da FAPESP. Exige mudança para São José do Rio Preto e matrícula em programa de pós-graduação. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar."
@@ -3763,8 +3763,8 @@
    "prazo": "2026-12-11",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/nexos-urbanos-de-clima-e-saude-ampliando-a-resiliencia-e-a-equidade-na-saude-atraves-da-ciencia-cidada-da-modelacao-de-sistemas-dinamicos-e-da-inovacao-em-politicas-reach-nexus/10022/",
-   "verificado_em": "2026-12-05",
+   "link": "https://oportunidades.fapesp.br/nexos-urbanos-de-clima-e-saude-ampliando-a-resiliencia-e-a-equidade-na-saude-atraves-da-ciencia-cidada-da-modelacao-de-sistemas-dinamicos-e-da-inovacao-em-politicas-reach-nexus/10022/",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Requisito: título de doutor. Pós-doutorado (R$ 12.570/mês) em projeto com estudos de caso em São Paulo (Jardim Pantanal) e Manaus; exige doutorado concluído e dedicação ao projeto na FSP-USP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
   },
@@ -3786,7 +3786,7 @@
    "prazo": "2027-02-01",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/greencare4health-heat-resilient-green-commons-and-communities-of-green-care-for-intergenerational-health-equity/10077/",
+   "link": "https://oportunidades.fapesp.br/greencare4health-heat-resilient-green-commons-and-communities-of-green-care-for-intergenerational-health-equity/10077/",
    "verificado_em": "2026-12-05",
    "confianca": "media",
    "obs": "Requisito: mestrado. Treinamento Técnico IV-A; exige mestrado em Física ou área afim, 4 anos de experiência, dados satelitais/georreferenciados e fluência em inglês e português; piloto em escola de Heliópolis (SP). Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
@@ -3809,10 +3809,10 @@
    "prazo": "2026-12-10",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/integrasanca-conectando-dados-transformando-sao-carlos/9854/",
-   "verificado_em": "2026-12-05",
+   "link": "https://oportunidades.fapesp.br/integrasanca-conectando-dados-transformando-sao-carlos/9854/",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Pós-doutorado de 24 meses (R$ 12.570/mês) para integrar dados de saúde, educação e transporte da Prefeitura de São Carlos (lakehouse); exige doutorado em Ciência da Computação e experiência em integração de dados. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
+   "obs": "Requisito: título de doutor. Pós-doutorado de 24 meses (R$ 12.570/mês) para integrar dados de saúde, educação e transporte da Prefeitura de São Carlos (lakehouse); exige doutorado em Ciência da Computação e experiência em integração de dados. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-07."
   },
   {
    "titulo": "Bolsa TT-V em Ciência de Dados e Back-End – agentes de IA para materiais complexos de hospital e saúde",
@@ -3832,10 +3832,10 @@
    "prazo": "2026-12-10",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/agentes-de-inteligencia-artificial-para-materiais-complexos-de-hospital-e-saude-chm/10080/",
-   "verificado_em": "2026-12-05",
+   "link": "https://oportunidades.fapesp.br/agentes-de-inteligencia-artificial-para-materiais-complexos-de-hospital-e-saude-chm/10080/",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: formação em computação e experiência em back-end. Treinamento Técnico V, 40 h/semana em vaga on-line; exige graduação em Computação ou afim concluída até fev/2021, experiência em ciência de dados, back-end e IA, e residência no estado de SP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
+   "obs": "Requisito: formação em computação e experiência em back-end. Treinamento Técnico V, 40 h/semana em vaga on-line; exige graduação em Computação ou afim concluída até fev/2021, experiência em ciência de dados, back-end e IA, e residência no estado de SP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-07."
   },
   {
    "titulo": "Bolsa TT-IV em Metagenômica – vírus emergentes em hemoterapia e transplante (Saúde Única)",
@@ -3856,7 +3856,7 @@
    "prazo": "2027-01-04",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/metagenomica-aplicada-no-contexto-da-saude-nica-integrando-a-descoberta-de-virus-a-saude-publica/10051/",
+   "link": "https://oportunidades.fapesp.br/metagenomica-aplicada-no-contexto-da-saude-nica-integrando-a-descoberta-de-virus-a-saude-publica/10051/",
    "verificado_em": "2026-12-05",
    "confianca": "media",
    "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
@@ -3880,8 +3880,8 @@
    "prazo": "2026-12-14",
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
-   "link": "https://fapesp.br/oportunidades/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
-   "verificado_em": "2026-12-05",
+   "link": "https://oportunidades.fapesp.br/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
   },
@@ -3982,7 +3982,7 @@
    "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única; inscrição antecipada de autores até 19/03/2027."
   },
   {
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "titulo": "4th International Conference on Vector-Borne Diseases 2027 (ICVBD 2027)",
    "tipo": "Congresso/Evento",
    "organizador": "Society for Vector Ecology – Indian Region (iSOVE) e Academy of Public Health Entomology (APHE)",
@@ -5190,7 +5190,7 @@
    "carga_horaria": "60 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47118",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Autoinstrucional; para profissionais, gestores, conselheiros de saúde e demais interessados no Subsistema de Atenção à Saúde Indígena. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
   },
@@ -5215,7 +5215,7 @@
    "carga_horaria": "45 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47097",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Autoinstrucional; voltado a trabalhadores e gestores que atuam nas políticas de promoção da equidade no SUS. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
   },
@@ -5241,7 +5241,7 @@
    "carga_horaria": "85 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47133",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Autoinstrucional; foco em vigilância em saúde, saúde do trabalhador e APS nas secretarias municipais e estaduais, aberto a demais interessados. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
   },
@@ -5266,7 +5266,7 @@
    "carga_horaria": "30 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/46888",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Autoinstrucional; para gestores de promoção da saúde e profissionais da atenção básica. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
   },
@@ -5291,7 +5291,7 @@
    "carga_horaria": "45 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47138",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-06",
    "confianca": "media",
    "obs": "Autoinstrucional; para profissionais e estudantes da saúde e da assistência social. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
   },
