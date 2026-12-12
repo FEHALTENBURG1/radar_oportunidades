@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-07",
- "periodo_inicio": "2026-12-07",
- "periodo_fim": "2027-06-07",
+ "atualizado_em": "2026-12-12",
+ "periodo_inicio": "2026-12-12",
+ "periodo_fim": "2027-06-12",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -486,28 +486,6 @@
    "obs": "Acontece no Centro de Congressos de Lisboa; é o fórum europeu de qualidade e segurança do paciente, sediado em país lusófono."
   },
   {
-   "titulo": "IHI Forum 2026",
-   "tipo": "Congresso/Evento",
-   "organizador": "Institute for Healthcare Improvement (IHI)",
-   "areas": [
-    "Gestão hospitalar"
-   ],
-   "modalidade": "Híbrido",
-   "cidade": "Phoenix, Arizona",
-   "pais": "EUA",
-   "abrangencia": "Internacional",
-   "idioma": "Inglês",
-   "data_inicio": "2026-12-06",
-   "data_fim": "2026-12-09",
-   "prazo": null,
-   "prazo_tipo": null,
-   "custo": "Pago",
-   "link": "https://events.ihi.org/forum",
-   "verificado_em": "2026-12-03",
-   "confianca": "alta",
-   "obs": "O Virtual Pass custa US$ 345 e dá acesso às transmissões ao vivo das plenárias e a gravações; é o item da lista mais próximo de acontecer."
-  },
-  {
    "titulo": "2027 EIS Conference (Epidemic Intelligence Service)",
    "tipo": "Congresso/Evento",
    "organizador": "CDC (EUA)",
@@ -638,7 +616,7 @@
    "prazo_tipo": "Chamada de propostas (palestras, charlas em espanhol, tutoriais e pôsteres)",
    "custo": "Pago",
    "link": "https://us.pycon.org/",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-11",
    "confianca": "alta",
    "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo."
   },
@@ -798,7 +776,7 @@
    "prazo_tipo": "Submissão de resumos (via EasyChair)",
    "custo": "Pago",
    "link": "https://conferenciasp.rcm.upr.edu/",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-08",
    "confianca": "alta",
    "obs": "Tema 'Transformar para trascender'; o prazo de resumos fecha em 9/12/2026 e os apresentadores aceitos pagam inscrição. Alerta: página não verificável em 2026-12-07."
   },
@@ -871,9 +849,9 @@
    "carga_horaria": null,
    "certificado": false,
    "link": "https://whoacademy.org/coursewares/course-v1:WHOA+0073_PHIF_EN+2025",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
-   "obs": "Curso público indicado na página de treinamento do EIOS; carga horária e certificado não confirmados (plataforma exige JavaScript). Alerta: página não verificável em 2026-12-07.",
+   "obs": "Curso público indicado na página de treinamento do EIOS; carga horária e certificado não confirmados (plataforma exige JavaScript). Alerta: página não verificável em 2026-12-08.",
    "nivel": "Curso"
   },
   {
@@ -1006,33 +984,6 @@
    "nivel": "Curso"
   },
   {
-   "titulo": "Vigilância Genômica aplicada às Doenças Infecciosas e Virais",
-   "tipo": "Curso/Certificação",
-   "organizador": "Fiocruz Brasília / UNA-SUS (com ABRASCO e ITpS)",
-   "areas": [
-    "Epidemiologia e vigilância",
-    "Saúde pública",
-    "Saúde Única"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "45 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/46814",
-   "verificado_em": "2026-12-07",
-   "confianca": "alta",
-   "obs": "Oferta 2026A com 50 mil vagas; matrícula até 10/12/2026 (há versões em inglês e espanhol).",
-   "nivel": "Curso"
-  },
-  {
    "titulo": "Investigação de Surtos e Epidemias",
    "tipo": "Curso/Certificação",
    "organizador": "UFPel / UNA-SUS",
@@ -1057,33 +1008,6 @@
    "verificado_em": "2026-12-03",
    "confianca": "alta",
    "obs": "Oferta 2026-B com 10 mil vagas; matrícula até 31/01/2027.",
-   "nivel": "Curso"
-  },
-  {
-   "titulo": "Preparação de Planos de Contingência",
-   "tipo": "Curso/Certificação",
-   "organizador": "Fiocruz Brasília / UNA-SUS (com ABRASCO e ITpS)",
-   "areas": [
-    "Inteligência em saúde",
-    "Epidemiologia e vigilância",
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "45 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/46809",
-   "verificado_em": "2026-12-06",
-   "confianca": "alta",
-   "obs": "Cenários de risco e planos de resposta a emergências de saúde pública; matrícula até 10/12/2026.",
    "nivel": "Curso"
   },
   {
@@ -1186,7 +1110,7 @@
    "carga_horaria": "15 h",
    "certificado": true,
    "link": "https://www.unasus.gov.br/cursos/curso/47136",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-12",
    "confianca": "media",
    "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico).",
    "nivel": "Curso"
@@ -1729,7 +1653,7 @@
    "carga_horaria": "Exame de 2 h",
    "certificado": true,
    "link": "https://www.himss.org/resources-certification/cphims",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "Exame de 2 h em centro Pearson ou remoto; exige graduação e experiência em sistemas de informação (parte em saúde); US$ 729 para não membros. Alerta: Exige graduação e 5 anos de experiência em sistemas de informação, 3 deles em saúde (ou pós-graduação e 3 anos, 2 em saúde).",
    "nivel": "Certificação"
@@ -1754,7 +1678,7 @@
    "carga_horaria": "Exame",
    "certificado": true,
    "link": "https://www.ahima.org/certification-careers/certifications-overview/chda/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "Exame Pearson VUE; prova online (OnVUE) mencionada para candidatos nos EUA, conferir disponibilidade no Brasil.",
    "nivel": "Certificação"
@@ -1842,7 +1766,7 @@
    "data_inicio": "2027-01-18",
    "data_fim": "2027-02-05",
    "prazo": "2026-12-11",
-   "verificado_em": "2026-12-07",
+   "verificado_em": "2026-12-11",
    "titulo": "Programa de Verão 2027 da FSP-USP (34ª edição) – cursos de extensão em saúde pública",
    "organizador": "Faculdade de Saúde Pública da USP (FSP-USP)",
    "areas": [
@@ -1918,10 +1842,10 @@
    "tipo": "Curso/Certificação",
    "nivel": "Curso",
    "cidade": null,
-   "data_inicio": null,
+   "data_inicio": "2026-04-01",
    "data_fim": "2026-12-13",
    "prazo": "2026-12-13",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-12",
    "titulo": "Transformação Digital em Saúde: dos conceitos à prática",
    "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
    "areas": [
@@ -1944,10 +1868,10 @@
    "tipo": "Curso/Certificação",
    "nivel": "Curso",
    "cidade": null,
-   "data_inicio": null,
+   "data_inicio": "2026-04-01",
    "data_fim": "2026-12-13",
    "prazo": "2026-12-13",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-12",
    "titulo": "Saúde e Tecnologia: caminhos para o futuro digital",
    "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
    "areas": [
@@ -2048,7 +1972,7 @@
    "data_inicio": null,
    "data_fim": null,
    "prazo": null,
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "titulo": "Data Modernization 101",
    "organizador": "CSTE (Council of State and Territorial Epidemiologists), divulgado pela CDC Learning Connection",
    "areas": [
@@ -2091,7 +2015,7 @@
    "certificado": false,
    "link": "https://learning.ecdc.europa.eu/enrol/index.php?id=199",
    "confianca": "media",
-   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado. Alerta: página não verificável em 2026-12-07."
+   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado. Alerta: página não verificável em 2026-12-12."
   },
   {
    "tipo": "Curso/Certificação",
@@ -2117,7 +2041,7 @@
    "certificado": false,
    "link": "https://learning.ecdc.europa.eu/enrol/index.php?id=478",
    "confianca": "media",
-   "obs": "8 módulos sobre revisões intra e pós-ação (IAR/AAR) de emergências; matrícula gratuita anunciada em 2021, sem menção a certificado. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); custo e certificado não constam na notícia oficial."
+   "obs": "8 módulos sobre revisões intra e pós-ação (IAR/AAR) de emergências; matrícula gratuita anunciada em 2021, sem menção a certificado. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); custo e certificado não constam na notícia oficial. Alerta: página não verificável em 2026-12-12."
   },
   {
    "tipo": "Curso/Certificação",
@@ -2126,7 +2050,7 @@
    "data_inicio": null,
    "data_fim": null,
    "prazo": null,
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "titulo": "REDCap – vídeos oficiais de treinamento",
    "organizador": "REDCap Consortium (Vanderbilt University)",
    "areas": [
@@ -2213,7 +2137,7 @@
    "prazo_tipo": "inscrição",
    "custo": "Com bolsa",
    "link": "https://masterpublichealthdisasters.eu/",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
    "obs": "Período de candidatura de 01/10 a 31/12/2026 na página oficial; detalhes de bolsa e elegibilidade devem ser conferidos nas seções do site. Alerta: A página não informa a que turma se refere o período de 01/10 a 31/12/2026 nem as regras de bolsa."
   },
@@ -2287,7 +2211,7 @@
    "prazo_tipo": "previsão",
    "custo": "Pago",
    "link": "https://www.ensp.unl.pt/wp-content/uploads/2025/01/mestrado-saude-publica-2026-2027-edital.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "Edital 2027/28 ainda não localizado; no ciclo 2026/27 a 1ª fase foi de 19/12/2025 a 06/03/2026 (2ª até 26/06), com propina internacional de €7.000. Data em data_inicio informada só como mês (2027-09)."
   },
@@ -2310,9 +2234,9 @@
    "prazo_tipo": "previsão",
    "custo": "Pago",
    "link": "https://www.ensp.unl.pt/wp-content/uploads/2025/01/mestrado-gestao-da-saude-2026-2027-edital.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-12",
    "confianca": "media",
-   "obs": "Mesmo calendário do mestrado em Saúde Pública no ciclo anterior (1ª fase dez–mar, 2ª até junho); €7.000 para internacionais; aulas seg/ter à noite. Data em data_inicio informada só como mês (2027-09)."
+   "obs": "Previsão pelo edital do ciclo 2026/2027 (1ª fase de 19/12/2025 a 06/03/2026; 2ª até 26/06; 3ª até 20/08, se houver vagas); taxa de candidatura de €51; propina de €7.000 para internacionais (€4.500 para portugueses); aulas seg/ter à noite. Data em data_inicio informada só como mês (2027-09)."
   },
   {
    "titulo": "PPGSC/UnB – Mestrado Acadêmico em Saúde Coletiva (ingresso 2º/2027)",
@@ -2334,7 +2258,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://dpg.unb.br/wp-content/uploads/2026/05/PPGSC___Edital_no_001_2026___Ingresso_2o_2026.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "Previsão pelo ciclo anterior: edital publicado em maio/2026 com inscrições até 09/06/2026; linha Epidemiologia, Ambiente e Trabalho; 26 vagas no mestrado. Data em data_inicio informada só como mês (2027-08). Alerta: O edital de referência tem datas conflitantes de inscrição (item 5.2: 27/05 a 09/06/2026; cronograma: 20 a 31/05/2026)."
   },
@@ -2358,7 +2282,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://dpg.unb.br/wp-content/uploads/2026/05/PPGSC___Edital_no_001_2026___Ingresso_2o_2026.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "Mesmo edital semestral do mestrado (maio/jun no ciclo anterior); 16 vagas de doutorado em 2026, distribuídas por linhas e temas. Data em data_inicio informada só como mês (2027-08)."
   },
@@ -2383,7 +2307,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://ppgsc-mp.unb.br/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "No ciclo anterior as inscrições foram de 04 a 17/05/2026 (20 vagas, mínimo 20 h semanais); repetição em 2027 não confirmada. Data em data_inicio informada só como mês (2027-08). Alerta: Está aberto o Edital 005/2026 (ingresso 1º/2027, inscrições de 14/12/2026 a 29/01/2027), mas as 30 vagas são exclusivas para servidores da UnB."
   },
@@ -2406,7 +2330,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://pgcts.unb.br/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-08",
    "confianca": "media",
    "obs": "No ciclo anterior as inscrições foram de 03 a 10/04/2026 (30 vagas de mestrado e 28 de doutorado); há linha de pesquisa tecnológica e de políticas e serviços de saúde. Data em data_inicio informada só como mês (2027-08)."
   },
@@ -2431,7 +2355,7 @@
    "link": "https://www.ppgenf.unb.br/",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08)."
+   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08). Alerta: página não verificável em 2026-12-12."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -2453,9 +2377,9 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://pos.fsp.usp.br/wp-content/uploads/2026/03/2026-SP-EditalFluxoContinuo-v2.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-12",
    "confianca": "media",
-   "obs": "Em 2026 as inscrições do doutorado ficaram abertas de 09/03 a 06/09 (taxa de R$ 200); edital 2027 ainda não publicado. Alerta: Exige mestrado concluído (ou graduação no doutorado direto), artigo como primeiro autor em periódico Qualis A4 ou superior e comprovação de inglês."
+   "obs": "Requisito: mestrado concluído (ou graduação, no doutorado direto), artigo como primeiro autor em periódico Qualis A4 ou superior e comprovação de inglês. Em 2026 as inscrições ficaram abertas de 09/03 a 06/09 (taxa de R$ 200, com possibilidade de isenção); edital 2027 ainda não publicado."
   },
   {
    "titulo": "Especialização em Análise de Dados e Inteligência Artificial em Saúde (EaD) – turma 2027",
@@ -2550,7 +2474,7 @@
    "prazo_tipo": "previsão",
    "custo": "Com bolsa",
    "link": "https://espm.mx/programaacademico",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
    "obs": "Previsão pelo ciclo 2026-2027, que recebeu candidaturas até 01/05/2026 para os mestrados em Epidemiologia, Sistemas y Políticas de Salud e Salud Ambiental, as especialidades e o doutorado (tempo integral, bolsa possível); confirme os requisitos para estrangeiros nas bases oficiais. Alerta: Processo de admissão é pago (USD 174) e inclui o exame EXAN INSP; 'Com bolsa' não está confirmado. A convocatória 2026 não cita a Maestría en Epidemiología entre os programas nomeados."
   },
@@ -2598,7 +2522,7 @@
    "prazo_tipo": "submissão",
    "custo": "Não informado",
    "link": "https://dphconf.org/",
-   "verificado_em": "2026-12-07",
+   "verificado_em": "2026-12-08",
    "confianca": "alta",
    "obs": "Temas incluem vigilância de doenças e preparação para pandemias, IA em saúde pública, Saúde Única digital e governança de dados. Pôsteres, demonstrações e Student Track até 09/12/2026 (a página do EasyChair também menciona 16/12/2026; adotou-se a data mais restritiva); oficinas com chamada própria até 23/12/2026; early bird até 31/03/2027. Valores de inscrição não informados na página consultada. Dia do estudante em 14/06 e conferência principal de 15 a 17/06/2027."
   },
@@ -2695,7 +2619,7 @@
    "custo": "Pago",
    "carga_horaria": "375h",
    "link": "https://www.ims.uerj.br/wp-content/uploads/2026/02/Edital_Selecao_CEGS_2026_t53_atualizado_02fev2026-APROVADO.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
    "obs": "Previsão pelo ciclo 2026 (inscrições 06/02 a 06/03/2026, aulas a partir de abril, ter e qui 18h30–21h30, R$ 8.250 no total); datas de 2027 são estimativa (só mês); exige graduação, prova escrita e análise de currículo."
   },
@@ -2719,7 +2643,7 @@
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
    "link": "https://saudecoletiva.uff.br/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
    "obs": "Previsão pelos ciclos anteriores (inscrições 26/05–22/06/2025 e 29/04–20/05/2026, aulas a partir de agosto); tempo integral; taxa de inscrição de R$ 150 com pedido de isenção; bolsa não garantida."
   },
@@ -2748,29 +2672,6 @@
    "verificado_em": "2026-12-04",
    "confianca": "alta",
    "obs": "Curso autoinstrucional, gratuito e de acesso aberto, com 6 h, em inglês; o público prioritário declarado são profissionais de saúde do Caribe, mas a inscrição não é restrita a essa região. A página não informa se há certificado."
-  },
-  {
-   "titulo": "Lançamento do Roteiro para a Ação sobre Qualidade do Ar e Saúde na América Latina e Caribe 2026–2031 (webinar)",
-   "tipo": "Congresso/Evento",
-   "organizador": "Organização Pan-Americana da Saúde (OPAS/OMS) – Unidade de Mudança Climática e Determinantes Ambientais da Saúde",
-   "areas": [
-    "Saúde e clima",
-    "Inteligência em saúde"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": null,
-   "abrangencia": "América Latina e lusófonos",
-   "idioma": "Espanhol/Inglês",
-   "data_inicio": "2026-12-10",
-   "data_fim": "2026-12-10",
-   "prazo": "2026-12-10",
-   "prazo_tipo": "registro no Zoom até o evento",
-   "custo": "Não informado",
-   "link": "https://www.paho.org/es/eventos/lanzamiento-hoja-ruta-para-accion-sobre-calidad-aire-salud-america-latina-caribe-2026-2031",
-   "verificado_em": "2026-12-06",
-   "confianca": "alta",
-   "obs": "Webinar via Zoom em 10/12/2026, das 16h às 17h30 (horário de Brasília), com registro prévio obrigatório e interpretação espanhol/inglês. O público-alvo declarado é institucional (ministérios da saúde, instituições acadêmicas e agências de cooperação); a página não informa custo nem afirma que a participação é aberta ao público em geral."
   },
   {
    "titulo": "Online course: Understanding climate data – from analysis of the past to future projections (turma facilitada 2027)",
@@ -3190,7 +3091,7 @@
    "pais": "Brasil",
    "abrangencia": "Brasil",
    "idioma": "Português",
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-12",
    "titulo": "IV KIC Saúde 2027 – Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde",
    "tipo": "Congresso/Evento",
    "nivel": "Seminário internacional",
@@ -3277,7 +3178,7 @@
    "link": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar."
+   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-12."
   },
   {
    "titulo": "Bolsa de Mestrado em Linguagem, Direito e Saúde Pública – terminologia e ontologia das arboviroses",
@@ -3766,7 +3667,7 @@
    "link": "https://oportunidades.fapesp.br/nexos-urbanos-de-clima-e-saude-ampliando-a-resiliencia-e-a-equidade-na-saude-atraves-da-ciencia-cidada-da-modelacao-de-sistemas-dinamicos-e-da-inovacao-em-politicas-reach-nexus/10022/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Pós-doutorado (R$ 12.570/mês) em projeto com estudos de caso em São Paulo (Jardim Pantanal) e Manaus; exige doutorado concluído e dedicação ao projeto na FSP-USP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
+   "obs": "Requisito: título de doutor. Pós-doutorado (R$ 12.570/mês) em projeto com estudos de caso em São Paulo (Jardim Pantanal) e Manaus; exige doutorado concluído e dedicação ao projeto na FSP-USP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-11."
   },
   {
    "titulo": "Bolsa TT-IV-A em Sensoriamento Remoto e Monitoramento Climático – projeto GreenCare4Health (calor extremo e saúde)",
@@ -3790,52 +3691,6 @@
    "verificado_em": "2026-12-05",
    "confianca": "media",
    "obs": "Requisito: mestrado. Treinamento Técnico IV-A; exige mestrado em Física ou área afim, 4 anos de experiência, dados satelitais/georreferenciados e fluência em inglês e português; piloto em escola de Heliópolis (SP). Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
-  },
-  {
-   "titulo": "Bolsa de Pós-Doutorado em Arquiteturas para Interoperabilidade e Integração de Dados – CCD IntegraSanca",
-   "tipo": "Bolsa/Fellowship",
-   "organizador": "ICMC-USP (Centro de Ciência para o Desenvolvimento FAPESP IntegraSanca)",
-   "areas": [
-    "Tecnologia e dados",
-    "Inteligência em saúde"
-   ],
-   "modalidade": "Presencial",
-   "cidade": "São Carlos",
-   "pais": "Brasil",
-   "abrangencia": "São Paulo/SP",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição por e-mail",
-   "custo": "Com bolsa",
-   "link": "https://oportunidades.fapesp.br/integrasanca-conectando-dados-transformando-sao-carlos/9854/",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Requisito: título de doutor. Pós-doutorado de 24 meses (R$ 12.570/mês) para integrar dados de saúde, educação e transporte da Prefeitura de São Carlos (lakehouse); exige doutorado em Ciência da Computação e experiência em integração de dados. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-07."
-  },
-  {
-   "titulo": "Bolsa TT-V em Ciência de Dados e Back-End – agentes de IA para materiais complexos de hospital e saúde",
-   "tipo": "Bolsa/Fellowship",
-   "organizador": "NeoPTO Propriedade Imaterial Ltda. (projeto PIPE/FAPESP)",
-   "areas": [
-    "Tecnologia e dados",
-    "Gestão hospitalar"
-   ],
-   "modalidade": "Online",
-   "cidade": "São Paulo",
-   "pais": "Brasil",
-   "abrangencia": "São Paulo/SP",
-   "idioma": "Português",
-   "data_inicio": "2026-12-01",
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição por e-mail",
-   "custo": "Com bolsa",
-   "link": "https://oportunidades.fapesp.br/agentes-de-inteligencia-artificial-para-materiais-complexos-de-hospital-e-saude-chm/10080/",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Requisito: formação em computação e experiência em back-end. Treinamento Técnico V, 40 h/semana em vaga on-line; exige graduação em Computação ou afim concluída até fev/2021, experiência em ciência de dados, back-end e IA, e residência no estado de SP. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-07."
   },
   {
    "titulo": "Bolsa TT-IV em Metagenômica – vírus emergentes em hemoterapia e transplante (Saúde Única)",
@@ -3883,7 +3738,7 @@
    "link": "https://oportunidades.fapesp.br/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
+   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-12."
   },
   {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
@@ -3952,13 +3807,13 @@
    "prazo_tipo": "inscrição",
    "custo": "Pago",
    "link": "https://eaesp.fgv.br/sites/default/files/uploads/2026-07/emba-saude-2027.1.pdf",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-11",
    "confianca": "media",
    "obs": "Requisito: 5 anos de formado(a) e experiência em liderança. Exige 5 anos de formado e experiência de liderança (provável barreira de elegibilidade); custo ~R$ 82 mil à vista; aulas presenciais quinzenais em SP."
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-11",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "tipo": "Congresso/Evento",
    "organizador": "Elsevier e Shanghai Jiao Tong University",
@@ -3982,7 +3837,7 @@
    "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única; inscrição antecipada de autores até 19/03/2027."
   },
   {
-   "verificado_em": "2026-12-06",
+   "verificado_em": "2026-12-12",
    "titulo": "4th International Conference on Vector-Borne Diseases 2027 (ICVBD 2027)",
    "tipo": "Congresso/Evento",
    "organizador": "Society for Vector Ecology – Indian Region (iSOVE) e Academy of Public Health Entomology (APHE)",
@@ -4001,8 +3856,8 @@
    "prazo_tipo": "Fim da inscrição regular (late registration)",
    "custo": "Pago",
    "link": "https://icvbd2027.aphe.org.in/",
-   "confianca": "media",
-   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados em 15/09/2026 e inscrição antecipada em 31/10/2026, conforme a SOVE. Alerta: o site do congresso não pôde ser aberto na revisão, e o prazo de 15/12/2026 para a inscrição regular não foi confirmado."
+   "confianca": "alta",
+   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página."
   },
   {
    "nivel": "Graduação ao pós-doutorado",
@@ -5170,132 +5025,6 @@
    "obs": "Autoinstrucional; voltado a gestores e profissionais envolvidos na atenção à saúde das pessoas privadas de liberdade."
   },
   {
-   "titulo": "Interculturalidade e Saúde dos Povos Indígenas",
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "60 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/47118",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Autoinstrucional; para profissionais, gestores, conselheiros de saúde e demais interessados no Subsistema de Atenção à Saúde Indígena. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
-  },
-  {
-   "titulo": "Equidade em Prática no Sistema Único de Saúde",
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "45 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/47097",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Autoinstrucional; voltado a trabalhadores e gestores que atuam nas políticas de promoção da equidade no SUS. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
-  },
-  {
-   "titulo": "Vigilância em Saúde das Populações Expostas a Agrotóxicos (VSPEA)",
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Saúde pública",
-    "Epidemiologia e vigilância"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "85 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/47133",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Autoinstrucional; foco em vigilância em saúde, saúde do trabalhador e APS nas secretarias municipais e estaduais, aberto a demais interessados. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
-  },
-  {
-   "titulo": "Monitoramento e Avaliação em Promoção da Saúde",
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "30 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/46888",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Autoinstrucional; para gestores de promoção da saúde e profissionais da atenção básica. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
-  },
-  {
-   "titulo": "População negra e quilombola e a bioética do cuidado: por uma saúde antirracista",
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-10",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "45 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/47138",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Autoinstrucional; para profissionais e estudantes da saúde e da assistência social. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (não verificável); confirme prazo e condições no site do organizador."
-  },
-  {
    "titulo": "Introducción a la atención primaria de la salud en el siglo XXI: principios e implementación",
    "tipo": "Curso/Certificação",
    "nivel": "Curso",
@@ -5794,6 +5523,575 @@
    "verificado_em": "2026-12-07",
    "confianca": "alta",
    "obs": "Curso autoinstrucional em quatro módulos: histórico da IA e grandes modelos de linguagem; engenharia de prompt e aplicações em saúde; riscos, ética e legislação; uso da IA pelo paciente na prática clínica. Público: trabalhadores, gestores, profissionais de TI e estudantes da área da saúde, com foco no SUS; sem pré-requisito formal. Inscrição com conta Acesso Fiocruz ou UNA-SUS. Em 07/12/2026 havia 4.454 inscritos para 50 mil vagas; a página não informa data de encerramento, e as inscrições podem fechar quando as vagas acabarem."
+  },
+  {
+   "titulo": "Vigilância em Saúde Pública (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "40 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/vigilancia-em-saude-publica/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Prazo de 60 dias para concluir a partir da inscrição na modalidade gratuita; a página não informa datas de turma.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Sala de Situação de Saúde (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Inteligência em saúde",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "30 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-de-sala-de-situacao/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Prazo de 60 dias para concluir a partir da inscrição; a página não informa datas de turma.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Análise de dados de saúde pública com R (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "30 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-analise-de-dados-r/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Dois módulos (ciclo básico e bioestatística, com séries temporais e detecção de surtos). Sem associação, prazo de 40 dias para concluir; sócios têm acesso sem prazo.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Preparação para Missões Internacionais da GOARN (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "20 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-goarn-proepi/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Prazo de conclusão definido na inscrição; acesso sem limite apenas para sócios.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Estatística para a saúde pública (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "20 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/estatistica-para-a-saude-publica/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Inclui 8 h de estudos de caso; prazo de 40 dias para concluir a partir da inscrição.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Geoprocessamento em Saúde (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "30 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/ead-de-geoprocessamento-em-saude/",
+   "verificado_em": "2026-12-08",
+   "confianca": "alta",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Página indica matrícula aberta; inclui 10 h de estudos de caso; prazo de 40 dias para concluir.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Boletins epidemiológicos: da redação à ação (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Inteligência em saúde",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "20 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/redacao-cientifica/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. A página informa 20 h/aula em um trecho e 8 h de conteúdo em outro; prazo de 40 dias para concluir.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Entomologia Aplicada à Saúde Pública (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Saúde Única",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "40 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-ead-entomologia/",
+   "verificado_em": "2026-12-08",
+   "confianca": "alta",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Página indica matrícula aberta; prazo de 60 dias para concluir. Há versão em espanhol no site da ProEpi.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Análise de Indicadores de Saúde (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Inteligência em saúde",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "8 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-indicadores-saude/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. A página não informa datas de turma.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Excel, TabWin e TabNet (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "12 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/ead-de-tabwin-tabnet-e-excel/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. Prazo de 30 dias para concluir a partir da inscrição.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Power BI do básico ao intermediário (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Tecnologia e dados",
+    "Inteligência em saúde"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "10 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/curso-power-bi/",
+   "verificado_em": "2026-12-08",
+   "confianca": "media",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro); gratuito, com certificado de conclusão. A página não informa datas de turma.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Etnicidad y Salud: curso introductorio (OPAS, 2026)",
+   "tipo": "Curso/Certificação",
+   "organizador": "OPAS/OMS (Campus Virtual de Saúde Pública)",
+   "areas": [
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Internacional",
+   "abrangencia": "América Latina e lusófonos",
+   "idioma": "Espanhol",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "6 h",
+   "certificado": true,
+   "link": "https://campus.paho.org/es/etnicidad-salud",
+   "verificado_em": "2026-12-08",
+   "confianca": "alta",
+   "obs": "Autoinstrucional, lançado em 02/12/2026; cinco módulos com questionários; certificado da OPAS após aprovação e resposta à pesquisa de qualidade.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "The fundamentals of yellow fever disease, surveillance and laboratory diagnosis (OpenWHO)",
+   "tipo": "Curso/Certificação",
+   "organizador": "OMS (OpenWHO)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde Única"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Internacional",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "6 h",
+   "certificado": true,
+   "link": "https://openwho.org/courses/yellow-fever-fundamentals",
+   "verificado_em": "2026-12-08",
+   "confianca": "alta",
+   "obs": "Autoinstrucional, também em francês; certificado com nota mínima de 80% na avaliação final e Open Badge.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Public health interventions in pandemics and epidemics (OpenWHO)",
+   "tipo": "Curso/Certificação",
+   "organizador": "OMS (OpenWHO)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Internacional",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "3 h",
+   "certificado": true,
+   "link": "https://openwho.org/courses/public-health-interventions",
+   "verificado_em": "2026-12-08",
+   "confianca": "alta",
+   "obs": "Autoinstrucional, também em francês; conteúdo produzido em 2017, conferir recomendações atuais da OMS; confirmação de participação ao concluir 80% do material.",
+   "nivel": "Curso"
+  },
+  {
+   "titulo": "Go.Data – Sarampo (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo), em parceria com CDC/TEPHINET",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Tecnologia e dados"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "10 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/go-data/",
+   "verificado_em": "2026-12-11",
+   "confianca": "alta",
+   "obs": "Cenário epidemiológico do sarampo, recomendações internacionais para eliminação e uso da ferramenta Go.Data na investigação de surtos, com estudos de caso. Prazo de 30 dias para concluir a partir da inscrição; exige cadastro no portal de ensino da ProEpi."
+  },
+  {
+   "titulo": "Joint response to zoonotic disease outbreaks (curso autoinstrucional OpenWHO – FAO, OMS e WOAH)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "OMS/OpenWHO, FAO e WOAH",
+   "areas": [
+    "Saúde Única",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": null,
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "2 h",
+   "certificado": true,
+   "link": "https://openwho.org/courses/reprep-zoonotic-outbreaks",
+   "verificado_em": "2026-12-11",
+   "confianca": "media",
+   "obs": "Introdução à resposta coordenada a surtos de zoonoses entre os setores de saúde animal, saúde pública e meio ambiente. Certificado de aproveitamento com nota mínima de 80% na avaliação final. A página não informa o título completo nem o custo; o título usado aqui segue o anúncio da OMS."
+  },
+  {
+   "titulo": "One Health at the human-animal-environment interface: operationalizing One Health for zoonoses (série de webinários OpenWHO)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "OMS/OpenWHO",
+   "areas": [
+    "Saúde Única"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": null,
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "2 h",
+   "certificado": true,
+   "link": "https://openwho.org/courses/human-animal-health-sectors",
+   "verificado_em": "2026-12-11",
+   "confianca": "media",
+   "obs": "Curso em formato de webinários sobre oficinas nacionais de integração (National Bridging Workshops), o guia tripartite de zoonoses, simulação transfronteiriça Quênia–Tanzânia e experiências de países. Certificado de participação ao concluir 100% do material. Título descritivo; a página não traz o título completo."
+  },
+  {
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "verificado_em": "2026-12-12",
+   "confianca": "alta",
+   "titulo": "Epi Info Básico (ProEpi)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "carga_horaria": "8 h",
+   "link": "https://proepi.org.br/epi-info-basico/",
+   "obs": "Autoinstrucional no portal de ensino da ProEpi (exige cadastro), com materiais para download e certificado de conclusão; na modalidade gratuita há 30 dias para concluir a partir da matrícula. Há versão em espanhol."
+  },
+  {
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "verificado_em": "2026-12-12",
+   "confianca": "alta",
+   "titulo": "Epi Info Intermediário (ProEpi)",
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "carga_horaria": "8 h",
+   "link": "https://proepi.org.br/epi-info-intermediario/",
+   "obs": "Autoinstrucional no portal da ProEpi, com certificado; 30 dias para concluir na modalidade gratuita. A página informa 8 h de conteúdo em uma seção e 20 h/aula em outra."
+  },
+  {
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "verificado_em": "2026-12-12",
+   "confianca": "alta",
+   "titulo": "Planejamento de Campanha Vacinal (ProEpi)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "carga_horaria": "10 h",
+   "link": "https://proepi.org.br/curso-de-planejamento-de-campanha-vacinal/",
+   "obs": "Para estudantes, profissionais e gestores da saúde; autoinstrucional, com certificado e 30 dias para concluir na modalidade gratuita. Há versão em espanhol."
+  },
+  {
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "verificado_em": "2026-12-12",
+   "confianca": "alta",
+   "titulo": "Painel de Indicadores em Power BI (ProEpi)",
+   "areas": [
+    "Tecnologia e dados",
+    "Inteligência em saúde"
+   ],
+   "carga_horaria": "5 h",
+   "link": "https://proepi.org.br/painel-de-indicadores/",
+   "obs": "Oito aulas sobre montagem e publicação de painel no Power BI a partir de dados em Excel, Google Planilhas ou Epi Info; certificado e 30 dias para concluir na modalidade gratuita."
+  },
+  {
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "verificado_em": "2026-12-12",
+   "confianca": "media",
+   "titulo": "HOPE – Saúde Mental (ProEpi)",
+   "areas": [
+    "Saúde pública"
+   ],
+   "carga_horaria": "8 h",
+   "link": "https://proepi.org.br/hope-saude-mental/",
+   "obs": "Curso no formato de formação de multiplicadores, com videoaulas e certificado; 30 dias para concluir na modalidade gratuita. A página não informa se a matrícula está aberta, só o botão de inscrição."
   }
  ],
  "notas": [
