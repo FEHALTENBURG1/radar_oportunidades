@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-12",
- "periodo_inicio": "2026-12-12",
- "periodo_fim": "2027-06-12",
+ "atualizado_em": "2026-12-13",
+ "periodo_inicio": "2026-12-13",
+ "periodo_fim": "2027-06-13",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -322,9 +322,9 @@
    "prazo_tipo": "Submissão de trabalhos (até 3 por inscrito); 1º lote de inscrição vai até 2027-01-18",
    "custo": "Pago",
    "link": "https://abrasco.org.br/10o-simbravisa-inscricoes-abertas-e-site-no-ar/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-13",
    "confianca": "alta",
-   "obs": "O evento é em agosto (fora da janela), mas os prazos de submissão e do 1º lote caem na janela; site oficial: https://simbravisa.org.br/."
+   "obs": "O evento é em agosto (fora da janela), mas os prazos de submissão e do 1º lote caem na janela; site oficial: https://simbravisa.org.br/. Valores do 1º lote de inscrição válidos até 18/01/2027 e submissão de resumos até 02/02/2027, conforme o calendário de eventos de 2027 da Abrasco (04/12/2026)."
   },
   {
    "titulo": "18ª Conferência Nacional de Saúde – Etapa Estadual/Distrital (DF)",
@@ -618,7 +618,7 @@
    "link": "https://us.pycon.org/",
    "verificado_em": "2026-12-11",
    "confianca": "alta",
-   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo."
+   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo. Alerta: página não verificável em 2026-12-13."
   },
   {
    "titulo": "CSTE 2027 Annual Conference",
@@ -1112,7 +1112,7 @@
    "link": "https://www.unasus.gov.br/cursos/curso/47136",
    "verificado_em": "2026-12-12",
    "confianca": "media",
-   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico).",
+   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico). Alerta: página não verificável em 2026-12-13.",
    "nivel": "Curso"
   },
   {
@@ -1862,7 +1862,7 @@
    "certificado": true,
    "link": "https://esr.rnp.br/curso/transformacao-digital-em-saude-dos-conceitos-a-pratica-sdi5/",
    "confianca": "media",
-   "obs": "As turmas abertas listadas terminam em 06/12 e 13/12/2026; conferir se haverá nova turma em 2027 antes de se matricular."
+   "obs": "As turmas abertas listadas terminam em 06/12 e 13/12/2026; conferir se haverá nova turma em 2027 antes de se matricular. Alerta: página não verificável em 2026-12-13."
   },
   {
    "tipo": "Curso/Certificação",
@@ -1887,7 +1887,7 @@
    "certificado": true,
    "link": "https://esr.rnp.br/curso/saude-e-tecnologia-caminhos-para-o-futuro-digital-sdi4/",
    "confianca": "media",
-   "obs": "As turmas atuais vão até 06/12 e 13/12/2026; a carga curta permite concluir agora ou aguardar a reabertura em 2027."
+   "obs": "As turmas atuais vão até 06/12 e 13/12/2026; a carga curta permite concluir agora ou aguardar a reabertura em 2027. Alerta: página não verificável em 2026-12-13."
   },
   {
    "tipo": "Curso/Certificação",
@@ -3091,7 +3091,7 @@
    "pais": "Brasil",
    "abrangencia": "Brasil",
    "idioma": "Português",
-   "verificado_em": "2026-12-12",
+   "verificado_em": "2026-12-13",
    "titulo": "IV KIC Saúde 2027 – Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde",
    "tipo": "Congresso/Evento",
    "nivel": "Seminário internacional",
@@ -3178,7 +3178,7 @@
    "link": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-12."
+   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-12. Alerta: página não verificável em 2026-12-13."
   },
   {
    "titulo": "Bolsa de Mestrado em Linguagem, Direito e Saúde Pública – terminologia e ontologia das arboviroses",
@@ -3738,7 +3738,7 @@
    "link": "https://oportunidades.fapesp.br/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-12."
+   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-12. Alerta: página não verificável em 2026-12-13."
   },
   {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
@@ -3813,7 +3813,7 @@
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-11",
+   "verificado_em": "2026-12-13",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "tipo": "Congresso/Evento",
    "organizador": "Elsevier e Shanghai Jiao Tong University",
@@ -3857,7 +3857,7 @@
    "custo": "Pago",
    "link": "https://icvbd2027.aphe.org.in/",
    "confianca": "alta",
-   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página."
+   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página. Alerta: página não verificável em 2026-12-13."
   },
   {
    "nivel": "Graduação ao pós-doutorado",
@@ -5493,7 +5493,7 @@
    "prazo_tipo": "Submissão de propostas de mesa-redonda, palestra, curso ou oficina (até 23h59, horário de Brasília)",
    "custo": "Não informado",
    "link": "https://abrasco.org.br/13o-epi-aberta-chamada-para-proposta-de-atividades/",
-   "verificado_em": "2026-12-07",
+   "verificado_em": "2026-12-13",
    "confianca": "alta",
    "obs": "Tema: \"Epidemiologia e o direito ao futuro: ciência, soberania, territórios e participação social\". Congresso de 13 a 15/10/2027, com pré-congresso em 11 e 12/10. Podem propor pesquisadores, docentes, estudantes de graduação e pós-graduação, profissionais e equipes do SUS, grupos de pesquisa e coletivos. As atividades são presenciais e autofinanciadas. Resultado até 31/03/2027. Prazos de resumos e de inscrição ainda não divulgados. Chamada completa: https://abrasco.org.br/wp-content/uploads/2026/12/Chamada_Atividades_13EPI_FINAL.docx.pdf"
   },
