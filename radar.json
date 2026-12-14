@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-13",
- "periodo_inicio": "2026-12-13",
- "periodo_fim": "2027-06-13",
+ "atualizado_em": "2026-12-14",
+ "periodo_inicio": "2026-12-14",
+ "periodo_fim": "2027-06-14",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -23,7 +23,7 @@
    "prazo_tipo": "inscrição",
    "custo": "Gratuito",
    "link": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-14",
    "confianca": "media",
    "obs": "Aberto a estudantes, profissionais, pesquisadores e clínicos, individual ou em equipe (3–5); candidaturas dez/2026 a 30/01/2027; sem taxa; Demo Day em Boston em 29/09/2027 com viagem por conta das equipes; há também polos em SP, Natal e Curitiba. Alerta: os polos definem calendário próprio; a página não traz datas nem prazo específicos do polo Brasília. Confirmar com o Ministério da Saúde. A página oficial lista quatro polos no Brasil (Brasília, Rio Grande do Norte, São Paulo e Curitiba); o polo São Paulo reúne FGV, InovaHC e MOSO Health Ventures, e o polo é escolhido na inscrição. As datas específicas do polo São Paulo não foram divulgadas."
   },
@@ -322,7 +322,7 @@
    "prazo_tipo": "Submissão de trabalhos (até 3 por inscrito); 1º lote de inscrição vai até 2027-01-18",
    "custo": "Pago",
    "link": "https://abrasco.org.br/10o-simbravisa-inscricoes-abertas-e-site-no-ar/",
-   "verificado_em": "2026-12-13",
+   "verificado_em": "2026-12-14",
    "confianca": "alta",
    "obs": "O evento é em agosto (fora da janela), mas os prazos de submissão e do 1º lote caem na janela; site oficial: https://simbravisa.org.br/. Valores do 1º lote de inscrição válidos até 18/01/2027 e submissão de resumos até 02/02/2027, conforme o calendário de eventos de 2027 da Abrasco (04/12/2026)."
   },
@@ -615,10 +615,10 @@
    "prazo": "2026-12-19",
    "prazo_tipo": "Chamada de propostas (palestras, charlas em espanhol, tutoriais e pôsteres)",
    "custo": "Pago",
-   "link": "https://us.pycon.org/",
-   "verificado_em": "2026-12-11",
+   "link": "https://us.pycon.org/2027/",
+   "verificado_em": "2026-12-14",
    "confianca": "alta",
-   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo. Alerta: página não verificável em 2026-12-13."
+   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo. Chamada aberta para palestras, tutoriais, pôsteres e charlas até 19/12/2026, conforme o blog oficial da PyCon US (nov/2026); evento no Long Beach Convention Center (Long Beach, EUA): tutoriais em 12 e 13/05, conferência de 14 a 16/05 e sprints em 17 e 18/05/2027."
   },
   {
    "titulo": "CSTE 2027 Annual Conference",
@@ -1112,7 +1112,7 @@
    "link": "https://www.unasus.gov.br/cursos/curso/47136",
    "verificado_em": "2026-12-12",
    "confianca": "media",
-   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico). Alerta: página não verificável em 2026-12-13.",
+   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico). Alerta: página não verificável em 2026-12-14.",
    "nivel": "Curso"
   },
   {
@@ -1842,57 +1842,6 @@
    "tipo": "Curso/Certificação",
    "nivel": "Curso",
    "cidade": null,
-   "data_inicio": "2026-04-01",
-   "data_fim": "2026-12-13",
-   "prazo": "2026-12-13",
-   "verificado_em": "2026-12-12",
-   "titulo": "Transformação Digital em Saúde: dos conceitos à prática",
-   "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
-   "areas": [
-    "Tecnologia e dados",
-    "Inteligência em saúde"
-   ],
-   "modalidade": "Online gravado (assíncrono)",
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "prazo_tipo": "Fim da turma aberta (30 h a concluir até 13/12/2026; sem turma 2027 anunciada)",
-   "custo": "Gratuito",
-   "carga_horaria": "30 h",
-   "certificado": true,
-   "link": "https://esr.rnp.br/curso/transformacao-digital-em-saude-dos-conceitos-a-pratica-sdi5/",
-   "confianca": "media",
-   "obs": "As turmas abertas listadas terminam em 06/12 e 13/12/2026; conferir se haverá nova turma em 2027 antes de se matricular. Alerta: página não verificável em 2026-12-13."
-  },
-  {
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "cidade": null,
-   "data_inicio": "2026-04-01",
-   "data_fim": "2026-12-13",
-   "prazo": "2026-12-13",
-   "verificado_em": "2026-12-12",
-   "titulo": "Saúde e Tecnologia: caminhos para o futuro digital",
-   "organizador": "Escola Superior de Redes (ESR/RNP), com MCTI",
-   "areas": [
-    "Tecnologia e dados"
-   ],
-   "modalidade": "Online gravado (microlearning)",
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "prazo_tipo": "Fim da turma aberta (15 h a concluir até 13/12/2026; sem turma 2027 anunciada)",
-   "custo": "Gratuito",
-   "carga_horaria": "15 h",
-   "certificado": true,
-   "link": "https://esr.rnp.br/curso/saude-e-tecnologia-caminhos-para-o-futuro-digital-sdi4/",
-   "confianca": "media",
-   "obs": "As turmas atuais vão até 06/12 e 13/12/2026; a carga curta permite concluir agora ou aguardar a reabertura em 2027. Alerta: página não verificável em 2026-12-13."
-  },
-  {
-   "tipo": "Curso/Certificação",
-   "nivel": "Curso",
-   "cidade": null,
    "data_inicio": null,
    "data_fim": null,
    "prazo": null,
@@ -2355,7 +2304,7 @@
    "link": "https://www.ppgenf.unb.br/",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08). Alerta: página não verificável em 2026-12-12."
+   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08). Alerta: página não verificável em 2026-12-14."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -2546,7 +2495,7 @@
    "custo": "Pago",
    "certificado": true,
    "link": "https://training.iarc.who.int/summer-school-in-lyon-calls",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-14",
    "confianca": "media",
    "obs": "Um módulo por participante (2 ou 4 semanas online seguidas de 5 dias presenciais em Lyon); datas dos módulos não informadas na página. Taxa escalonada pela renda do país da instituição (país de renda média-alta: EUR 900, ou EUR 400 para estudantes), mais viagem e hospedagem. Há bolsas limitadas da IARC, e o Brasil é um dos três países de renda média-alta elegíveis. Exige carta de apoio da chefia ou instituição, inglês fluente e certificado de curso preparatório online (GICR Module 0 ou trilha de prevenção). Tema restrito à epidemiologia do câncer."
   },
@@ -2767,7 +2716,7 @@
    "prazo_tipo": "inscrição por formulário online (sem data-limite informada)",
    "custo": "Pago",
    "link": "https://climate.sun.ac.za/uncategorized/healthcare-professionals-climate-change-summer-school-2027/",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-14",
    "confianca": "media",
    "obs": "Para clínicos, sanitaristas, gestores de serviços, docentes, pesquisadores e estudantes; taxa de R2 950, com desconto sob pedido; dá créditos de CPD. A página não diz se aceita participantes estrangeiros."
   },
@@ -3091,7 +3040,7 @@
    "pais": "Brasil",
    "abrangencia": "Brasil",
    "idioma": "Português",
-   "verificado_em": "2026-12-13",
+   "verificado_em": "2026-12-14",
    "titulo": "IV KIC Saúde 2027 – Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde",
    "tipo": "Congresso/Evento",
    "nivel": "Seminário internacional",
@@ -3109,7 +3058,7 @@
    "custo": "Não informado",
    "link": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ivkicsaude/14474",
    "confianca": "media",
-   "obs": "Seminário internacional em 18 e 19/03/2027 (datas pelo resumo publicado pela ISfTeH); sede ainda não confirmada (Rio de Janeiro ou Brasília) e modalidade não informada. Submissão de trabalhos até 15/12/2026 (prorrogada) e inscrição até 05/03/2027, com 200 vagas e conta no Campus Virtual Fiocruz. Custo não informado."
+   "obs": "Seminário internacional em 18 e 19/03/2027 (datas pelo resumo publicado pela ISfTeH); sede ainda não confirmada (Rio de Janeiro ou Brasília) e modalidade não informada. Submissão de trabalhos até 15/12/2026 (prorrogada) e inscrição até 05/03/2027, com 200 vagas e conta no Campus Virtual Fiocruz. Custo não informado. Prazo de submissão (15/12/2026, prorrogado) e de inscrição (05/03/2027) reconfirmados na página em 2026-12-14."
   },
   {
    "titulo": "PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
@@ -3178,7 +3127,7 @@
    "link": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-12. Alerta: página não verificável em 2026-12-13."
+   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-14."
   },
   {
    "titulo": "Bolsa de Mestrado em Linguagem, Direito e Saúde Pública – terminologia e ontologia das arboviroses",
@@ -3738,7 +3687,7 @@
    "link": "https://oportunidades.fapesp.br/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-12. Alerta: página não verificável em 2026-12-13."
+   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-14."
   },
   {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
@@ -3813,7 +3762,7 @@
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-13",
+   "verificado_em": "2026-12-14",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "tipo": "Congresso/Evento",
    "organizador": "Elsevier e Shanghai Jiao Tong University",
@@ -3857,7 +3806,7 @@
    "custo": "Pago",
    "link": "https://icvbd2027.aphe.org.in/",
    "confianca": "alta",
-   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página. Alerta: página não verificável em 2026-12-13."
+   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página. Alerta: página oficial não verificável em 2026-12-14; prazo da inscrição tardia (15/12/2026) e datas reconfirmados na divulgação da MESA (mesamalaria.org)."
   },
   {
    "nivel": "Graduação ao pós-doutorado",
@@ -5493,7 +5442,7 @@
    "prazo_tipo": "Submissão de propostas de mesa-redonda, palestra, curso ou oficina (até 23h59, horário de Brasília)",
    "custo": "Não informado",
    "link": "https://abrasco.org.br/13o-epi-aberta-chamada-para-proposta-de-atividades/",
-   "verificado_em": "2026-12-13",
+   "verificado_em": "2026-12-14",
    "confianca": "alta",
    "obs": "Tema: \"Epidemiologia e o direito ao futuro: ciência, soberania, territórios e participação social\". Congresso de 13 a 15/10/2027, com pré-congresso em 11 e 12/10. Podem propor pesquisadores, docentes, estudantes de graduação e pós-graduação, profissionais e equipes do SUS, grupos de pesquisa e coletivos. As atividades são presenciais e autofinanciadas. Resultado até 31/03/2027. Prazos de resumos e de inscrição ainda não divulgados. Chamada completa: https://abrasco.org.br/wp-content/uploads/2026/12/Chamada_Atividades_13EPI_FINAL.docx.pdf"
   },
