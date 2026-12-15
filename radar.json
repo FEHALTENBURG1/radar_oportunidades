@@ -772,13 +772,13 @@
    "idioma": "Espanhol",
    "data_inicio": "2027-04-27",
    "data_fim": "2027-04-28",
-   "prazo": "2026-12-09",
-   "prazo_tipo": "Submissão de resumos (via EasyChair)",
+   "prazo": "2026-12-21",
+   "prazo_tipo": "Submissão de resumos (prorrogada, via EasyChair)",
    "custo": "Pago",
    "link": "https://conferenciasp.rcm.upr.edu/",
-   "verificado_em": "2026-12-08",
+   "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Tema 'Transformar para trascender'; o prazo de resumos fecha em 9/12/2026 e os apresentadores aceitos pagam inscrição. Alerta: página não verificável em 2026-12-07."
+   "obs": "Tema 'Transformar para trascender'; prazo de resumos prorrogado para 21/12/2026, conforme a chamada oficial no EasyChair (https://easychair.org/cfp/VIICPSP_2027). Os apresentadores aceitos pagam inscrição."
   },
   {
    "titulo": "CAIS 2027 – Congreso Argentino de Informática y Salud (56 JAIIO)",
@@ -2441,13 +2441,13 @@
    "idioma": "Inglês",
    "data_inicio": "2027-06-14",
    "data_fim": "2027-06-17",
-   "prazo": "2026-12-09",
-   "prazo_tipo": "submissão",
+   "prazo": "2026-12-16",
+   "prazo_tipo": "Submissão de pôsteres, demonstrações e Student Track (prorrogada)",
    "custo": "Não informado",
    "link": "https://dphconf.org/",
-   "verificado_em": "2026-12-08",
+   "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Temas incluem vigilância de doenças e preparação para pandemias, IA em saúde pública, Saúde Única digital e governança de dados. Pôsteres, demonstrações e Student Track até 09/12/2026 (a página do EasyChair também menciona 16/12/2026; adotou-se a data mais restritiva); oficinas com chamada própria até 23/12/2026; early bird até 31/03/2027. Valores de inscrição não informados na página consultada. Dia do estudante em 14/06 e conferência principal de 15 a 17/06/2027."
+   "obs": "Temas incluem vigilância de doenças e preparação para pandemias, IA em saúde pública, Saúde Única digital e governança de dados. Pôsteres, demonstrações e Student Track até 16/12/2026, prazo prorrogado conforme a chamada oficial no EasyChair (https://easychair.org/cfp/dph2027); oficinas com chamada própria até 23/12/2026; early bird até 31/03/2027. Valores de inscrição não informados na página consultada. Dia do estudante em 14/06 e conferência principal de 15 a 17/06/2027."
   },
   {
    "titulo": "IARC Summer School 2027 – Introduction to Cancer Epidemiology / Implementing Cancer Prevention and Early Detection",
