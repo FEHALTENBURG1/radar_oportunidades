@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-14",
- "periodo_inicio": "2026-12-14",
- "periodo_fim": "2027-06-14",
+ "atualizado_em": "2026-12-15",
+ "periodo_inicio": "2026-12-15",
+ "periodo_fim": "2027-06-15",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -322,7 +322,7 @@
    "prazo_tipo": "Submissão de trabalhos (até 3 por inscrito); 1º lote de inscrição vai até 2027-01-18",
    "custo": "Pago",
    "link": "https://abrasco.org.br/10o-simbravisa-inscricoes-abertas-e-site-no-ar/",
-   "verificado_em": "2026-12-14",
+   "verificado_em": "2026-12-15",
    "confianca": "alta",
    "obs": "O evento é em agosto (fora da janela), mas os prazos de submissão e do 1º lote caem na janela; site oficial: https://simbravisa.org.br/. Valores do 1º lote de inscrição válidos até 18/01/2027 e submissão de resumos até 02/02/2027, conforme o calendário de eventos de 2027 da Abrasco (04/12/2026)."
   },
@@ -618,7 +618,7 @@
    "link": "https://us.pycon.org/2027/",
    "verificado_em": "2026-12-14",
    "confianca": "alta",
-   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo. Chamada aberta para palestras, tutoriais, pôsteres e charlas até 19/12/2026, conforme o blog oficial da PyCon US (nov/2026); evento no Long Beach Convention Center (Long Beach, EUA): tutoriais em 12 e 13/05, conferência de 14 a 16/05 e sprints em 17 e 18/05/2027."
+   "obs": "Não é um evento de saúde; entra pela frente de ciência de dados/Python, e o prazo da chamada está próximo. Chamada aberta para palestras, tutoriais, pôsteres e charlas até 19/12/2026, conforme o blog oficial da PyCon US (nov/2026); evento no Long Beach Convention Center (Long Beach, EUA): tutoriais em 12 e 13/05, conferência de 14 a 16/05 e sprints em 17 e 18/05/2027. Alerta: página não verificável em 2026-12-15."
   },
   {
    "titulo": "CSTE 2027 Annual Conference",
@@ -1087,32 +1087,6 @@
    "verificado_em": "2026-12-03",
    "confianca": "alta",
    "obs": "Oferta 2026A com 10 mil vagas; inscrição até 29/01/2027.",
-   "nivel": "Curso"
-  },
-  {
-   "titulo": "Fundamentos da Gestão em Saúde",
-   "tipo": "Curso/Certificação",
-   "organizador": "Fiocruz Brasília / UNA-SUS",
-   "areas": [
-    "Gestão hospitalar",
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "Brasil",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-14",
-   "prazo_tipo": "inscrição",
-   "custo": "Gratuito",
-   "carga_horaria": "15 h",
-   "certificado": true,
-   "link": "https://www.unasus.gov.br/cursos/curso/47136",
-   "verificado_em": "2026-12-12",
-   "confianca": "media",
-   "obs": "Curso curto voltado a preceptores do SUS; matrícula até 14/12/2026 (prazo ampliado na página em 2026-12-06). Alerta: Público-alvo declarado: preceptores da rede pública de saúde. Oferta 2026A com 55 mil vagas (não 'curso curto' genérico). Alerta: página não verificável em 2026-12-14.",
    "nivel": "Curso"
   },
   {
@@ -1964,7 +1938,7 @@
    "certificado": false,
    "link": "https://learning.ecdc.europa.eu/enrol/index.php?id=199",
    "confianca": "media",
-   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado. Alerta: página não verificável em 2026-12-12."
+   "obs": "O ECDC descreve o curso como aberto a todos, sem pré-requisitos; lançado em 2019 e sem menção a certificado, então convém conferir se continua no Learning Portal. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); a notícia oficial (2019, atualizada em 2025) não informa custo nem certificado. Alerta: página não verificável em 2026-12-15."
   },
   {
    "tipo": "Curso/Certificação",
@@ -1990,7 +1964,7 @@
    "certificado": false,
    "link": "https://learning.ecdc.europa.eu/enrol/index.php?id=478",
    "confianca": "media",
-   "obs": "8 módulos sobre revisões intra e pós-ação (IAR/AAR) de emergências; matrícula gratuita anunciada em 2021, sem menção a certificado. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); custo e certificado não constam na notícia oficial. Alerta: página não verificável em 2026-12-12."
+   "obs": "8 módulos sobre revisões intra e pós-ação (IAR/AAR) de emergências; matrícula gratuita anunciada em 2021, sem menção a certificado. Alerta: Não verificável: o Learning Portal do ECDC exige login (SSO); custo e certificado não constam na notícia oficial. Alerta: página não verificável em 2026-12-15."
   },
   {
    "tipo": "Curso/Certificação",
@@ -2304,7 +2278,7 @@
    "link": "https://www.ppgenf.unb.br/",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08). Alerta: página não verificável em 2026-12-14."
+   "obs": "Existe edital semestral para ingresso no 2º semestre (Edital 001/2026), mas não consegui abrir o PDF para confirmar as datas do ciclo anterior. Data em data_inicio informada só como mês (2027-08). Alerta: página não verificável em 2026-12-15."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -2768,7 +2742,7 @@
    "link": "https://openwho.org/courses/air-pollution-health-workers",
    "verificado_em": "2026-12-04",
    "confianca": "media",
-   "obs": "Para trabalhadores da saúde, incluindo enfermeiros; autoinstrucional, cerca de 4 h, com certificado da OMS a partir de 80% na avaliação final. A página não informa idiomas nem custo."
+   "obs": "Para trabalhadores da saúde, incluindo enfermeiros; autoinstrucional, cerca de 4 h, com certificado da OMS a partir de 80% na avaliação final. A página não informa idiomas nem custo. Alerta: página não verificável em 2026-12-15."
   },
   {
    "titulo": "Human Health and Climate Change (UN CC:Learn / OMS)",
@@ -2792,7 +2766,7 @@
    "link": "https://uncclearn.org/courses/human-health-and-climate-change",
    "verificado_em": "2026-12-04",
    "confianca": "media",
-   "obs": "Aberto a qualquer pessoa; certificado OMS/UNITAR com nota acima de 70%. Não há versão em português, e a página não informa custo."
+   "obs": "Aberto a qualquer pessoa; certificado OMS/UNITAR com nota acima de 70%. Não há versão em português, e a página não informa custo. Alerta: página não verificável em 2026-12-15."
   },
   {
    "pais": "Brasil",
@@ -2862,7 +2836,7 @@
    "custo": "Gratuito",
    "link": "https://mpea.uff.br/editais-2026/",
    "confianca": "media",
-   "obs": "Previsão pelo Edital 08/2026 (turma sede, inscrições de 25 a 31/05/2026); para graduados em Enfermagem. Número de vagas, taxa e exigência de experiência não foram reconferidos no edital nesta revisão. As turmas COREN-MG/PA são restritas a convênios e não entram aqui."
+   "obs": "Previsão pelo Edital 08/2026 (turma sede, inscrições de 25 a 31/05/2026); para graduados em Enfermagem. Número de vagas, taxa e exigência de experiência não foram reconferidos no edital nesta revisão. As turmas COREN-MG/PA são restritas a convênios e não entram aqui. Alerta: página não verificável em 2026-12-15."
   },
   {
    "pais": "Brasil",
@@ -2886,7 +2860,7 @@
    "custo": "Gratuito",
    "link": "https://mpea.uff.br/editais-2026/",
    "confianca": "media",
-   "obs": "Previsão pelo Edital 06/2026 (turma sede, inscrições de 01 a 30/06/2026); para enfermeiros, com projeto vinculado às linhas do programa. Número de vagas e demais requisitos não foram reconferidos no edital nesta revisão. As turmas COREN-MG/PA e PQI são restritas e não entram aqui."
+   "obs": "Previsão pelo Edital 06/2026 (turma sede, inscrições de 01 a 30/06/2026); para enfermeiros, com projeto vinculado às linhas do programa. Número de vagas e demais requisitos não foram reconferidos no edital nesta revisão. As turmas COREN-MG/PA e PQI são restritas e não entram aqui. Alerta: página não verificável em 2026-12-15."
   },
   {
    "pais": "Brasil",
@@ -3040,7 +3014,7 @@
    "pais": "Brasil",
    "abrangencia": "Brasil",
    "idioma": "Português",
-   "verificado_em": "2026-12-14",
+   "verificado_em": "2026-12-15",
    "titulo": "IV KIC Saúde 2027 – Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde",
    "tipo": "Congresso/Evento",
    "nivel": "Seminário internacional",
@@ -3058,7 +3032,7 @@
    "custo": "Não informado",
    "link": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ivkicsaude/14474",
    "confianca": "media",
-   "obs": "Seminário internacional em 18 e 19/03/2027 (datas pelo resumo publicado pela ISfTeH); sede ainda não confirmada (Rio de Janeiro ou Brasília) e modalidade não informada. Submissão de trabalhos até 15/12/2026 (prorrogada) e inscrição até 05/03/2027, com 200 vagas e conta no Campus Virtual Fiocruz. Custo não informado. Prazo de submissão (15/12/2026, prorrogado) e de inscrição (05/03/2027) reconfirmados na página em 2026-12-14."
+   "obs": "Seminário internacional em 18 e 19/03/2027 (datas pelo resumo publicado pela ISfTeH); sede ainda não confirmada (Rio de Janeiro ou Brasília) e modalidade não informada. Submissão de trabalhos até 15/12/2026 (prorrogada) e inscrição até 05/03/2027, com 200 vagas e conta no Campus Virtual Fiocruz. Custo não informado. Prazo de submissão (15/12/2026, prorrogado) e de inscrição (05/03/2027) reconfirmados na página em 2026-12-15."
   },
   {
    "titulo": "PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
@@ -3127,7 +3101,7 @@
    "link": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-14."
+   "obs": "Doutorado direto (R$ 5.790/mês) para graduados na área da saúde nos últimos 5 anos, com disponibilidade para o projeto; inclui curso de R e análise de coorte. Uma vaga anterior do mesmo projeto temático encerrou em 15/04/2026 (Agência FAPESP, 08/04/2026); confirmar se a publicação atual segue aberta e se a data de conclusão da graduação atende ao limite de 5 anos. Exige dedicação integral em São Paulo. Alerta: a página oficial não pôde ser aberta na revisão de 05/12/2026 (item não verificável, não necessariamente errado); confirmar no link antes de se candidatar. Alerta: página não verificável em 2026-12-15."
   },
   {
    "titulo": "Bolsa de Mestrado em Linguagem, Direito e Saúde Pública – terminologia e ontologia das arboviroses",
@@ -3666,30 +3640,6 @@
    "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte."
   },
   {
-   "titulo": "Bolsa de Doutorado em Vigilância de Patógenos – IA e metagenômica para descoberta de alvos vacinais",
-   "tipo": "Bolsa/Fellowship",
-   "organizador": "Instituto Butantan (FAPESP)",
-   "areas": [
-    "Epidemiologia e vigilância",
-    "Tecnologia e dados",
-    "Saúde Única"
-   ],
-   "modalidade": "Presencial",
-   "cidade": "São Paulo",
-   "pais": "Brasil",
-   "abrangencia": "São Paulo/SP",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-14",
-   "prazo_tipo": "inscrição por e-mail",
-   "custo": "Com bolsa",
-   "link": "https://oportunidades.fapesp.br/aplicacao-de-inteligencia-artificial-na-identificacao-de-novos-genomas-e-na-aceleracao-da-descoberta-de-alvos-vacinais-para-microrganismos-nao-caracterizados/10070/",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Requisito: mestrado e perfil de bioinformática/bancada. Doutorado (R$ 5.790/mês); formação em bioinformática, computação, genômica, biologia ou afins e programação em Perl, Python ou R; inclui trabalho de bancada. Alerta: página não conferida pelo revisor em 2026-12-05; confirmar na fonte. Alerta: página não verificável em 2026-12-14."
-  },
-  {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
    "tipo": "Pós-graduação",
    "nivel": "Doutorado",
@@ -3806,7 +3756,7 @@
    "custo": "Pago",
    "link": "https://icvbd2027.aphe.org.in/",
    "confianca": "alta",
-   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página. Alerta: página oficial não verificável em 2026-12-14; prazo da inscrição tardia (15/12/2026) e datas reconfirmados na divulgação da MESA (mesamalaria.org)."
+   "obs": "Congresso em Udaipur (Bamboo Saa Resort) sobre ecologia e controle de vetores e doenças transmitidas por vetores; resumos encerrados. A inscrição tardia vai de 01/11 a 15/12/2026, conforme o site do congresso (conferido em 2026-12-12); depois disso, só inscrição no local, com vagas limitadas. Valores não informados na página. Alerta: página oficial não verificável em 2026-12-15; prazo da inscrição tardia (15/12/2026) e datas reconfirmados na divulgação da MESA (mesamalaria.org)."
   },
   {
    "nivel": "Graduação ao pós-doutorado",
@@ -4216,7 +4166,7 @@
    "custo": "Com bolsa",
    "link": "https://www.pasteur.fr/fr/nous-connaitre/nos-missions/lenseignement/formations/cours-pasteur/omi-pasteur-course-pandemies-origine-reponse-et-preparation",
    "confianca": "media",
-   "obs": "Curso sobre emergência de doenças infecciosas e preparação para pandemias, com 36 vagas; segundo a página, a OMI cobre inscrição, hospedagem e viagem, mas o local aparece de forma contraditória (OMI-México e château Arenberg). A página indica ainda '4 dias' para um curso de 8 a 10/03/2027; candidatos fora da Rede Pasteur escrevem para smsi@openmedicalinstitute.org."
+   "obs": "Curso sobre emergência de doenças infecciosas e preparação para pandemias, com 36 vagas; segundo a página, a OMI cobre inscrição, hospedagem e viagem, mas o local aparece de forma contraditória (OMI-México e château Arenberg). A página indica ainda '4 dias' para um curso de 8 a 10/03/2027; candidatos fora da Rede Pasteur escrevem para smsi@openmedicalinstitute.org. Alerta: página não verificável em 2026-12-15."
   },
   {
    "nivel": "Pesquisadores",
@@ -6041,6 +5991,128 @@
    "carga_horaria": "8 h",
    "link": "https://proepi.org.br/hope-saude-mental/",
    "obs": "Curso no formato de formação de multiplicadores, com videoaulas e certificado; 30 dias para concluir na modalidade gratuita. A página não informa se a matrícula está aberta, só o botão de inscrição."
+  },
+  {
+   "titulo": "Chamada CNPq nº 33/2026 – Bolsas de Produtividade (PQ, DT e PQ-Sr)",
+   "tipo": "Bolsa/Fellowship",
+   "nivel": "Doutorado concluído",
+   "organizador": "CNPq",
+   "areas": [
+    "Saúde pública",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Presencial",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": "2027-08-01",
+   "data_fim": null,
+   "prazo": "2027-01-07",
+   "prazo_tipo": "Submissão de proposta (até 23h59, horário de Brasília)",
+   "custo": "Com bolsa",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
+   "verificado_em": "2026-12-15",
+   "confianca": "alta",
+   "obs": "Requisito: título de doutor, vínculo formal com a instituição executora e Currículo Lattes atualizado. Para PQ e DT nível C, doutorado concluído até 2024; PQ-Sr exige ao menos 20 anos como bolsista PQ ou DT. Chamada de todas as áreas do conhecimento, não específica de saúde; uma proposta por pessoa. Bolsas a partir de 01/08/2027, por 36 a 60 meses conforme o nível. Divulgada pela Abrasco nas oportunidades de dezembro de 2026."
+  },
+  {
+   "titulo": "HGHI-Salata Burke Climate and Health Fellowship 2027–2029 (Harvard)",
+   "tipo": "Bolsa/Fellowship",
+   "nivel": "Pós-doutorado",
+   "organizador": "Harvard Global Health Institute e Salata Institute",
+   "areas": [
+    "Saúde e clima",
+    "Saúde pública"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Boston",
+   "pais": "EUA",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-09-01",
+   "data_fim": null,
+   "prazo": "2027-01-03",
+   "prazo_tipo": "Candidatura (até 23h59, horário da costa leste dos EUA)",
+   "custo": "Com bolsa",
+   "link": "https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/",
+   "verificado_em": "2026-12-10",
+   "confianca": "alta",
+   "obs": "Requisito: título de doutor ou equivalente obtido entre maio de 2022 e agosto de 2027 e compromisso de um docente de Harvard como mentor. Pesquisa em mudança do clima e saúde humana; US$ 90 mil por ano, por dois anos, com residência na região de Boston e dedicação mínima de 75%. Estrangeiros podem concorrer se puderem obter visto J-1. A outra bolsa Burke (Global Health) é restrita a docentes de Harvard. Dados da cópia da página de 10/12/2026; prazo também informado pela Abrasco em 14/12/2026."
+  },
+  {
+   "titulo": "Saúde e Sociedade – número especial \"Saúde Bucal, Sociedade e Políticas Públicas\"",
+   "tipo": "Chamada de trabalhos",
+   "organizador": "Revista Saúde e Sociedade (FSP-USP e APSP)",
+   "areas": [
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": "2026-12-31",
+   "prazo_tipo": "Submissão de artigos",
+   "custo": "Não informado",
+   "link": "https://revistas.usp.br/sausoc/en/announcement",
+   "verificado_em": "2026-12-15",
+   "confianca": "media",
+   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. A chamada consta na página da revista; o prazo de 31/12/2026 vem da lista de oportunidades da Abrasco (14/12/2026), pois a página de avisos não o exibe. Confirmar prazo, normas e eventuais taxas antes de submeter."
+  },
+  {
+   "titulo": "Programa de Aperfeiçoamento em Saúde Digital II (UNA-SUS/UFMA)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "UFMA / UNA-SUS e Ministério da Saúde",
+   "areas": [
+    "Tecnologia e dados",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "180 h (12 cursos independentes)",
+   "certificado": true,
+   "link": "https://www.unasus.gov.br/noticia/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line",
+   "verificado_em": "2026-12-15",
+   "confianca": "media",
+   "obs": "Cursos autoinstrucionais independentes; os quatro primeiros (Inteligência Artificial na Saúde, Transformação Digital no Setor da Saúde, Saúde Digital Inclusiva e conceitos de Saúde Digital) abriram em 17/08/2026 e os demais seriam liberados aos poucos. Aberto a profissionais, gestores, estudantes e pesquisadores. Matrícula pelo portal https://seidigi.ufma.br, com cadastro. A notícia oficial não informa data-limite de matrícula; confirmar no portal se segue aberta."
+  },
+  {
+   "titulo": "Rastreamento de Contatos (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "carga_horaria": "10 h",
+   "certificado": true,
+   "link": "https://proepi.org.br/en/curso-rastreamento-de-contatos/",
+   "verificado_em": "2026-12-15",
+   "confianca": "media",
+   "obs": "Seis aulas sobre investigação de caso, identificação de contatos e uso e instalação do Go.Data, com estudo de caso e certificado; 30 dias para concluir a partir da inscrição. Material elaborado no contexto da covid-19. A página tem botão de matrícula, mas não informa data de encerramento. Há versão em espanhol no site da ProEpi."
   }
  ],
  "notas": [
@@ -6060,6 +6132,7 @@
   "A cobertura de São Paulo concentra-se em instituições com páginas bem indexadas (FAPESP, USP e Einstein), com predomínio de especializações pagas e de bolsas vinculadas a projetos, e omite cursos e eventos de secretarias municipais, do CVE-SP e de associações locais.",
   "Parte dos itens de São Paulo não pôde ser conferida na página oficial durante a revisão e permanece com confiança média, de modo que prazos, valores e requisitos devem ser confirmados antes da inscrição.",
   "A cobertura de saúde pública privilegia cursos autoinstrucionais da UNA-SUS e da OPAS e congressos da Europa e da América do Norte, com poucas ofertas presenciais de municípios, estados e associações brasileiras, sobretudo no Distrito Federal.",
-  "Em Saúde Única predominam cursos em inglês ou espanhol de organismos internacionais e chamadas de pesquisa que exigem consórcio ou doutorado, e são escassos os eventos e cursos nacionais com datas publicadas nas interfaces de saúde animal, ambiental e alimentar."
+  "Em Saúde Única predominam cursos em inglês ou espanhol de organismos internacionais e chamadas de pesquisa que exigem consórcio ou doutorado, e são escassos os eventos e cursos nacionais com datas publicadas nas interfaces de saúde animal, ambiental e alimentar.",
+  "Nas atualizações automáticas, parte das páginas oficiais só pode ser aberta quando é localizada pelo mecanismo de busca, e algumas são lidas em cópia armazenada de dias anteriores; por isso, o alerta de página não verificável não indica que a oferta tenha sido encerrada."
  ]
 }
