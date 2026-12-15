@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Ao usar os dados, a estrutura ou o método deste radar, cite-o como indicado abaixo."
+title: "Radar de oportunidades: cursos, eventos, pós-graduação e chamadas em saúde pública"
+type: dataset
+authors:
+  - family-names: Haltenburg
+    given-names: Fernanda
+    affiliation: SETia
+date-released: 2026-12-05
+url: "https://fehaltenburg1.github.io/radar_oportunidades/"
+repository-code: "https://github.com/FEHALTENBURG1/radar_oportunidades"
+keywords:
+  - saúde pública
+  - vigilância em saúde
+  - epidemiologia
+  - Saúde Única
+  - oportunidades acadêmicas

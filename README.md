@@ -6,6 +6,20 @@ Página com cursos, eventos, pós-graduação, hackathons, bolsas e chamadas em 
 
 Página publicada: https://fehaltenburg1.github.io/radar_oportunidades/
 
+## Como citar
+
+Primeira publicação: 5 de dezembro de 2026, neste repositório.
+
+**ABNT (NBR 6023)**
+
+HALTENBURG, Fernanda. **Radar de oportunidades**: cursos, eventos, pós-graduação e chamadas em saúde pública. Brasília: SETia, 2026. Disponível em: https://fehaltenburg1.github.io/radar_oportunidades/. Acesso em: dia mês ano.
+
+**Vancouver**
+
+Haltenburg F. Radar de oportunidades: cursos, eventos, pós-graduação e chamadas em saúde pública [Internet]. Brasília: SETia; 2026 [citado em dia mês ano]. Disponível em: https://fehaltenburg1.github.io/radar_oportunidades/
+
+Ao reutilizar os dados, a estrutura ou o método deste radar em outro projeto, cite a fonte e indique a autoria de Fernanda Haltenburg. O arquivo `CITATION.cff` traz os mesmos dados em formato lido pelo GitHub (botão "Cite this repository").
+
 ## Cobertura
 
 - Regiões locais: Brasília/DF, Rio de Janeiro/RJ e São Paulo/SP (município e estado), com seletor na própria página. O endereço terminado em `#rio` abre direto no Rio, e o terminado em `#sp`, em São Paulo.
