@@ -5271,6 +5271,28 @@
    "verificado_em": "2026-12-15",
    "confianca": "media",
    "obs": "Requisito: título de doutor. Prazo conforme a lista oficial de oportunidades da FAPESP (https://oportunidades.fapesp.br/). A página da vaga não abriu em 2026-12-15; conferir nela requisitos, valor e forma de inscrição."
+  },
+  {
+   "titulo": "MLHC 2027 – Machine Learning for Healthcare: chamada de artigos",
+   "tipo": "Chamada de trabalhos",
+   "organizador": "Machine Learning for Healthcare (MLHC)",
+   "areas": [
+    "Tecnologia e dados"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Zurique",
+   "pais": "Suíça",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-08-11",
+   "data_fim": "2027-08-13",
+   "prazo": "2027-04-16",
+   "prazo_tipo": "submissão de artigos",
+   "custo": "Não informado",
+   "link": "https://mlhc.org",
+   "verificado_em": "2026-12-15",
+   "confianca": "alta",
+   "obs": "Conferência sobre aprendizado de máquina aplicado à saúde, na ETH Zurich. Submissões de 30/03 a 16/04/2027, com resultado em 02/07/2027. A página ainda não informa valores, possibilidade de participação on-line nem prazo da trilha de resumos clínicos."
   }
  ],
  "notas": [
