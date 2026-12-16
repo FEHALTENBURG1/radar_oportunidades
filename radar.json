@@ -28,6 +28,30 @@
    "obs": "Aberto a estudantes, profissionais, pesquisadores e clínicos, individual ou em equipe (3–5); candidaturas dez/2026 a 30/01/2027; sem taxa; Demo Day em Boston em 29/09/2027 com viagem por conta das equipes; há também polos em SP, Natal e Curitiba. Alerta: os polos definem calendário próprio; a página não traz datas nem prazo específicos do polo Brasília. Confirmar com o Ministério da Saúde. A página oficial lista quatro polos no Brasil (Brasília, Rio Grande do Norte, São Paulo e Curitiba); o polo São Paulo reúne FGV, InovaHC e MOSO Health Ventures, e o polo é escolhido na inscrição. As datas específicas do polo São Paulo não foram divulgadas."
   },
   {
+   "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Curitiba/FEMPAR)",
+   "tipo": "Hackathon/Desafio",
+   "organizador": "Harvard T.H. Chan School of Public Health – Health Systems Innovation Lab (polo Curitiba: Faculdade Evangélica Mackenzie do Paraná, FEMPAR)",
+   "areas": [
+    "Tecnologia e dados",
+    "Gestão hospitalar",
+    "Inteligência em saúde"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Curitiba",
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Inglês/Português",
+   "data_inicio": "2027-04-16",
+   "data_fim": "2027-04-17",
+   "prazo": "2027-01-30",
+   "prazo_tipo": "inscrição",
+   "custo": "Gratuito",
+   "link": "https://www.mackenzie.br/fempar/graduacao/hackathon",
+   "verificado_em": "2026-12-15",
+   "confianca": "alta",
+   "obs": "Aberto a estudantes e profissionais de qualquer área, individualmente ou em equipe; vagas limitadas. O prazo de 30/01/2027 e a gratuidade constam na página de Harvard; a página da FEMPAR informa abertura em 01/12/2026, sem data de encerramento. A inscrição é feita no formulário geral do HSIL, com escolha do polo: https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form. Há também polos em Brasília, São Paulo e Rio Grande do Norte. Etapas seguintes: bootcamps em abril e maio, desenvolvimento de 24/05 a 18/06 e Demo Day em Boston em 29/09/2027, com viagem por conta das equipes. Contato: hackathon.fempar@mackenzie.br."
+  },
+  {
    "titulo": "SER 2027 Annual Meeting – submissão de resumos",
    "tipo": "Chamada de trabalhos",
    "organizador": "Society for Epidemiologic Research (SER)",
