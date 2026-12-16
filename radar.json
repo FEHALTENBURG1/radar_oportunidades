@@ -3023,16 +3023,16 @@
     "Tecnologia e dados",
     "Inteligência em saúde"
    ],
-   "modalidade": "A confirmar",
-   "cidade": null,
-   "data_inicio": "2027-03-18",
+   "modalidade": "Híbrido",
+   "cidade": "Rio de Janeiro",
+   "data_inicio": "2027-03-17",
    "data_fim": "2027-03-19",
-   "prazo": "2026-12-15",
-   "prazo_tipo": "submissão de trabalhos (prorrogada)",
-   "custo": "Não informado",
-   "link": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ivkicsaude/14474",
-   "confianca": "media",
-   "obs": "Seminário internacional em 18 e 19/03/2027 (datas pelo resumo publicado pela ISfTeH); sede ainda não confirmada (Rio de Janeiro ou Brasília) e modalidade não informada. Submissão de trabalhos até 15/12/2026 (prorrogada) e inscrição até 05/03/2027, com 200 vagas e conta no Campus Virtual Fiocruz. Custo não informado. Prazo de submissão (15/12/2026, prorrogado) e de inscrição (05/03/2027) reconfirmados na página em 2026-12-15."
+   "prazo": "2027-03-05",
+   "prazo_tipo": "inscrição",
+   "custo": "Gratuito",
+   "link": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ivkicsaude",
+   "confianca": "alta",
+   "obs": "Seminário internacional da ENSP/Fiocruz em parceria com a ISfTeH, presencial e on-line. Sede: Auditório Ivo Pitanguy, Hospital Municipal Souza Aguiar, Praça da República, 111, Centro, Rio de Janeiro. Programação: 30 anos da ISfTeH no Brasil (17/03); inteligência artificial, robótica e gestão da informação em saúde (18/03); biotecnologia, direitos, ética, dados e cuidado (19/03). Para pesquisadores, estudantes, profissionais e gestores; 200 vagas, com 145 inscritos na consulta. Submissão de trabalhos prorrogada até 15/12/2026, às 23h59; pareceres até 29/01/2027. Inscrição até 05/03/2027."
   },
   {
    "titulo": "PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
