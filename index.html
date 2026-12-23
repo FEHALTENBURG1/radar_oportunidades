@@ -66,7 +66,10 @@ p{text-wrap:pretty}
 .tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:22px;border-bottom:1px solid #2b4d70}
 .tab{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tab[aria-current=page]{color:#fff;border-color:var(--sun);font-weight:600}
-@media(max-width:600px){.top .wrap{grid-template-columns:1fr}}
+.lede .curta{display:none}
+@media(max-width:600px){.top .wrap{grid-template-columns:1fr}.top .wrap>div:last-child{display:none}
+.lede{margin:10px 0 16px}.lede .longa{display:none}.lede .curta{display:inline}
+.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;-webkit-mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent);mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent)}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;margin-bottom:0;white-space:nowrap}}
 </style>
 <header class="band top">
   <div class="wrap">
@@ -129,7 +132,7 @@ p{text-wrap:pretty}
 .sels label{display:grid;gap:6px;font-size:var(--t1);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
 select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) - var(--pad));padding:0 10px;background:var(--card);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400}
 .pfoot{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;border-top:1px solid var(--line);margin:4px -16px -16px;padding:12px 16px;position:sticky;bottom:-16px;background:var(--card)}
-@media(max-width:600px){.btn .lab{display:none}.btn{padding:0 14px}.pfoot .btn{flex:1}}
+@media(max-width:600px){.lnk{margin-left:auto}.btn .lab{display:none}.btn{padding:0 14px}.pfoot .btn{flex:1}}
 </style>
 <section class="band filters" aria-label="Busca e filtros">
   <div class="wrap">
@@ -155,13 +158,11 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
 
 <style>
 .list{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:clamp(12px,3vw,32px);padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.item{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:clamp(12px,3vw,32px);padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:var(--fh,110px)}
 .item.hl{background:light-dark(#fff1f5,#2a1424);border-radius:var(--r);padding-inline:12px;margin-inline:-12px}
 .when b{display:block;font-variant-numeric:tabular-nums;font-size:30px;font-weight:300;line-height:1;white-space:nowrap}
 .when span{font-size:13px;color:var(--mute);display:block;margin-top:4px}
 .when.urg b{color:var(--urg)}
-.when.urg span::before{content:"Prazo próximo";display:block;font-weight:600;color:var(--urg)}
-@media(max-width:600px){.when.urg span::before{display:inline;content:"Prazo próximo · "}}
 .item h3{margin:0 0 4px;font-size:19px;font-weight:600;line-height:1.3;text-wrap:balance;max-width:60ch}
 .item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline}
 .org{color:var(--mute);font-size:15px;margin:0 0 8px}
@@ -172,11 +173,25 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
 .conf{font-size:13px;color:var(--mute);margin-top:6px}
 .empty{padding:40px 0;color:var(--mute)}
 .empty .btn{margin-top:12px}
-.cal{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.cal a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);text-decoration:none;font-size:var(--t2);color:var(--ink)}
-.cal a:hover{border-color:var(--ink)}
-.cal a:active,.fav:active{transform:scale(.97)}
-.fav{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:15px}
+.cal{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.ver{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:24px;background:var(--acc);color:var(--on-acc);font-weight:600;text-decoration:none;transition:transform .12s}
+.ver:hover{text-decoration:underline;text-underline-offset:3px}
+.ver:active,.fav:active,.ag summary:active{transform:scale(.97)}
+.ag{position:relative}
+.ag summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:24px;border:1px solid var(--line);cursor:pointer;list-style:none;font-size:var(--t3);white-space:nowrap;touch-action:manipulation}
+.ag summary::-webkit-details-marker{display:none}
+.ag[open] .chev{rotate:180deg}
+.ag div{position:absolute;z-index:2;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--sh)}
+.ag a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:calc(var(--r) - var(--pad));text-decoration:none}
+.ag a:hover{background:var(--card2)}
+.fav{display:inline-grid;place-items:center;width:48px;height:48px;padding:0;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:22px;line-height:1}
+.obs.corta{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.ler{display:block;min-height:44px;margin:-6px 0 -10px;padding:0;border:0;background:none;color:var(--ink);font-size:var(--t2);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ler[hidden]{display:none}
+.mais{display:grid;justify-items:center;gap:12px;padding:24px 0 0}
+.mais[hidden]{display:none}
+.mais p{margin:0;font-size:var(--t2);color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.cal{flex-wrap:nowrap}.ver{flex:1;padding:0 12px;white-space:nowrap}.ag summary{padding:0 14px}.ag summary .lg,.ag summary .chev{display:none}.ag summary .ag1{text-transform:capitalize}}
 .fav[aria-pressed=true]{background:var(--urg);border-color:var(--urg);color:light-dark(#fff,#0a2540);font-weight:600}
 .salvos{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;margin:0 0 8px;border:1px solid var(--pink);border-radius:12px}
 .salvos[hidden]{display:none}.salvos p{margin:0;flex:1 1 240px}
@@ -184,10 +199,11 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
 .salvos button.p{background:var(--acc);border-color:var(--acc);color:var(--on-acc);font-weight:600}
 @media(max-width:600px){.item{grid-template-columns:1fr;gap:6px}.when b{font-size:24px;display:inline}.when span{display:inline;margin-left:8px}}
 </style>
-<main class="band" style="padding-top:20px">
+<main class="band" style="padding-top:4px;scroll-margin-top:var(--fh,110px)">
   <div class="wrap">
-    <div class="salvos" id="salvosBar" hidden><p id="salvosTxt">Dê like (♡ Curtir) nos itens que interessam em qualquer aba. Eles ficam guardados neste navegador.</p><button type="button" class="p" id="mail">Enviar por e-mail</button><button type="button" id="copiar">Copiar lista</button><button type="button" id="limpar">Esvaziar meu radar</button><span id="salvosMsg" role="status"></span></div>
+    <div class="salvos" id="salvosBar" hidden><p id="salvosTxt">Dê like (♡) nos itens que interessam em qualquer aba. Eles ficam guardados neste navegador.</p><button type="button" class="p" id="mail">Enviar por e-mail</button><button type="button" id="copiar">Copiar lista</button><button type="button" id="limpar">Esvaziar meu radar</button><span id="salvosMsg" role="status"></span></div>
     <ol class="list" id="list"></ol>
+    <div class="mais" id="mais" hidden><p id="maisTxt" role="status"></p><button class="btn" type="button" id="bMais">Mostrar mais 20</button></div>
     <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
   </div>
 </main>
@@ -244,6 +260,7 @@ const ABAS={
  onl:{h:'Eventos e cursos on-line',f:online,l:`${AREAS_TXT} Congressos, cursos, pós-graduações a distância e desafios que acontecem totalmente on-line, no Brasil e no exterior.`},
  cur:{h:'Cursos e certificações',f:i=>i.tipo==='Curso/Certificação',l:'Cursos de epidemiologia e vigilância, de tecnologia e dados aplicados à saúde e de Saúde Única, on-line ou presenciais, no Brasil e no exterior.'},
  su:{h:'Oportunidades em Saúde Única',f:i=>(i.areas||[]).includes('Saúde Única'),l:'Zoonoses, interface humano-animal-ambiente, resistência antimicrobiana, vigilância de patógenos, vetores e saúde ambiental, em todas as abrangências.'}};
+const CURTA={df:'Somente oportunidades do Distrito Federal.',rj:'Somente do município e do estado do Rio de Janeiro.',sp:'Somente do município e do estado de São Paulo.',nac:'Presenciais ou híbridas em todo o Brasil, além de chamadas e bolsas brasileiras.',int:'No exterior, na América Latina e nos países lusófonos.',onl:'Totalmente on-line, no Brasil e no exterior.',cur:'Epidemiologia, dados aplicados à saúde e Saúde Única.',su:'Zoonoses, resistência antimicrobiana, vetores e saúde ambiental.',fav:'Os itens que você curtiu, guardados neste navegador.'};
 for(const k of ['df','rj','sp'])ABAS[k].l=`${AREAS_TXT} Somente oportunidades do ${REG[k].txt}.`;
 let FAV=new Set();try{FAV=new Set(JSON.parse(localStorage.getItem('radar_salvos')||'[]'))}catch(_){}
 const guardaFav=()=>{try{localStorage.setItem('radar_salvos',JSON.stringify([...FAV]))}catch(_){};document.getElementById('nfav').textContent=FAV.size};
@@ -254,7 +271,8 @@ function abre(t){
   st.aba=t;const A=ABAS[t];
   document.querySelectorAll('.tab').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   ITENS=TODOS.filter(A.f);
-  document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=A.l;
+  document.getElementById('h1').textContent=A.h;document.getElementById('lede').innerHTML=`<span class="longa">${esc(A.l)}</span><span class="curta">${esc(CURTA[t])}</span>`;
+  {const n=document.querySelector('.tabs'),a=n.querySelector('[aria-current=page]');n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}
   document.getElementById('salvosBar').hidden=t!=='fav';
   st.abr='';popula();sincroniza();kpis();tudo();
 }
@@ -285,20 +303,28 @@ function agenda(i){
   const loc=[i.cidade,i.pais].filter(Boolean).join(', ')||i.modalidade||'';
   const g='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:nome,dates:ymd(ini)+'/'+ymd(fimEx),details:det,location:loc});
   const o='https://outlook.live.com/calendar/0/action/compose?'+new URLSearchParams({allday:'true',subject:nome,startdt:iso(ini),enddt:iso(fimEx),body:det,location:loc});
-  return `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">+ Outlook</a>`;
+  return `<details class="ag"><summary aria-label="Adicionar à agenda: ${esc(i.titulo)}"><span><span class="lg">Adicionar à </span><span class="ag1">agenda</span></span><svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></summary><div><a href="${esc(g)}" target="_blank" rel="noopener">Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">Outlook</a></div></details>`;
 }
+const PAG=20;let vis=PAG,LISTA=[];
+const favTxt=b=>{const on=FAV.has(b.dataset.l);b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'};
+function mede(){document.querySelectorAll('.obs.corta').forEach(o=>{o.nextElementSibling.hidden=o.scrollHeight<=o.clientHeight+1})}
+function rodape(){const n=Math.min(vis,LISTA.length),r=LISTA.length-n;document.getElementById('mais').hidden=!r;
+  document.getElementById('maisTxt').textContent=`Mostrando ${n} de ${LISTA.length}`;document.getElementById('bMais').textContent=`Mostrar mais ${Math.min(PAG,r)}`}
+function mostra(ate){const de=vis;vis=ate;document.getElementById('list').insertAdjacentHTML('beforeend',LISTA.slice(de,vis).map(cartao).join(''));mede();rodape();return LISTA[de]}
 function lista(){
-  const L=filtra();
-  ativos(L.length);
+  const L=LISTA=filtra();
+  ativos(L.length);rodape();
   const el=document.getElementById('list');
-  if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡ Curtir) nos itens que interessam.</li>':'<li class="empty">Nenhuma oportunidade com esses filtros.<br><button class="btn" type="button" data-limpar>Limpar busca e filtros</button></li>';return}
-  el.innerHTML=L.map(i=>{const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
+  if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡) nos itens que interessam.</li>':'<li class="empty">Nenhuma oportunidade com esses filtros.<br><button class="btn" type="button" data-limpar>Limpar busca e filtros</button></li>';return}
+  el.innerHTML=L.slice(0,vis).map(cartao).join('');mede();
+}
+function cartao(i){const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
    const datas=i.data_inicio?('Realização: '+fmt(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+fmt(i.data_fim):'')):'';
    return `<li class="item" id="it-${i.id}"><div class="when${w.u?' urg':''}"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></div><div>
    <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.titulo)}</a></h3>
    <p class="org">${esc(i.organizador)}${i.cidade?' · '+esc(i.cidade):''}${i.pais?' · '+esc(i.pais):''}</p>
    <ul class="tags"><li class="t" style="background:${T.c}">${esc(i.nivel||i.tipo)}</li>${(i.areas||[]).map(a=>`<li>${esc(a)}</li>`).join('')}<li>${esc(i.modalidade)}</li><li>${esc(i.custo)}</li>${i.idioma?`<li>${esc(i.idioma)}</li>`:''}${i.carga_horaria?`<li>${esc(i.carga_horaria)}</li>`:''}</ul>
-   ${i.obs?`<p class="obs">${esc(i.obs)}</p>`:''}<p class="conf">${esc(datas)}${datas?' · ':''}Conferido em ${esc(fmt(i.verificado_em))}${i.confianca==='media'?' · confirmar na fonte':''}</p><div class="cal"><button type="button" class="fav" data-l="${esc(i.link)}" aria-pressed="${FAV.has(i.link)}">${FAV.has(i.link)?'♥ Curtido':'♡ Curtir'}</button>${agenda(i)}</div></div></li>`}).join('');
+   ${i.obs?`<p class="obs corta" id="ob-${i.id}">${esc(i.obs)}</p><button type="button" class="ler" aria-expanded="false" aria-controls="ob-${i.id}" hidden>Ler mais</button>`:''}<p class="conf">${esc(datas)}${datas?' · ':''}Conferido em ${esc(fmt(i.verificado_em))}${i.confianca==='media'?' · confirmar na fonte':''}${/Alerta:/.test(i.obs||'')?' · há um alerta nas observações':''}</p><div class="cal"><a class="ver" href="${esc(i.link)}" target="_blank" rel="noopener" aria-label="Ver página oficial: ${esc(i.titulo)}">Ver página oficial</a><button type="button" class="fav" data-l="${esc(i.link)}" aria-label="Curtir: ${esc(i.titulo)}" aria-pressed="${FAV.has(i.link)}">${FAV.has(i.link)?'♥':'♡'}</button>${agenda(i)}</div></div></li>`
 }
 function radar(){
   const s=document.getElementById('rsvg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
@@ -331,7 +357,7 @@ function kpis(){
   document.getElementById('k2').textContent=ab.filter(i=>{const d=i.prazo?dias(i.prazo):null;return d!==null&&d<=30}).length;
   document.getElementById('k3').textContent=ab.filter(i=>/Gratuito|bolsa/i.test(i.custo)).length;
 }
-function tudo(){lista();radar()}
+function tudo(){vis=PAG;lista();radar()}
 const NOMES={area:'Área',abr:'Abrangência',mod:'Modalidade',custo:'Custo'};
 function ativos(n){
   const f=[];
@@ -341,7 +367,7 @@ function ativos(n){
   if(st.q)f.push(['q','“'+st.q+'”']);
   const nf=f.filter(x=>x[0]!=='q').length,b=document.getElementById('nFiltros');b.hidden=!nf;b.textContent=nf;
   document.getElementById('bFiltros').setAttribute('aria-label','Filtros'+(nf?', '+nf+' ativo'+(nf>1?'s':''):''));
-  document.getElementById('fmeta').innerHTML=`<span class="count">${n} de ${ITENS.length} oportunidades</span>`+f.map(([k,v])=>`<button class="pill" type="button" data-rm="${k}" aria-label="Remover filtro ${esc(v)}">${esc(v)}<span aria-hidden="true">✕</span></button>`).join('')+(f.length>1?'<button class="lnk" type="button" data-limpar>Limpar tudo</button>':'');
+  document.getElementById('fmeta').innerHTML=`<span class="count">${n} de ${ITENS.length} oportunidades</span>`+(f.length>1?'<button class="lnk" type="button" data-limpar>Limpar tudo</button>':'')+f.map(([k,v])=>`<button class="pill" type="button" data-rm="${k}" aria-label="Remover filtro ${esc(v)}">${esc(v)}<span aria-hidden="true">✕</span></button>`).join('');
 }
 function sincroniza(){
   document.getElementById('q').value=st.q;
@@ -354,7 +380,7 @@ function remove(k){if(k==='abertos')st.abertos=true;else st[k]='';sincroniza();t
 const bF=document.getElementById('bFiltros'),pn=document.getElementById('painel');
 function painel(v){pn.hidden=!v;bF.setAttribute('aria-expanded',v);if(v)pn.querySelector('button').focus()}
 bF.addEventListener('click',()=>painel(pn.hidden));
-document.getElementById('bVer').addEventListener('click',()=>{painel(false);bF.focus();document.querySelector('main').scrollIntoView({behavior:'smooth',block:'start'})});
+document.getElementById('bVer').addEventListener('click',()=>{painel(false);bF.focus({preventScroll:true});altura();document.querySelector('main').scrollIntoView({behavior:'smooth',block:'start'})});
 document.getElementById('bLimpar').addEventListener('click',limpa);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!pn.hidden){painel(false);bF.focus()}});
 document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){remove(r.dataset.rm);return}if(e.target.closest('[data-limpar]'))limpa()});
@@ -363,12 +389,12 @@ document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;tu
 document.getElementById('soAbertos').addEventListener('click',e=>{st.abertos=!st.abertos;e.currentTarget.setAttribute('aria-pressed',st.abertos);tudo()});
 document.getElementById('tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.tipo=b.dataset.t;document.querySelectorAll('#tipos button').forEach(x=>x.setAttribute('aria-pressed',x===b));tudo()});
 [['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo']].forEach(([id,k])=>document.getElementById(id).addEventListener('change',e=>{st[k]=e.target.value;tudo()}));
-document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
+document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const pos=LISTA.findIndex(i=>i.id===c.dataset.id);if(pos>=vis)mostra(Math.ceil((pos+1)/PAG)*PAG);const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
   document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'})});
 addEventListener('hashchange',()=>{if(TODOS.length)rota()});
 document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const l=b.dataset.l;
   if(FAV.has(l))FAV.delete(l);else FAV.add(l);guardaFav();
-  if(st.aba==='fav'){ITENS=TODOS.filter(ABAS.fav.f);kpis();tudo()}else{b.setAttribute('aria-pressed',FAV.has(l));b.textContent=FAV.has(l)?'♥ Curtido':'♡ Curtir'}});
+  if(st.aba==='fav'){ITENS=TODOS.filter(ABAS.fav.f);kpis();lista();radar()}else document.querySelectorAll('.fav').forEach(favTxt)});
 const dmy=s=>{const d=pd(s);return d?String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear():''};
 function textoSalvos(){
   const L=TODOS.filter(i=>FAV.has(i.link)).sort((a,b)=>(a.prazo||a.data_inicio||'9').localeCompare(b.prazo||b.data_inicio||'9'));
@@ -388,6 +414,13 @@ document.getElementById('mail').addEventListener('click',async()=>{if(!FAV.size)
   else location.href='mailto:?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(t)});
 document.getElementById('limpar').addEventListener('click',()=>{if(!FAV.size||!confirm('Tirar todos os itens do seu radar?'))return;FAV.clear();guardaFav();if(st.aba==='fav'){ITENS=[];kpis();tudo()}});
 guardaFav();
+document.getElementById('bMais').addEventListener('click',()=>{const i=mostra(vis+PAG),a=i&&document.querySelector('#it-'+i.id+' h3 a');if(a)a.focus({preventScroll:true})});
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.ler');if(!b)return;const f=b.previousElementSibling.classList.toggle('corta');b.setAttribute('aria-expanded',!f);b.textContent=f?'Ler mais':'Ler menos'});
+document.addEventListener('click',e=>{document.querySelectorAll('.ag[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ag a'))d.open=false})});
+addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.ag[open]').forEach(d=>{d.open=false;d.querySelector('summary').focus()})});
+addEventListener('resize',mede);
+function altura(){if(pn.hidden)document.documentElement.style.setProperty('--fh',document.querySelector('.filters').offsetHeight+'px')}
+new ResizeObserver(altura).observe(document.querySelector('.filters'));if(document.fonts)document.fonts.ready.then(mede);
 document.getElementById('copiaPix').addEventListener('click',e=>{const bt=e.currentTarget,k=document.getElementById('pix').textContent;
   const ok=()=>{bt.textContent='Chave copiada';setTimeout(()=>bt.textContent='Copiar chave Pix',2500)};
   const manual=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('pix'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);bt.textContent='Selecionada: copie com Ctrl+C'};
