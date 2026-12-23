@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a2540">
 <title>Radar de oportunidades</title>
 <link rel="icon" type="image/svg+xml" href="assets/SETia_icone_arredondado.svg">
 <meta name="author" content="Fernanda Haltenburg (SETia)">
@@ -15,18 +16,23 @@
    PICTURE: varredura circular com 4 setores (tipos) e anéis de 30/90/180 dias.
    COLOUR and TYPE: mar profundo #0a2540, céu #8fd3ff, branco, rosa-sinal #ff5c8a; Hanken Grotesk 300 grande + 400/600.
    LAYOUT: faixa escura com título e radar; faixa de filtros; lista com prazos em destaque à esquerda. */
-:root{color-scheme:light dark;--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--sun:#ffd166;--bg:light-dark(#ffffff,#07182b);--ink:light-dark(#0d1b2a,#e8f1f8);--mute:light-dark(#4a5a6a,#9fb3c6);--line:light-dark(#d9e2ea,#1f3a55);--card:light-dark(#ffffff,#0c2138)}
+:root{color-scheme:light dark;--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--sun:#ffd166;--bg:light-dark(#ffffff,#07182b);--ink:light-dark(#0d1b2a,#e8f1f8);--mute:light-dark(#4a5a6a,#9fb3c6);--line:light-dark(#d9e2ea,#1f3a55);--card:light-dark(#ffffff,#0c2138);--card2:light-dark(#f4f7fa,#10294a);--acc:light-dark(#0a2540,#8fd3ff);--on-acc:light-dark(#ffffff,#0a2540);--urg:light-dark(#c2185b,#ff7aa2);--r:14px;--pad:6px;--t1:12px;--t2:14px;--t3:16px;--t4:17px;--sh:0 1px 2px rgb(10 37 64/.06),0 4px 14px rgb(10 37 64/.08)}
+@supports (color:color-mix(in oklch,red,blue)){:root{--line:color-mix(in oklch,var(--ink) 14%,transparent)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2{font-weight:300;line-height:1.05;text-wrap:balance;margin:0}
 a{color:inherit}
 button,select,input{font:inherit;font-size:16px}
+button,a,select{touch-action:manipulation}
+p{text-wrap:pretty}
 :focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 .fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .scroll{overflow-x:auto}
+@media (prefers-contrast:more){:root{--line:var(--ink);--mute:var(--ink)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -36,10 +42,14 @@ button,select,input{font:inherit;font-size:16px}
 .top{background:var(--sea);color:#fff}
 .top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .top h1{font-size:clamp(32px,4.6vw,52px)}
+#nfav{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;padding:0 6px;border-radius:11px;background:#12395f;font-size:var(--t1);font-variant-numeric:tabular-nums}
+.upd{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:16px;background:#12395f;color:#cfe6f7;font-size:var(--t2)}
+.upd::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun)}
+.upd b{color:#fff;font-weight:600}
 .lede{color:#cfe6f7;max-width:46ch;margin:16px 0 22px}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
 .kpis li{border-top:1px solid #2b4d70;padding-top:10px}
-.kpis b{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:300;color:var(--sky);line-height:1.1}
+.kpis b{display:block;font-variant-numeric:tabular-nums;font-size:clamp(26px,3.4vw,38px);font-weight:300;color:var(--sky);line-height:1.1}
 .kpis span{font-size:14px;color:#cfe6f7}
 .meta{font-size:13px;color:#9fc3df;margin-top:18px}
 #radar{min-height:clamp(320px,42vw,520px)}
@@ -54,7 +64,7 @@ button,select,input{font:inherit;font-size:16px}
 @media(max-width:600px){.tab{flex:1 1 auto;justify-content:center;padding:0 10px;font-size:15px}.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
 :root{--gold:#d4a843}
 .tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:22px;border-bottom:1px solid #2b4d70}
-.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tab{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tab[aria-current=page]{color:#fff;border-color:var(--sun);font-weight:600}
 @media(max-width:600px){.top .wrap{grid-template-columns:1fr}}
 </style>
@@ -66,6 +76,7 @@ button,select,input{font:inherit;font-size:16px}
         <span class="cur">Curadoria<b>Fernanda Haltenburg</b></span>
       </a>
       <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a><a class="tab" href="#meu-radar" data-t="fav">♥ Meu radar <span id="nfav">0</span></a></nav>
+      <p class="upd" id="upd">Atualizado em: <b>…</b></p>
       <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
       <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
       <ul class="kpis">
@@ -83,67 +94,101 @@ button,select,input{font:inherit;font-size:16px}
 </header>
 
 <style>
-.filters{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2;padding-block:16px}
-.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.frow+.frow{margin-top:10px}
-.search{flex:1 1 260px;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 14px;background:var(--card);color:var(--ink)}
-.chip{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
-select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--card);color:var(--ink)}
-.count{font-size:14px;color:var(--mute);margin-left:auto}
-@media(max-width:900px){.filters{position:static}}
-@media(max-width:600px){.frow select{flex:1 1 45%}}
+.filters{position:sticky;top:0;z-index:3;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line)}
+.filters::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;background:linear-gradient(var(--bg),transparent);pointer-events:none}
+.fbar{display:flex;gap:10px;align-items:center}
+.sbox{position:relative;flex:1 1 auto}
+.sbox svg{position:absolute;left:14px;top:50%;translate:0 -50%;color:var(--mute);pointer-events:none}
+.search{width:100%;min-height:48px;border:1px solid var(--line);border-radius:var(--r);padding:0 14px 0 42px;background:var(--card2);color:var(--ink)}
+.search:focus{background:var(--card)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-weight:600;white-space:nowrap;transition:transform .12s,background .12s}
+.btn:active{transform:scale(.97);background:var(--card2)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.btn .n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--acc);color:var(--on-acc);font-size:var(--t1);font-variant-numeric:tabular-nums}
+.btn .n[hidden]{display:none}
+.btn[aria-expanded=true]{background:var(--card2)}
+.btn[aria-expanded=true] .chev{rotate:180deg}
+.chev{transition:rotate .2s}
+.fmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.fmeta:empty{display:none}
+.count{font-size:var(--t2);color:var(--mute);font-variant-numeric:tabular-nums;margin-right:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 6px 0 12px;border-radius:18px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:var(--t2);cursor:pointer}
+.pill span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:12px}
+.pill:hover span{background:var(--line)}
+.lnk{background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:var(--t2);min-height:36px;padding:0 6px;cursor:pointer}
+.panel{margin-top:12px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--sh);max-height:min(70vh,620px);overflow:auto;overscroll-behavior:contain}
+.panel[hidden]{display:none}
+.panel fieldset{border:0;margin:0 0 16px;padding:0}
+.panel legend{font-size:var(--t1);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on-acc);font-weight:600}
+.chip[aria-pressed=true]::before{content:"✓ "}
+.sels{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sels label{display:grid;gap:6px;font-size:var(--t1);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) - var(--pad));padding:0 10px;background:var(--card);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400}
+.pfoot{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;border-top:1px solid var(--line);margin:4px -16px -16px;padding:12px 16px;position:sticky;bottom:-16px;background:var(--card)}
+@media(max-width:600px){.btn .lab{display:none}.btn{padding:0 14px}.pfoot .btn{flex:1}}
 </style>
-<section class="band filters" aria-label="Filtros">
+<section class="band filters" aria-label="Busca e filtros">
   <div class="wrap">
-    <div class="frow">
-      <input id="q" class="search" type="search" placeholder="Buscar por nome, organizador, cidade…" aria-label="Buscar">
-      <button class="chip" id="soAbertos" aria-pressed="true">Só prazos abertos</button>
+    <div class="fbar">
+      <div class="sbox"><svg width="18" height="18" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M29 27.586l-7.552-7.552a11.018 11.018 0 1 0-1.414 1.414L27.586 29zM4 13a9 9 0 1 1 9 9 9.01 9.01 0 0 1-9-9z"/></svg>
+      <input id="q" class="search" type="search" placeholder="Buscar por nome, organizador, cidade…" aria-label="Buscar oportunidades"></div>
+      <button class="btn" id="bFiltros" type="button" aria-expanded="false" aria-controls="painel"><svg width="18" height="18" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M18 28h-4a2 2 0 0 1-2-2v-7.59L4.59 11A2 2 0 0 1 4 9.59V6a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v3.59a2 2 0 0 1-.59 1.41L20 18.41V26a2 2 0 0 1-2 2zM6 6v3.59l8 8V26h4v-8.41l8-8V6z"/></svg><span class="lab">Filtros</span><span class="n" id="nFiltros" hidden></span><svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></button>
     </div>
-    <div class="frow" id="tipos" role="group" aria-label="Tipo"></div>
-    <div class="frow">
-      <select id="fArea" aria-label="Área"><option value="">Todas as áreas</option></select>
-      <select id="fAbr" aria-label="Abrangência"><option value="">Toda abrangência</option></select>
-      <select id="fMod" aria-label="Modalidade"><option value="">Qualquer modalidade</option></select>
-      <select id="fCusto" aria-label="Custo"><option value="">Qualquer custo</option></select>
-      <span class="count" id="count"></span>
+    <div class="fmeta" id="fmeta" aria-live="polite"></div>
+    <div class="panel" id="painel" hidden>
+      <fieldset><legend>Prazo</legend><div class="chips"><button class="chip" id="soAbertos" type="button" aria-pressed="true">Só prazos abertos</button></div></fieldset>
+      <fieldset><legend>Tipo</legend><div class="chips" id="tipos"></div></fieldset>
+      <div class="sels">
+        <label>Área<select id="fArea"><option value="">Todas as áreas</option></select></label>
+        <label>Abrangência<select id="fAbr"><option value="">Toda abrangência</option></select></label>
+        <label>Modalidade<select id="fMod"><option value="">Qualquer modalidade</option></select></label>
+        <label>Custo<select id="fCusto"><option value="">Qualquer custo</option></select></label>
+      </div>
+      <div class="pfoot"><button class="btn" type="button" id="bLimpar">Limpar filtros</button><button class="btn pri" type="button" id="bVer">Ver resultados</button></div>
     </div>
   </div>
 </section>
 
 <style>
 .list{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:clamp(12px,3vw,32px);padding:20px 0;border-bottom:1px solid var(--line);scroll-margin-top:200px}
-.item.hl{background:light-dark(#fff1f5,#2a1424)}
-.when b{display:block;font-size:30px;font-weight:300;line-height:1;white-space:nowrap}
+.item{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:clamp(12px,3vw,32px);padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.item.hl{background:light-dark(#fff1f5,#2a1424);border-radius:var(--r);padding-inline:12px;margin-inline:-12px}
+.when b{display:block;font-variant-numeric:tabular-nums;font-size:30px;font-weight:300;line-height:1;white-space:nowrap}
 .when span{font-size:13px;color:var(--mute);display:block;margin-top:4px}
-.when.urg b{color:var(--pink)}
-.item h3{margin:0 0 4px;font-size:19px;font-weight:600;line-height:1.3}
+.when.urg b{color:var(--urg)}
+.when.urg span::before{content:"Prazo próximo";display:block;font-weight:600;color:var(--urg)}
+@media(max-width:600px){.when.urg span::before{display:inline;content:"Prazo próximo · "}}
+.item h3{margin:0 0 4px;font-size:19px;font-weight:600;line-height:1.3;text-wrap:balance;max-width:60ch}
 .item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline}
 .org{color:var(--mute);font-size:15px;margin:0 0 8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;padding:0;list-style:none}
 .tags li{font-size:13px;padding:2px 10px;border-radius:12px;border:1px solid var(--line);max-width:100%;overflow-wrap:anywhere}
 .tags li.t{border-color:#0a2540;color:#0a2540;font-weight:600}
-.obs{font-size:15px;margin:0;max-width:75ch}
+.obs{font-size:15px;margin:0;max-width:65ch}
 .conf{font-size:13px;color:var(--mute);margin-top:6px}
 .empty{padding:40px 0;color:var(--mute)}
+.empty .btn{margin-top:12px}
 .cal{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.cal a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);text-decoration:none;font-size:15px}
-.cal a.g{background:var(--sea);border-color:var(--sea);color:#fff}
-.cal a:hover{border-color:var(--pink)}
+.cal a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);text-decoration:none;font-size:var(--t2);color:var(--ink)}
+.cal a:hover{border-color:var(--ink)}
+.cal a:active,.fav:active{transform:scale(.97)}
 .fav{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:15px}
-.fav[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+.fav[aria-pressed=true]{background:var(--urg);border-color:var(--urg);color:light-dark(#fff,#0a2540);font-weight:600}
 .salvos{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;margin:0 0 8px;border:1px solid var(--pink);border-radius:12px}
 .salvos[hidden]{display:none}.salvos p{margin:0;flex:1 1 240px}
-.salvos button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--sea);background:var(--card);color:var(--ink);cursor:pointer}
-.salvos button.p{background:var(--sea);color:#fff;font-weight:600}
+.salvos button{min-height:48px;padding:0 18px;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.salvos button.p{background:var(--acc);border-color:var(--acc);color:var(--on-acc);font-weight:600}
 @media(max-width:600px){.item{grid-template-columns:1fr;gap:6px}.when b{font-size:24px;display:inline}.when span{display:inline;margin-left:8px}}
 </style>
-<main class="band">
+<main class="band" style="padding-top:20px">
   <div class="wrap">
-    <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
     <div class="salvos" id="salvosBar" hidden><p id="salvosTxt">Dê like (♡ Curtir) nos itens que interessam em qualquer aba. Eles ficam guardados neste navegador.</p><button type="button" class="p" id="mail">Enviar por e-mail</button><button type="button" id="copiar">Copiar lista</button><button type="button" id="limpar">Esvaziar meu radar</button><span id="salvosMsg" role="status"></span></div>
     <ol class="list" id="list"></ol>
+    <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
   </div>
 </main>
 
@@ -152,11 +197,12 @@ select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 
 .notes h2{font-size:26px;color:var(--ink);margin-bottom:12px}
 .notes ul{padding-left:20px;max-width:80ch}
 .notes li{margin-bottom:6px}
-.cafe{margin:0 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--ink)}
+.cafe{background:var(--card2);margin:32px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--ink)}
 .cafe p{margin:0;flex:1 1 260px}
 .cafe-ic{flex:none;color:var(--pink)}
 .cafe code{font-size:14px;overflow-wrap:anywhere;background:light-dark(#f1f5f9,#132b45);padding:2px 6px;border-radius:6px}
-.cafe button{min-height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--sea);color:#fff;font-weight:600;cursor:pointer}
+.cafe button{min-height:48px;padding:0 18px;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;cursor:pointer}
+.cafe button:active{transform:scale(.97)}
 .sign img{vertical-align:middle;margin-right:10px;border-radius:6px}
 .sign{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink)}
 .sign b span{color:#b8892a}
@@ -210,7 +256,7 @@ function abre(t){
   ITENS=TODOS.filter(A.f);
   document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=A.l;
   document.getElementById('salvosBar').hidden=t!=='fav';
-  st.abr='';popula();kpis();tudo();
+  st.abr='';popula();sincroniza();kpis();tudo();
 }
 const chave=i=>i.prazo||i.data_inicio;
 const aberto=i=>{const p=i.prazo?dias(i.prazo):null;if(p!==null)return p>=0;const s=dias(i.data_fim||i.data_inicio);return s===null||s>=0};
@@ -239,13 +285,13 @@ function agenda(i){
   const loc=[i.cidade,i.pais].filter(Boolean).join(', ')||i.modalidade||'';
   const g='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:nome,dates:ymd(ini)+'/'+ymd(fimEx),details:det,location:loc});
   const o='https://outlook.live.com/calendar/0/action/compose?'+new URLSearchParams({allday:'true',subject:nome,startdt:iso(ini),enddt:iso(fimEx),body:det,location:loc});
-  return `<a class="g" href="${esc(g)}" target="_blank" rel="noopener">Adicionar ao Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">Outlook</a>`;
+  return `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">+ Outlook</a>`;
 }
 function lista(){
   const L=filtra();
-  document.getElementById('count').textContent=L.length+' de '+ITENS.length+' itens';
+  ativos(L.length);
   const el=document.getElementById('list');
-  if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡ Curtir) nos itens que interessam.</li>':'<li class="empty">Nada com esses filtros. Tente limpar a busca ou desmarcar “Só prazos abertos”.</li>';return}
+  if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡ Curtir) nos itens que interessam.</li>':'<li class="empty">Nenhuma oportunidade com esses filtros.<br><button class="btn" type="button" data-limpar>Limpar busca e filtros</button></li>';return}
   el.innerHTML=L.map(i=>{const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
    const datas=i.data_inicio?('Realização: '+fmt(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+fmt(i.data_fim):'')):'';
    return `<li class="item" id="it-${i.id}"><div class="when${w.u?' urg':''}"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></div><div>
@@ -286,6 +332,32 @@ function kpis(){
   document.getElementById('k3').textContent=ab.filter(i=>/Gratuito|bolsa/i.test(i.custo)).length;
 }
 function tudo(){lista();radar()}
+const NOMES={area:'Área',abr:'Abrangência',mod:'Modalidade',custo:'Custo'};
+function ativos(n){
+  const f=[];
+  if(st.tipo)f.push(['tipo',TIPOS.find(t=>t.k===st.tipo).lab]);
+  Object.keys(NOMES).forEach(k=>{if(st[k])f.push([k,st[k]])});
+  if(!st.abertos)f.push(['abertos','Inclui encerrados']);
+  if(st.q)f.push(['q','“'+st.q+'”']);
+  const nf=f.filter(x=>x[0]!=='q').length,b=document.getElementById('nFiltros');b.hidden=!nf;b.textContent=nf;
+  document.getElementById('bFiltros').setAttribute('aria-label','Filtros'+(nf?', '+nf+' ativo'+(nf>1?'s':''):''));
+  document.getElementById('fmeta').innerHTML=`<span class="count">${n} de ${ITENS.length} oportunidades</span>`+f.map(([k,v])=>`<button class="pill" type="button" data-rm="${k}" aria-label="Remover filtro ${esc(v)}">${esc(v)}<span aria-hidden="true">✕</span></button>`).join('')+(f.length>1?'<button class="lnk" type="button" data-limpar>Limpar tudo</button>':'');
+}
+function sincroniza(){
+  document.getElementById('q').value=st.q;
+  document.getElementById('soAbertos').setAttribute('aria-pressed',st.abertos);
+  document.querySelectorAll('#tipos button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===st.tipo));
+  [['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo']].forEach(([id,k])=>document.getElementById(id).value=st[k]);
+}
+function limpa(){Object.assign(st,{q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:true});sincroniza();tudo()}
+function remove(k){if(k==='abertos')st.abertos=true;else st[k]='';sincroniza();tudo()}
+const bF=document.getElementById('bFiltros'),pn=document.getElementById('painel');
+function painel(v){pn.hidden=!v;bF.setAttribute('aria-expanded',v);if(v)pn.querySelector('button').focus()}
+bF.addEventListener('click',()=>painel(pn.hidden));
+document.getElementById('bVer').addEventListener('click',()=>{painel(false);bF.focus();document.querySelector('main').scrollIntoView({behavior:'smooth',block:'start'})});
+document.getElementById('bLimpar').addEventListener('click',limpa);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pn.hidden){painel(false);bF.focus()}});
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){remove(r.dataset.rm);return}if(e.target.closest('[data-limpar]'))limpa()});
 const ui=document.body;
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;tudo()});
 document.getElementById('soAbertos').addEventListener('click',e=>{st.abertos=!st.abertos;e.currentTarget.setAttribute('aria-pressed',st.abertos);tudo()});
@@ -324,7 +396,8 @@ const ro=new ResizeObserver(radar);ro.observe(document.getElementById('radar'));
 fetch('radar.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(D=>{
   const modb=m=>{m=String(m||'');return /^h[íi]brido|presencial e online/i.test(m)?'Híbrido':/^online/i.test(m)?'Online':/^presencial/i.test(m)?'Presencial':'A confirmar'};
   TODOS=(D.itens||[]).map((i,n)=>({...i,id:'i'+n,g:grupo(i.tipo),mb:modb(i.modalidade)}));
-  document.getElementById('meta').textContent=`Período: ${fmt(D.periodo_inicio)} a ${fmt(D.periodo_fim)} · Atualizado em ${fmt(D.atualizado_em)} · Prazos conferidos em fontes oficiais`;
+  document.getElementById('meta').textContent=`Período: ${fmt(D.periodo_inicio)} a ${fmt(D.periodo_fim)} · Prazos conferidos em fontes oficiais`;
+  {const d=pd(D.atualizado_em);document.querySelector('#upd b').textContent=d?d.toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'}):'não informado'}
   document.getElementById('nota').innerHTML=(D.notas||[]).length?'<ul>'+D.notas.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>':'';
   rota();
 }).catch(err=>{document.getElementById('meta').textContent='Não foi possível carregar os dados ('+err.message+').'});
