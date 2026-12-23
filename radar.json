@@ -7721,24 +7721,19 @@
   }
  ],
  "notas": [
-  "O radar reúne oportunidades buscadas em páginas oficiais de organizadores, conferidas por um revisor e atualizadas diariamente; prazos e valores devem ser confirmados no site de cada organizador antes da inscrição.",
-  "Desde 15/12/2026, os cursos e certificações listados restringem-se aos de epidemiologia e vigilância, aos que envolvem tecnologia e dados e aos de Saúde Única. Cursos de saúde pública fora desses temas não são incluídos, e sua ausência não significa falta de oferta. O recorte não se aplica a eventos, pós-graduação e chamadas.",
-  "A busca partiu de mecanismos de busca na web e de portais conhecidos (UNA-SUS, OpenWHO, Campus Virtual da OPAS, Escola Virtual de Governo, CNPq, sites de congressos). Fontes sem boa indexação, como listas de e-mail, grupos de mensagens, CIEVS, conselhos de classe e secretarias de saúde, não foram consultadas.",
-  "Há mais eventos nos Estados Unidos e na Europa do que na América Latina e na África lusófona, porque esses eventos publicam datas com mais antecedência e aparecem melhor nos buscadores.",
-  "A cobertura do Distrito Federal é fraca: faltam eventos e cursos da SES-DF, da Escola de Saúde Pública do DF, da Fiocruz Brasília, da UnB e de associações locais, que costumam divulgar com pouca antecedência.",
-  "Eventos que ainda não publicaram data ficaram de fora, mesmo quando se repetem todos os anos. A ausência de um evento no radar não significa que ele não vá acontecer no período.",
-  "Parte das previsões de pós-graduação usa o calendário do ciclo anterior. Essas datas são estimativas e aparecem com confiança média.",
-  "Cursos autoinstrucionais com inscrição contínua estão sobrerrepresentados, porque são fáceis de localizar. Cursos com turma, vagas limitadas e seleção são mais raros na lista do que na realidade.",
-  "O número de buscas por sessão é limitado, e algumas varreduras foram interrompidas antes de terminar. Áreas como gestão hospitalar e bolsas nacionais (CAPES, FAPDF, Ministério da Saúde) podem estar incompletas.",
-  "Os critérios de elegibilidade nem sempre foram lidos no edital completo. Antes de se inscrever, confira requisitos de vínculo, titulação, experiência e nacionalidade.",
-  "A maioria dos editais stricto sensu e dos congressos brasileiros de 2027 ainda não publicou datas, e várias previsões baseadas no ciclo anterior podem ficar desatualizadas quando o programa muda o calendário.",
+  "As oportunidades vêm das páginas oficiais dos organizadores e são revisadas a cada atualização. Nem toda página abre na conferência: algumas só são encontradas pelo buscador, e outras são lidas em cópia de dias anteriores. O aviso de que a página oficial não abriu não significa que a oferta acabou.",
+  "Antes de se inscrever, confirme prazo e valor no site do organizador. Os requisitos nem sempre foram lidos no edital completo, por isso confira também vínculo, titulação, experiência e nacionalidade.",
+  "Boa parte dos editais stricto sensu e dos congressos brasileiros de 2027 ainda não tem data publicada. As previsões de pós-graduação, inclusive parte das ofertas do Rio de Janeiro, usam o calendário do ciclo anterior e podem mudar.",
+  "Desde 15/12/2026, a lista de cursos e certificações cobre epidemiologia e vigilância, tecnologia e dados, e Saúde Única. Cursos de saúde pública fora desses temas não entram, mesmo quando há oferta. Eventos, pós-graduação e chamadas não têm esse recorte.",
+  "A busca usa mecanismos de busca e portais conhecidos, como UNA-SUS, OpenWHO, Campus Virtual da OPAS, Escola Virtual de Governo, CNPq e sites de congressos. Listas de e-mail, grupos de mensagens, CIEVS, conselhos de classe e secretarias de saúde não foram consultados.",
   "Páginas que exigem login ou bloqueiam leitura automática (FAPDF, ISPUP, Medtrop, Learning Portal do ECDC, Instagram) não puderam ser verificadas.",
-  "Na área de saúde e clima predominam cursos autoinstrucionais em inglês e eventos no exterior, pois não se localizaram ofertas nacionais com datas publicadas para o período.",
-  "Parte das ofertas do Rio de Janeiro é estimada pelo ciclo anterior, porque as instituições ainda não publicaram os editais de 2027.",
-  "A cobertura de São Paulo concentra-se em instituições com páginas bem indexadas (FAPESP, USP e Einstein), com predomínio de especializações pagas e de bolsas vinculadas a projetos, e omite cursos e eventos de secretarias municipais, do CVE-SP e de associações locais.",
-  "Parte dos itens de São Paulo não pôde ser conferida na página oficial durante a revisão e permanece com confiança média, de modo que prazos, valores e requisitos devem ser confirmados antes da inscrição.",
-  "A cobertura de saúde pública privilegia congressos da Europa e da América do Norte, com poucas ofertas presenciais de municípios, estados e associações brasileiras, sobretudo no Distrito Federal.",
-  "Em Saúde Única predominam cursos em inglês ou espanhol de organismos internacionais e chamadas de pesquisa que exigem consórcio ou doutorado, e são escassos os eventos e cursos nacionais com datas publicadas nas interfaces de saúde animal, ambiental e alimentar.",
-  "Nas atualizações automáticas, parte das páginas oficiais só pode ser aberta quando é localizada pelo mecanismo de busca, e algumas são lidas em cópia armazenada de dias anteriores; por isso, o alerta de página não verificável não indica que a oferta tenha sido encerrada."
+  "O número de buscas por atualização é limitado, e algumas foram interrompidas antes do fim. Gestão hospitalar e bolsas nacionais (CAPES, FAPDF, Ministério da Saúde) podem estar incompletas.",
+  "Eventos sem data publicada ficam de fora, mesmo os que se repetem todo ano. Se um evento não está aqui, ele ainda pode acontecer no período.",
+  "Estados Unidos e Europa aparecem mais do que a América Latina e a África lusófona, porque publicam datas com mais antecedência e são mais fáceis de achar nos buscadores. Em saúde pública, há poucas ofertas presenciais de municípios, estados e associações brasileiras.",
+  "A cobertura do Distrito Federal é fraca. Faltam eventos e cursos da SES-DF, da Escola de Saúde Pública do DF, da Fiocruz Brasília, da UnB e de associações locais, que costumam divulgar em cima da hora.",
+  "Em São Paulo, predominam instituições fáceis de encontrar na busca (FAPESP, USP e Einstein), com muitas especializações pagas e bolsas ligadas a projetos. Faltam cursos e eventos de secretarias municipais, do CVE-SP e de associações locais, e parte dos itens não pôde ser conferida na página oficial.",
+  "Cursos autoinstrucionais com inscrição contínua são fáceis de localizar e aparecem mais do que deveriam. Cursos com turma, vagas limitadas e seleção são mais comuns na realidade do que nesta lista.",
+  "Em saúde e clima, predominam cursos autoinstrucionais em inglês e eventos no exterior; não foram encontradas ofertas nacionais com data publicada para o período.",
+  "Em Saúde Única, a maioria dos cursos é em inglês ou espanhol, de organismos internacionais, e muitas chamadas de pesquisa exigem consórcio ou doutorado. Há poucos eventos e cursos nacionais com data publicada sobre saúde animal, ambiental e de alimentos."
  ]
 }
