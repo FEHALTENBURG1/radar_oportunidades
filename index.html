@@ -179,13 +179,14 @@ let TODOS=[],ITENS=[],st={q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:tr
 const REG={df:{local:'Brasília/DF',nome:'Brasília',txt:'Distrito Federal'},rj:{local:'Rio de Janeiro/RJ',nome:'Rio de Janeiro',txt:'município e estado do Rio de Janeiro'},sp:{local:'São Paulo/SP',nome:'São Paulo',txt:'município e estado de São Paulo'}};
 const LOCAIS=Object.values(REG).map(r=>r.local);
 const SO_LINK=['Chamada de trabalhos','Bolsa/Fellowship','Financiamento','Prêmio'];
-const online=i=>!LOCAIS.includes(i.abrangencia)&&/^online/i.test(String(i.modalidade||''))&&!SO_LINK.includes(i.tipo);
+const emLinha=i=>/^online/i.test(String(i.modalidade||''))&&!SO_LINK.includes(i.tipo);
+const online=i=>!LOCAIS.includes(i.abrangencia)&&emLinha(i);
 const AREAS_TXT='Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública.';
 const ABAS={
  df:{h:'Oportunidades em Brasília',f:i=>i.abrangencia==='Brasília/DF'},
  rj:{h:'Oportunidades no Rio de Janeiro',f:i=>i.abrangencia==='Rio de Janeiro/RJ'},
  sp:{h:'Oportunidades em São Paulo',f:i=>i.abrangencia==='São Paulo/SP'},
- nac:{h:'Oportunidades nacionais',f:i=>i.abrangencia==='Brasil'&&!online(i),l:`${AREAS_TXT} Oportunidades presenciais ou híbridas em outras cidades do Brasil e chamadas, bolsas e financiamentos de alcance nacional.`},
+ nac:{h:'Oportunidades no Brasil',f:i=>(i.abrangencia==='Brasil'||LOCAIS.includes(i.abrangencia))&&!emLinha(i),l:`${AREAS_TXT} Oportunidades presenciais ou híbridas em todo o Brasil, inclusive Brasília, Rio de Janeiro e São Paulo, e chamadas, bolsas e financiamentos brasileiros.`},
  int:{h:'Oportunidades internacionais',f:i=>['Internacional','América Latina e lusófonos'].includes(i.abrangencia)&&!online(i),l:`${AREAS_TXT} Oportunidades no exterior, na América Latina e nos países lusófonos, inclusive chamadas de artigos e bolsas.`},
  onl:{h:'Eventos e cursos on-line',f:online,l:`${AREAS_TXT} Congressos, cursos, pós-graduações a distância e desafios que acontecem totalmente on-line, no Brasil e no exterior.`},
  su:{h:'Oportunidades em Saúde Única',f:i=>(i.areas||[]).includes('Saúde Única'),l:'Zoonoses, interface humano-animal-ambiente, resistência antimicrobiana, vigilância de patógenos, vetores e saúde ambiental, em todas as abrangências.'}};
