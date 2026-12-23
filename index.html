@@ -66,9 +66,8 @@ p{text-wrap:pretty}
 .tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:22px;border-bottom:1px solid #2b4d70}
 .tab{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tab[aria-current=page]{color:#fff;border-color:var(--sun);font-weight:600}
-.lede .curta{display:none}
 @media(max-width:600px){.top .wrap{grid-template-columns:1fr}.top .wrap>div:last-child{display:none}
-.lede{margin:10px 0 16px}.lede .longa{display:none}.lede .curta{display:inline}
+.lede{margin:10px 0 16px}
 .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;-webkit-mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent);mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent)}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;margin-bottom:0;white-space:nowrap}}
 </style>
 <header class="band top">
@@ -81,11 +80,11 @@ p{text-wrap:pretty}
       <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a><a class="tab" href="#meu-radar" data-t="fav">♥ Meu radar <span id="nfav">0</span></a></nav>
       <p class="upd" id="upd">Atualizado em: <b>…</b></p>
       <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
-      <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
+      <p class="lede" id="lede"></p>
       <ul class="kpis">
-        <li><b id="k1">–</b><span>oportunidades no radar</span></li>
-        <li><b id="k2">–</b><span>prazos nos próximos 30 dias</span></li>
-        <li><b id="k3">–</b><span>gratuitas ou com bolsa</span></li>
+        <li><b id="k1">–</b><span>abertas</span></li>
+        <li><b id="k2">–</b><span>vencem em 30 dias</span></li>
+        <li><b id="k3">–</b><span>grátis ou com bolsa</span></li>
       </ul>
       <p class="meta" id="meta">Carregando dados…</p>
     </div>
@@ -176,22 +175,26 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
 .cal{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
 .ver{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:24px;background:var(--acc);color:var(--on-acc);font-weight:600;text-decoration:none;transition:transform .12s}
 .ver:hover{text-decoration:underline;text-underline-offset:3px}
-.ver:active,.fav:active,.ag summary:active{transform:scale(.97)}
-.ag{position:relative}
-.ag summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:24px;border:1px solid var(--line);cursor:pointer;list-style:none;font-size:var(--t3);white-space:nowrap;touch-action:manipulation}
-.ag summary::-webkit-details-marker{display:none}
-.ag[open] .chev{rotate:180deg}
-.ag div{position:absolute;z-index:2;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--sh)}
-.ag a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:calc(var(--r) - var(--pad));text-decoration:none}
-.ag a:hover{background:var(--card2)}
+.ver:active,.fav:active,.bdet:active{transform:scale(.97)}
 .fav{display:inline-grid;place-items:center;width:48px;height:48px;padding:0;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:22px;line-height:1}
-.obs.corta{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
-.ler{display:block;min-height:44px;margin:-6px 0 -10px;padding:0;border:0;background:none;color:var(--ink);font-size:var(--t2);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.ler[hidden]{display:none}
+.item h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.item.ab h3{display:block}
+.res{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center;margin:0;font-size:var(--t2)}
+.res i{width:10px;height:10px;border-radius:50%;border:1px solid var(--mute)}
+.res .av{color:var(--urg);font-weight:600}
+.bdet{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border:0;border-radius:24px;background:none;color:var(--ink);cursor:pointer}
+.bdet:hover{background:var(--card2)}
+.bdet[aria-expanded=true] .chev{rotate:180deg}
+.det{margin-top:12px;padding:16px;border-radius:var(--r);background:var(--card2)}
+.det[hidden]{display:none}
+.det dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:12px 0 0;font-size:var(--t2)}
+.det dt{color:var(--mute)}.det dd{margin:0}
+.det .agd{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.agd a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:24px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-size:var(--t2)}
 .mais{display:grid;justify-items:center;gap:12px;padding:24px 0 0}
 .mais[hidden]{display:none}
 .mais p{margin:0;font-size:var(--t2);color:var(--mute);font-variant-numeric:tabular-nums}
-@media(max-width:600px){.cal{flex-wrap:nowrap}.ver{flex:1;padding:0 12px;white-space:nowrap}.ag summary{padding:0 14px}.ag summary .lg,.ag summary .chev{display:none}.ag summary .ag1{text-transform:capitalize}}
+@media(max-width:600px){.cal{flex-wrap:nowrap}.ver{flex:1;padding:0 12px;white-space:nowrap}}
 .fav[aria-pressed=true]{background:var(--urg);border-color:var(--urg);color:light-dark(#fff,#0a2540);font-weight:600}
 .salvos{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;margin:0 0 8px;border:1px solid var(--pink);border-radius:12px}
 .salvos[hidden]{display:none}.salvos p{margin:0;flex:1 1 240px}
@@ -204,13 +207,14 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
     <div class="salvos" id="salvosBar" hidden><p id="salvosTxt">Dê like (♡) nos itens que interessam em qualquer aba. Eles ficam guardados neste navegador.</p><button type="button" class="p" id="mail">Enviar por e-mail</button><button type="button" id="copiar">Copiar lista</button><button type="button" id="limpar">Esvaziar meu radar</button><span id="salvosMsg" role="status"></span></div>
     <ol class="list" id="list"></ol>
     <div class="mais" id="mais" hidden><p id="maisTxt" role="status"></p><button class="btn" type="button" id="bMais">Mostrar mais 20</button></div>
-    <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
+    <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>O radar ajudou? Pague um cafezinho pelo Pix: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
   </div>
 </main>
 
 <style>
 .notes{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
 .notes h2{font-size:26px;color:var(--ink);margin-bottom:12px}
+.met summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;list-style:none}.met summary::-webkit-details-marker{display:none}.met summary::after{content:"+";font-size:26px;font-weight:300;color:var(--ink)}.met[open] summary::after{content:"−"}.met summary h2{margin:0;font-size:20px}
 .notes ul{padding-left:20px;max-width:80ch}
 .notes li{margin-bottom:6px}
 .cafe{background:var(--card2);margin:32px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--ink)}
@@ -225,8 +229,7 @@ select{min-height:48px;border:1px solid var(--line);border-radius:calc(var(--r) 
 </style>
 <footer class="band notes">
   <div class="wrap">
-    <h2>Método, limitações e vieses</h2>
-    <div id="nota"></div>
+    <details class="met"><summary><h2>Método, limitações e vieses</h2></summary><p id="periodo"></p><div id="nota"></div></details>
     <p class="sign"><img src="assets/SETia_icone_arredondado.svg" width="28" height="28" alt="">Radar de oportunidades com curadoria de <b>Fernanda Haltenburg</b> · <b>SET<span>ia</span></b>, saúde que aponta para o futuro · <a href="https://github.com/FEHALTENBURG1/radar_oportunidades" target="_blank" rel="noopener">github.com/FEHALTENBURG1</a> · Ícones: IBM Carbon Design System (Apache License 2.0).</p>
   </div>
 </footer>
@@ -271,7 +274,7 @@ function abre(t){
   st.aba=t;const A=ABAS[t];
   document.querySelectorAll('.tab').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   ITENS=TODOS.filter(A.f);
-  document.getElementById('h1').textContent=A.h;document.getElementById('lede').innerHTML=`<span class="longa">${esc(A.l)}</span><span class="curta">${esc(CURTA[t])}</span>`;
+  document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=CURTA[t];
   {const n=document.querySelector('.tabs'),a=n.querySelector('[aria-current=page]');n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}
   document.getElementById('salvosBar').hidden=t!=='fav';
   st.abr='';popula();sincroniza();kpis();tudo();
@@ -286,9 +289,9 @@ function filtra(){
      const ax=x<0?1e4-x:x,by=y<0?1e4-y:y;return ax-by});
 }
 function quando(i){
-  if(i.prazo){const d=dias(i.prazo);return{n:d<0?'encerrado':d===0?'hoje':d+' dias',s:(i.prazo_tipo||'prazo')+' até '+fmt(i.prazo),u:d>=0&&d<=30}}
+  if(i.prazo){const d=dias(i.prazo);return{n:d<0?'encerrado':d===0?'hoje':d+' dias',s:(/previs/i.test(i.prazo_tipo||'')?'previsão: ':'até ')+dmy(i.prazo),u:d>=0&&d<=30}}
   if(i.prazo_tipo==='Fluxo contínuo')return{n:'aberto',s:'fluxo contínuo',u:false};
-  if(i.data_inicio){const d=dias(i.data_inicio);return{n:d<0?'em curso':d+' dias',s:'começa '+fmt(i.data_inicio),u:false}}
+  if(i.data_inicio){const d=dias(i.data_inicio);return{n:d<0?'em curso':d+' dias',s:'começa '+dmy(i.data_inicio),u:false}}
   return{n:'a confirmar',s:'sem data oficial',u:false};
 }
 const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
@@ -303,28 +306,28 @@ function agenda(i){
   const loc=[i.cidade,i.pais].filter(Boolean).join(', ')||i.modalidade||'';
   const g='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:nome,dates:ymd(ini)+'/'+ymd(fimEx),details:det,location:loc});
   const o='https://outlook.live.com/calendar/0/action/compose?'+new URLSearchParams({allday:'true',subject:nome,startdt:iso(ini),enddt:iso(fimEx),body:det,location:loc});
-  return `<details class="ag"><summary aria-label="Adicionar à agenda: ${esc(i.titulo)}"><span><span class="lg">Adicionar à </span><span class="ag1">agenda</span></span><svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></summary><div><a href="${esc(g)}" target="_blank" rel="noopener">Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">Outlook</a></div></details>`;
+  return `<div class="agd"><a href="${esc(g)}" target="_blank" rel="noopener">+ Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">+ Outlook</a></div>`;
 }
 const PAG=20;let vis=PAG,LISTA=[];
 const favTxt=b=>{const on=FAV.has(b.dataset.l);b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'};
-function mede(){document.querySelectorAll('.obs.corta').forEach(o=>{o.nextElementSibling.hidden=o.scrollHeight<=o.clientHeight+1})}
 function rodape(){const n=Math.min(vis,LISTA.length),r=LISTA.length-n;document.getElementById('mais').hidden=!r;
   document.getElementById('maisTxt').textContent=`Mostrando ${n} de ${LISTA.length}`;document.getElementById('bMais').textContent=`Mostrar mais ${Math.min(PAG,r)}`}
-function mostra(ate){const de=vis;vis=ate;document.getElementById('list').insertAdjacentHTML('beforeend',LISTA.slice(de,vis).map(cartao).join(''));mede();rodape();return LISTA[de]}
+function mostra(ate){const de=vis;vis=ate;document.getElementById('list').insertAdjacentHTML('beforeend',LISTA.slice(de,vis).map(cartao).join(''));rodape();return LISTA[de]}
 function lista(){
   const L=LISTA=filtra();
   ativos(L.length);rodape();
   const el=document.getElementById('list');
   if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡) nos itens que interessam.</li>':'<li class="empty">Nenhuma oportunidade com esses filtros.<br><button class="btn" type="button" data-limpar>Limpar busca e filtros</button></li>';return}
-  el.innerHTML=L.slice(0,vis).map(cartao).join('');mede();
+  el.innerHTML=L.slice(0,vis).map(cartao).join('');
 }
 function cartao(i){const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
-   const datas=i.data_inicio?('Realização: '+fmt(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+fmt(i.data_fim):'')):'';
+   const linha=(k,x)=>x?`<dt>${k}</dt><dd>${esc(x)}</dd>`:'',datas=i.data_inicio?dmy(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+dmy(i.data_fim):''):'';
+   const aviso=i.confianca==='media'||/Alerta:/.test(i.obs||'');
    return `<li class="item" id="it-${i.id}"><div class="when${w.u?' urg':''}"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></div><div>
    <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.titulo)}</a></h3>
-   <p class="org">${esc(i.organizador)}${i.cidade?' · '+esc(i.cidade):''}${i.pais?' · '+esc(i.pais):''}</p>
-   <ul class="tags"><li class="t" style="background:${T.c}">${esc(i.nivel||i.tipo)}</li>${(i.areas||[]).map(a=>`<li>${esc(a)}</li>`).join('')}<li>${esc(i.modalidade)}</li><li>${esc(i.custo)}</li>${i.idioma?`<li>${esc(i.idioma)}</li>`:''}${i.carga_horaria?`<li>${esc(i.carga_horaria)}</li>`:''}</ul>
-   ${i.obs?`<p class="obs corta" id="ob-${i.id}">${esc(i.obs)}</p><button type="button" class="ler" aria-expanded="false" aria-controls="ob-${i.id}" hidden>Ler mais</button>`:''}<p class="conf">${esc(datas)}${datas?' · ':''}Conferido em ${esc(fmt(i.verificado_em))}${i.confianca==='media'?' · confirmar na fonte':''}${/Alerta:/.test(i.obs||'')?' · há um alerta nas observações':''}</p><div class="cal"><a class="ver" href="${esc(i.link)}" target="_blank" rel="noopener" aria-label="Ver página oficial: ${esc(i.titulo)}">Ver página oficial</a><button type="button" class="fav" data-l="${esc(i.link)}" aria-label="Curtir: ${esc(i.titulo)}" aria-pressed="${FAV.has(i.link)}">${FAV.has(i.link)?'♥':'♡'}</button>${agenda(i)}</div></div></li>`
+   <p class="res"><i style="background:${T.c}" aria-hidden="true"></i>${[i.tipo,i.cidade||i.mb,i.custo==='Não informado'?'':i.custo].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('<span aria-hidden="true">·</span>')}${aviso?'<span class="av">confirmar na fonte</span>':''}</p>
+   <div class="cal"><a class="ver" href="${esc(i.link)}" target="_blank" rel="noopener" aria-label="Ver página oficial: ${esc(i.titulo)}">Ver página oficial</a><button type="button" class="fav" data-l="${esc(i.link)}" aria-label="Curtir: ${esc(i.titulo)}" aria-pressed="${FAV.has(i.link)}">${FAV.has(i.link)?'♥':'♡'}</button><button type="button" class="bdet" aria-expanded="false" aria-controls="de-${i.id}" aria-label="Detalhes: ${esc(i.titulo)}">Detalhes<svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></button></div>
+   <div class="det" id="de-${i.id}" hidden>${i.obs?`<p class="obs">${esc(i.obs)}</p>`:''}<dl>${linha('Prazo',i.prazo?(i.prazo_tipo||'prazo')+': '+dmy(i.prazo):i.prazo_tipo)}${linha('Realização',datas)}${linha('Quem organiza',i.organizador)}${linha('Local',[i.cidade,i.pais].filter(Boolean).join(', '))}${linha('Modalidade',i.modalidade)}${linha('Custo',i.custo)}${linha('Nível',i.nivel)}${linha('Áreas',(i.areas||[]).join(', '))}${linha('Idioma',i.idioma)}${linha('Carga horária',i.carga_horaria)}${linha('Conferido em',dmy(i.verificado_em))}</dl>${agenda(i)}</div></div></li>`;
 }
 function radar(){
   const s=document.getElementById('rsvg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
@@ -415,13 +418,12 @@ document.getElementById('mail').addEventListener('click',async()=>{if(!FAV.size)
 document.getElementById('limpar').addEventListener('click',()=>{if(!FAV.size||!confirm('Tirar todos os itens do seu radar?'))return;FAV.clear();guardaFav();if(st.aba==='fav'){ITENS=[];kpis();tudo()}});
 guardaFav();
 document.getElementById('bMais').addEventListener('click',()=>{const i=mostra(vis+PAG),a=i&&document.querySelector('#it-'+i.id+' h3 a');if(a)a.focus({preventScroll:true})});
-document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.ler');if(!b)return;const f=b.previousElementSibling.classList.toggle('corta');b.setAttribute('aria-expanded',!f);b.textContent=f?'Ler mais':'Ler menos'});
-document.addEventListener('click',e=>{document.querySelectorAll('.ag[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ag a'))d.open=false})});
-addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.ag[open]').forEach(d=>{d.open=false;d.querySelector('summary').focus()})});
-addEventListener('resize',mede);
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.bdet');if(!b)return;const d=document.getElementById(b.getAttribute('aria-controls'));d.hidden=!d.hidden;b.setAttribute('aria-expanded',!d.hidden);b.closest('.item').classList.toggle('ab',!d.hidden)});
+
+
+
 function altura(){if(pn.hidden)document.documentElement.style.setProperty('--fh',document.querySelector('.filters').offsetHeight+'px')}
-new ResizeObserver(altura).observe(document.querySelector('.filters'));if(document.fonts)document.fonts.ready.then(mede);
-document.getElementById('copiaPix').addEventListener('click',e=>{const bt=e.currentTarget,k=document.getElementById('pix').textContent;
+new ResizeObserver(altura).observe(document.querySelector('.filters'));document.getElementById('copiaPix').addEventListener('click',e=>{const bt=e.currentTarget,k=document.getElementById('pix').textContent;
   const ok=()=>{bt.textContent='Chave copiada';setTimeout(()=>bt.textContent='Copiar chave Pix',2500)};
   const manual=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('pix'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);bt.textContent='Selecionada: copie com Ctrl+C'};
   try{navigator.clipboard.writeText(k).then(ok,manual)}catch(_){manual()}});
@@ -429,7 +431,7 @@ const ro=new ResizeObserver(radar);ro.observe(document.getElementById('radar'));
 fetch('radar.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(D=>{
   const modb=m=>{m=String(m||'');return /^h[íi]brido|presencial e online/i.test(m)?'Híbrido':/^online/i.test(m)?'Online':/^presencial/i.test(m)?'Presencial':'A confirmar'};
   TODOS=(D.itens||[]).map((i,n)=>({...i,id:'i'+n,g:grupo(i.tipo),mb:modb(i.modalidade)}));
-  document.getElementById('meta').textContent=`Período: ${fmt(D.periodo_inicio)} a ${fmt(D.periodo_fim)} · Prazos conferidos em fontes oficiais`;
+  document.getElementById('meta').hidden=true;document.getElementById('periodo').textContent=`Período coberto: ${dmy(D.periodo_inicio)} a ${dmy(D.periodo_fim)}. Prazos conferidos em fontes oficiais.`;
   {const d=pd(D.atualizado_em);document.querySelector('#upd b').textContent=d?d.toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'}):'não informado'}
   document.getElementById('nota').innerHTML=(D.notas||[]).length?'<ul>'+D.notas.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>':'';
   rota();
