@@ -47,6 +47,8 @@ button:disabled{opacity:.5;cursor:default}
 .top{background:var(--sea);color:#fff}
 .top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .top h1{font-size:clamp(32px,4.6vw,52px)}
+@media(max-width:345px){.menu .tabs .tab{padding:0 2px;font-size:14px}.menu .atalhos .tab{padding:0 8px;font-size:13px;min-width:38px;justify-content:center}}
+.atalhos .tab[aria-current=page]{background:var(--sun);border-color:var(--sun);color:var(--sea)}
 #nfav{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;padding:0 6px;border-radius:11px;background:#12395f;font-size:var(--t1);font-variant-numeric:tabular-nums}
 .upd{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:16px;background:#12395f;color:#cfe6f7;font-size:var(--t2)}
 .upd::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun)}
@@ -68,14 +70,19 @@ button:disabled{opacity:.5;cursor:default}
 .brand img{height:60px;width:auto;flex:none;margin-left:-6px}
 .cur{font-size:13px;color:#9fc3df;border-left:1px solid #2b4d70;padding-left:16px;line-height:1.3}
 .cur b{display:block;font-size:17px;font-weight:600;color:#fff}
-@media(max-width:600px){.tab{flex:1 1 auto;justify-content:center;padding:0 10px;font-size:15px}.brand{flex-wrap:nowrap}.brand img{height:56px}.cur{border-left:0;padding-left:0}}
+@media(max-width:600px){.tabs{justify-content:space-between}.brand{flex-wrap:nowrap}.brand img{height:56px}.cur{border-left:0;padding-left:0}}
 :root{--gold:#d4a843}
-.tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:22px;border-bottom:1px solid #2b4d70}
+.menu{margin-bottom:24px}
+.atalhos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #2b4d70}
 .tab{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tab{white-space:nowrap}
+.atalhos .tab{min-height:44px;padding:0 11px;margin:0;border:1px solid #2b4d70;border-radius:22px;font-size:var(--t2)}
+.tab:hover{color:#fff}
 .tab[aria-current=page]{color:#fff;border-color:var(--sun);font-weight:600}
 @media(max-width:600px){.top .wrap{grid-template-columns:1fr}.top .wrap>div:last-child{display:none}
 .lede{margin:10px 0 16px}
-.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;-webkit-mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent);mask:linear-gradient(to right,transparent,#000 20px,#000 calc(100% - 32px),transparent)}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;margin-bottom:0;white-space:nowrap}}
+.tabs{gap:0}.tabs .tab{flex:none;padding:0 6px;font-size:15px}.atalhos{gap:4px;justify-content:space-between}.atalhos .tab{padding:0 10px}#nfav{margin-left:4px}}
 </style>
 <header class="band top">
   <div class="wrap">
@@ -84,7 +91,10 @@ button:disabled{opacity:.5;cursor:default}
         <img src="assets/SETia_simbolo_fundo_escuro.svg" width="68" height="60" alt="">
         <span class="cur">Radar de oportunidades, curadoria de<b>Fernanda Haltenburg</b></span>
       </a>
-      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a><a class="tab" href="#meu-radar" data-t="fav">♥ Meu radar <span id="nfav">0</span></a></nav>
+      <nav class="menu" aria-label="Seções do radar">
+        <div class="tabs"><a class="tab" href="#nacional" data-t="nac" aria-current="page">Brasil</a><a class="tab" href="#internacional" data-t="int">Exterior</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#meu-radar" data-t="fav"><span aria-hidden="true">♥</span>&nbsp;Meu radar<span id="nfav" hidden>0</span></a></div>
+        <div class="atalhos"><a class="tab" href="#brasilia" data-t="df" aria-label="Brasília, Distrito Federal">DF</a><a class="tab" href="#rio" data-t="rj" aria-label="Rio de Janeiro">RJ</a><a class="tab" href="#sp" data-t="sp" aria-label="São Paulo">SP</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a></div>
+      </nav>
       <p class="upd" id="upd">Atualizado em: <b>…</b></p>
       <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
       <p class="lede" id="lede"></p>
@@ -279,7 +289,7 @@ for(const k of ['df','rj','sp'])ABAS[k].l=`${AREAS_TXT} Somente oportunidades do
 let FAV=new Set();try{FAV=new Set(JSON.parse(localStorage.getItem('radar_salvos')||'[]'))}catch(_){}
 const salvos=()=>TODOS.filter(i=>FAV.has(i.k));
 const guardaFav=()=>{try{localStorage.setItem('radar_salvos',JSON.stringify([...FAV]))}catch(_){};const n=salvos().length,f=FAV.size-n;
-  document.getElementById('nfav').textContent=n;['mail','copiar'].forEach(x=>document.getElementById(x).disabled=!n);document.getElementById('limpar').disabled=!FAV.size;
+  {const b=document.getElementById('nfav');b.textContent=n;b.hidden=!n}['mail','copiar'].forEach(x=>document.getElementById(x).disabled=!n);document.getElementById('limpar').disabled=!FAV.size;
   document.getElementById('salvosTxt').textContent=TODOS.length&&f?(f>1?f+' itens salvos saíram do radar.':'1 item salvo saiu do radar.'):n?'Mande a lista para você ou para um colega.':''};
 ABAS.fav={h:'Meu radar',f:i=>FAV.has(i.k),l:'Tudo em que você deu like (♡), guardado neste navegador. Envie por e-mail com prazos, local, custo e link, ou copie para onde quiser.'};
 const HASH={'#meu-radar':'fav','#salvos':'fav','#cursos':'cur','#internacional':'int','#online':'onl','#brasilia':'df','#rio':'rj','#sp':'sp','#nacional':'nac','#saude-unica':'su'};
@@ -289,7 +299,6 @@ function abre(t){
   document.querySelectorAll('.tab').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   ITENS=TODOS.filter(A.f);
   document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=CURTA[t];
-  {const n=document.querySelector('.tabs'),a=n.querySelector('[aria-current=page]');n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}
   document.getElementById('salvosBar').hidden=t!=='fav';
   st.abr='';if(t==='fav')Object.assign(st,{q:'',tipo:'',area:'',mod:'',custo:'',form:'',abertos:true});
   if(st.tipo&&!ITENS.some(i=>i.g===st.tipo))st.tipo='';if(st.area&&!ITENS.some(i=>(i.areas||[]).includes(st.area)))st.area='';if(st.mod&&!ITENS.some(i=>i.mb===st.mod))st.mod='';if(st.custo&&!ITENS.some(i=>i.custo===st.custo))st.custo='';
