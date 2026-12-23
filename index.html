@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0a2540">
 <title>Radar de oportunidades</title>
 <link rel="icon" type="image/svg+xml" href="assets/SETia_icone_arredondado.svg">
-<meta name="author" content="Fernanda Haltenburg (SETia)">
-<meta name="description" content="Radar de cursos, eventos, pós-graduação e chamadas em saúde, dados e inteligência. Curadoria de Fernanda Haltenburg, SETia.">
+<meta name="author" content="Fernanda Haltenburg">
+<meta name="description" content="Radar de cursos, eventos, pós-graduação e chamadas em saúde, dados e inteligência. Curadoria de Fernanda Haltenburg.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -58,6 +58,8 @@ button:disabled{opacity:.5;cursor:default}
 .kpis span{font-size:14px;color:#cfe6f7}
 .meta{font-size:13px;color:#9fc3df;margin-top:18px}
 #radar{min-height:clamp(320px,42vw,520px)}
+#rsvg circle:focus{outline:none;stroke:#fff;stroke-width:3;r:9px}
+.dica{position:absolute;z-index:1;margin:0;max-width:280px;padding:8px 12px;border-radius:10px;background:#fff;color:#0a2540;font-size:var(--t2);line-height:1.35;pointer-events:none;box-shadow:0 4px 14px rgb(0 0 0/.35)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#cfe6f7;margin-top:10px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 @keyframes sweep{to{transform:rotate(360deg)}}
@@ -66,7 +68,7 @@ button:disabled{opacity:.5;cursor:default}
 .brand img{height:60px;width:auto;flex:none;margin-left:-6px}
 .cur{font-size:13px;color:#9fc3df;border-left:1px solid #2b4d70;padding-left:16px;line-height:1.3}
 .cur b{display:block;font-size:17px;font-weight:600;color:#fff}
-@media(max-width:600px){.tab{flex:1 1 auto;justify-content:center;padding:0 10px;font-size:15px}.brand img{height:68px}.cur{border-left:0;padding-left:0;width:100%}}
+@media(max-width:600px){.tab{flex:1 1 auto;justify-content:center;padding:0 10px;font-size:15px}.brand{flex-wrap:nowrap}.brand img{height:56px}.cur{border-left:0;padding-left:0}}
 :root{--gold:#d4a843}
 .tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:22px;border-bottom:1px solid #2b4d70}
 .tab{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:#cfe6f7;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
@@ -79,7 +81,7 @@ button:disabled{opacity:.5;cursor:default}
   <div class="wrap">
     <div>
       <a class="brand" href="https://github.com/FEHALTENBURG1" target="_blank" rel="noopener">
-        <img src="assets/SETia_logo_fundo_escuro.svg" width="182" height="60" alt="SETia, saúde que aponta para o futuro">
+        <img src="assets/SETia_simbolo_fundo_escuro.svg" width="68" height="60" alt="">
         <span class="cur">Radar de oportunidades, curadoria de<b>Fernanda Haltenburg</b></span>
       </a>
       <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a><a class="tab" href="#meu-radar" data-t="fav">♥ Meu radar <span id="nfav">0</span></a></nav>
@@ -94,7 +96,7 @@ button:disabled{opacity:.5;cursor:default}
       <p class="meta" id="meta">Carregando dados…</p>
     </div>
     <div>
-      <div class="fig" id="radar" role="img" aria-label="Radar: oportunidades posicionadas pela distância até o prazo"><svg id="rsvg"></svg></div>
+      <div class="fig" id="radar" ><svg id="rsvg" role="group" aria-label="Gráfico das oportunidades pela distância até o prazo. Use as setas para percorrer e Enter para abrir o item na lista."></svg><p class="dica" id="dica" hidden></p></div>
       <div class="legend" id="leg"></div>
     </div>
   </div>
@@ -155,6 +157,7 @@ select{min-height:48px;border:1px solid var(--field);border-radius:calc(var(--r)
         <label>Área<select id="fArea"><option value="">Todas as áreas</option></select></label>
         <label>Abrangência<select id="fAbr"><option value="">Toda abrangência</option></select></label>
         <label>Modalidade<select id="fMod"><option value="">Qualquer modalidade</option></select></label>
+        <label>Sua formação<select id="fForm"><option value="">Qualquer formação</option></select></label>
         <label>Custo<select id="fCusto"><option value="">Qualquer custo</option></select></label>
       </div>
       <div class="pfoot"><button class="btn" type="button" id="bLimpar">Limpar filtros</button><button class="btn pri" type="button" id="bVer">Ver resultados</button></div>
@@ -194,6 +197,7 @@ select{min-height:48px;border:1px solid var(--field);border-radius:calc(var(--r)
 .bdet[aria-expanded=true] .chev{rotate:180deg}
 .det{margin-top:12px;padding:16px;border-radius:var(--r);background:var(--card2)}
 .det[hidden]{display:none}
+.det .tit{margin:0 0 8px;font-weight:600;max-width:65ch}
 .det dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:12px 0 0;font-size:var(--t2)}
 .det dt{color:var(--mute)}.det dd{margin:0}
 .det .agd{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -237,7 +241,7 @@ select{min-height:48px;border:1px solid var(--field);border-radius:calc(var(--r)
 <footer class="band notes">
   <div class="wrap">
     <details class="met"><summary><h2>Método, limitações e vieses</h2></summary><p id="periodo"></p><div id="nota"></div></details>
-    <p class="sign"><img src="assets/SETia_icone_arredondado.svg" width="28" height="28" alt="">Radar de oportunidades com curadoria de <b>Fernanda Haltenburg</b> · <b>SET<span>ia</span></b>, saúde que aponta para o futuro · <a href="https://github.com/FEHALTENBURG1/radar_oportunidades" target="_blank" rel="noopener">github.com/FEHALTENBURG1</a> · Ícones: IBM Carbon Design System (Apache License 2.0).</p>
+    <p class="sign"><img src="assets/SETia_icone_arredondado.svg" width="28" height="28" alt="">Radar de oportunidades com curadoria de <b>Fernanda Haltenburg</b> · <a href="https://github.com/FEHALTENBURG1/radar_oportunidades" target="_blank" rel="noopener">github.com/FEHALTENBURG1</a> · Ícones: IBM Carbon Design System (Apache License 2.0).</p>
   </div>
 </footer>
 
@@ -254,7 +258,7 @@ const hoje=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth()
 const pd=s=>{if(!s)return null;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);return m?new Date(+m[1],m[2]-1,+m[3]):null};
 const dias=s=>{const d=pd(s);return d?Math.round((d-hoje)/864e5):null};
 const fmt=s=>{const d=pd(s);return d?d.toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'}).replace(/\./g,''):''};
-let TODOS=[],ITENS=[],st={q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:true,aba:'nac'};
+let TODOS=[],ITENS=[],st={q:'',tipo:'',area:'',abr:'',mod:'',custo:'',form:'',abertos:true,aba:'nac'};
 const REG={df:{local:'Brasília/DF',nome:'Brasília',txt:'Distrito Federal'},rj:{local:'Rio de Janeiro/RJ',nome:'Rio de Janeiro',txt:'município e estado do Rio de Janeiro'},sp:{local:'São Paulo/SP',nome:'São Paulo',txt:'município e estado de São Paulo'}};
 const LOCAIS=Object.values(REG).map(r=>r.local);
 const SO_LINK=['Chamada de trabalhos','Bolsa/Fellowship','Financiamento','Prêmio'];
@@ -287,7 +291,7 @@ function abre(t){
   document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=CURTA[t];
   {const n=document.querySelector('.tabs'),a=n.querySelector('[aria-current=page]');n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}
   document.getElementById('salvosBar').hidden=t!=='fav';
-  st.abr='';if(t==='fav')Object.assign(st,{q:'',tipo:'',area:'',mod:'',custo:'',abertos:true});
+  st.abr='';if(t==='fav')Object.assign(st,{q:'',tipo:'',area:'',mod:'',custo:'',form:'',abertos:true});
   if(st.tipo&&!ITENS.some(i=>i.g===st.tipo))st.tipo='';if(st.area&&!ITENS.some(i=>(i.areas||[]).includes(st.area)))st.area='';if(st.mod&&!ITENS.some(i=>i.mb===st.mod))st.mod='';if(st.custo&&!ITENS.some(i=>i.custo===st.custo))st.custo='';
   document.title=(t==='nac'?'':A.h+' | ')+'Radar de oportunidades';
   popula();sincroniza();kpis();tudo();
@@ -306,13 +310,18 @@ const rotulo=i=>{const t=String(i.prazo_tipo||'').toLowerCase(),c=t.split(/[;(]/
 const tipoTxt=i=>i.tipo==='Chamada de trabalhos'&&!i.data_inicio&&/artigo/i.test(i.prazo_tipo||'')?'Chamada de artigos':i.tipo;
 const linhaOn=m=>String(m||'').replace(/^Online/,'On-line');
 const custoTxt=i=>i.custo==='Gratuito'&&/taxa[^.;]{0,25}R\$/i.test(i.obs||'')?'Gratuito, com taxa de inscrição':i.custo;
-const avisoTxt=i=>{const o=i.obs||'';return /possível prorrogação/i.test(o)?'prazo pode ter mudado':/página não (verificável|conferida)|oficial não pôde ser aberta/i.test(o)?'página oficial não abriu':!prev(i)&&i.confianca==='media'?'confirmar na fonte':''};
+const avisoTxt=i=>{const o=i.obs||'';return /possível prorrogação/i.test(o)?'prazo pode ter mudado':/página não (verificável|conferida)|página oficial não (pôde ser aberta|foi conferida|abriu)/i.test(o)?'página oficial não abriu':!prev(i)&&i.confianca==='media'?'confirmar na fonte':''};
 const limpo=t=>String(t||'').replace(/Alerta: página não verificável em (\S+?)\.?(?=\s|$)/g,'A página oficial não abriu na conferência de $1.').replace(/Alerta: possível prorrogação não verificada em (\S+?)\.?(?=\s|$)/g,'O prazo pode ter sido prorrogado; não foi possível confirmar em $1.').replace(/(?:Data em )?data_inicio informada só como mês \((\d{4})-(\d{2})\)/gi,(_,a,m)=>'Início previsto para '+mesAno(`${a}-${m}-01`)).replace(/(\d{4})-(\d{2})-(\d{2})/g,'$3/$2/$1');
+const FORM=['Graduação em andamento','Graduação concluída','Mestrado concluído','Doutorado concluído'];
+const semForm=i=>!(i.formacao||[]).length;
+const serve=i=>!st.form||semForm(i)||i.formacao.includes(st.form);
+const formTxt=i=>{const f=FORM.filter(x=>(i.formacao||[]).includes(x));return !f.length?'Não informado, confira na página oficial':f.length===4?'Qualquer formação, inclusive estudantes de graduação':f.length===3&&f[0]===FORM[1]?'A partir da graduação concluída':f.length===2&&f[0]===FORM[2]?'A partir do mestrado concluído':f.join(', ')};
+const curto=i=>i.titulo_curto||i.titulo;
 const semAc=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const casa=i=>{const q=semAc(st.q).split(/\s+/).filter(Boolean);if(!q.length)return true;i.bus=i.bus||semAc([i.titulo,i.organizador,i.cidade,i.pais,i.obs,i.tipo,tipoTxt(i),i.nivel,i.custo,i.modalidade,i.abrangencia,(i.areas||[]).join(' ')].join(' '));return q.every(t=>i.bus.includes(t))};
+const casa=i=>{const q=semAc(st.q).split(/\s+/).filter(Boolean);if(!q.length)return true;i.bus=i.bus||semAc([i.titulo,i.titulo_curto,i.organizador,i.cidade,i.pais,i.obs,i.tipo,tipoTxt(i),i.nivel,i.custo,i.modalidade,i.abrangencia,(i.areas||[]).join(' ')].join(' '));return q.every(t=>i.bus.includes(t))};
 
 function filtra(){
-  return ITENS.filter(i=>(!st.tipo||i.g===st.tipo)&&(!st.area||(i.areas||[]).includes(st.area))&&(!st.abr||i.abrangencia===st.abr)&&(!st.mod||i.mb===st.mod)&&(!st.custo||i.custo===st.custo)&&(st.aba==='fav'||!st.abertos||aberto(i))&&casa(i))
+  return ITENS.filter(i=>(!st.tipo||i.g===st.tipo)&&(!st.area||(i.areas||[]).includes(st.area))&&(!st.abr||i.abrangencia===st.abr)&&(!st.mod||i.mb===st.mod)&&(!st.custo||i.custo===st.custo)&&serve(i)&&(st.aba==='fav'||!st.abertos||aberto(i))&&casa(i))
    .sort((a,b)=>{const x=dias(chave(a)),y=dias(chave(b));if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;
      const ax=x<0?1e4-x:x,by=y<0?1e4-y:y;return ax-by});
 }
@@ -358,10 +367,10 @@ function cartao(i){const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
    const linha=(k,x)=>x?`<dt>${k}</dt><dd>${esc(x)}</dd>`:'',datas=i.data_inicio?dmy(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+dmy(i.data_fim):''):'';
    const aviso=avisoTxt(i),req=/^Requisito/.test(i.obs||'');
    return `<li class="item" id="it-${i.id}"><div class="when${w.u?' urg':''}"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></div><div>
-   <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.titulo)}</a></h3>
-   <p class="res"><i style="background:${T.c}" aria-hidden="true"></i>${[tipoTxt(i),i.cidade||(/^A confirmar/.test(i.mb)?'':linhaOn(i.mb)),i.custo==='Não informado'?'':custoTxt(i),req?'tem requisitos':''].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('<span aria-hidden="true">·</span>')}${aviso?`<span class="av">${aviso}</span>`:''}</p>
-   <div class="cal"><a class="ver" href="${esc(i.link)}" target="_blank" rel="noopener" aria-label="Ver página oficial: ${esc(i.titulo)}">Ver página oficial</a><button type="button" class="fav" data-l="${esc(i.k)}" aria-label="Curtir: ${esc(i.titulo)}" aria-pressed="${FAV.has(i.k)}">${FAV.has(i.k)?'♥':'♡'}</button><button type="button" class="bdet" aria-expanded="false" aria-controls="de-${i.id}" aria-label="Detalhes: ${esc(i.titulo)}">Detalhes<svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></button></div>
-   <div class="det" id="de-${i.id}" hidden>${i.obs?`<p class="obs">${esc(limpo(i.obs))}</p>`:''}<dl>${linha('Prazo',prev(i)?(i.prazo?'Previsto para '+mesAno(i.prazo)+', com base no ciclo anterior':'Edital ainda não publicado'):i.prazo?dmy(i.prazo)+(i.prazo_tipo?' ('+limpo(i.prazo_tipo)+')':''):limpo(i.prazo_tipo))}${linha(i.tipo==='Congresso/Evento'?'Realização':'Período',prev(i)&&i.data_inicio?'A partir de '+mesAno(i.data_inicio):datas)}${linha('Organização',i.organizador)}${linha('Local',[i.cidade,i.pais].filter(Boolean).join(', '))}${linha('Modalidade',linhaOn(i.modalidade))}${linha('Custo',custoTxt(i))}${linha('Nível',i.nivel)}${linha('Áreas',(i.areas||[]).join(', '))}${linha('Idioma',i.idioma)}${linha('Carga horária',i.carga_horaria)}${linha('Certificado',i.certificado)}${linha('Conferido em',dmy(i.verificado_em))}</dl>${agenda(i)}</div></div></li>`;
+   <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(curto(i))}</a></h3>
+   <p class="res"><i style="background:${T.c}" aria-hidden="true"></i>${[tipoTxt(i),i.cidade||(/^A confirmar/.test(i.mb)?'':linhaOn(i.mb)),i.custo==='Não informado'?'':custoTxt(i),{'Mestrado concluído':'exige mestrado','Doutorado concluído':'exige doutorado','Graduação em andamento':(i.formacao||[]).length===1?'só graduandos':''}[FORM.find(x=>(i.formacao||[]).includes(x))]||(req?'tem requisitos':'')].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('<span aria-hidden="true">·</span>')}${aviso?`<span class="av">${aviso}</span>`:''}</p>
+   <div class="cal"><a class="ver" href="${esc(i.link)}" target="_blank" rel="noopener" aria-label="Ver página oficial: ${esc(curto(i))}">Ver página oficial</a><button type="button" class="fav" data-l="${esc(i.k)}" aria-label="Curtir: ${esc(curto(i))}" aria-pressed="${FAV.has(i.k)}">${FAV.has(i.k)?'♥':'♡'}</button><button type="button" class="bdet" aria-expanded="false" aria-controls="de-${i.id}" aria-label="Detalhes: ${esc(curto(i))}">Detalhes<svg class="chev" width="14" height="14" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 22 6 12l1.4-1.4 8.6 8.6 8.6-8.6L26 12z"/></svg></button></div>
+   <div class="det" id="de-${i.id}" hidden>${curto(i)!==i.titulo?`<p class="tit">${esc(i.titulo)}</p>`:''}${i.obs?`<p class="obs">${esc(limpo(i.obs))}</p>`:''}<dl>${linha('Prazo',prev(i)?(i.prazo?'Previsto para '+mesAno(i.prazo)+', com base no ciclo anterior':'Edital ainda não publicado'):i.prazo?dmy(i.prazo)+(i.prazo_tipo?' ('+limpo(i.prazo_tipo)+')':''):limpo(i.prazo_tipo))}${linha(i.tipo==='Congresso/Evento'?'Realização':'Período',(prev(i)||/Início previsto para [a-zç]+ de \d{4}/i.test(i.obs||''))&&i.data_inicio?'A partir de '+mesAno(i.data_inicio):datas)}${linha('Organização',i.organizador)}${linha('Local',[i.cidade,i.pais].filter(Boolean).join(', '))}${linha('Modalidade',linhaOn(i.modalidade))}${linha('Custo',custoTxt(i))}${linha('Quem pode participar',formTxt(i))}${linha('Nível',i.nivel)}${linha('Áreas',(i.areas||[]).join(', '))}${linha('Idioma',i.idioma)}${linha('Carga horária',i.carga_horaria)}${linha('Certificado',i.certificado)}${linha('Conferido em',dmy(i.verificado_em))}</dl>${agenda(i)}</div></div></li>`;
 }
 function radar(){
   const s=document.getElementById('rsvg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
@@ -376,15 +385,15 @@ function radar(){
   L.forEach(i=>{const k=TIPOS.findIndex(t=>t.k===i.g),d=dias(chave(i));if(!aberto(i)||(d!==null&&d<0&&fimEv(i)<0))return;
     let h=2166136261;for(const c of i.titulo+i.link){h^=c.charCodeAt(0);h=Math.imul(h,16777619)>>>0}
     const a=k*Math.PI/2-Math.PI/2+(.1+.8*((h%1000)/1000))*Math.PI/2,r=rr(d);
-    const T=TIPOS[k];g+=`<circle data-id="${esc(i.id)}" cx="${(cx+r*Math.cos(a)).toFixed(1)}" cy="${(cy+r*Math.sin(a)).toFixed(1)}" r="${d!==null&&d<=30?6:4.5}" fill="${T.c}" fill-opacity="${d===null?.45:.95}" stroke="#0a2540" style="cursor:pointer"><title>${esc(i.titulo)} — ${esc(quando(i).s)}</title></circle>`});
+    const T=TIPOS[k];g+=`<circle data-id="${esc(i.id)}" role="button" tabindex="-1" aria-label="${esc(curto(i)+', '+quando(i).n+', '+quando(i).s)}" cx="${(cx+r*Math.cos(a)).toFixed(1)}" cy="${(cy+r*Math.sin(a)).toFixed(1)}" r="${d!==null&&d<=30?6:4.5}" fill="${T.c}" fill-opacity="${d===null?.45:.95}" stroke="#0a2540" style="cursor:pointer"></circle>`});
   g+=`<circle cx="${cx}" cy="${cy}" r="4" fill="#ff5c8a"/>`;
-  s.innerHTML=g;
+  s.innerHTML=g;const c0=s.querySelector('circle[data-id]');if(c0)c0.setAttribute('tabindex','0');document.getElementById('dica').hidden=true;
 }
 function popula(){
   const uniq=f=>[...new Set(ITENS.flatMap(f))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'pt'));
   const add=(id,vals)=>{const el=document.getElementById(id);el.innerHTML=el.options[0].outerHTML+vals.map(v=>`<option value="${esc(v)}">${esc(linhaOn(v))}</option>`).join('')};
   add('fArea',uniq(i=>i.areas||[]));add('fAbr',[...LOCAIS,'Brasil','América Latina e lusófonos','Internacional'].filter(v=>ITENS.some(i=>i.abrangencia===v)));
-  add('fMod',uniq(i=>[i.mb]));add('fCusto',uniq(i=>[i.custo]));
+  add('fMod',uniq(i=>[i.mb]));add('fCusto',uniq(i=>[i.custo]));add('fForm',FORM);
   document.getElementById('tipos').innerHTML=['',...TIPOS.map(t=>t.k).filter(k=>ITENS.some(i=>i.g===k))].map(k=>`<button class="chip" data-t="${esc(k)}" aria-pressed="${st.tipo===k}">${k?esc(TIPOS.find(t=>t.k===k).lab):'Todos os tipos'}</button>`).join('');
   document.getElementById('leg').innerHTML=TIPOS.map(t=>`<span><i style="background:${t.c}"></i>${esc(t.lab)}</span>`).join('')+'<span>Mais perto do centro, prazo mais próximo</span>';
 }
@@ -395,7 +404,7 @@ function kpis(){
   document.getElementById('k3').textContent=ab.filter(i=>/Gratuito|bolsa/i.test(i.custo)).length;
 }
 function tudo(){vis=PAG;lista();radar()}
-const NOMES={area:'Área',abr:'Abrangência',mod:'Modalidade',custo:'Custo'};
+const NOMES={form:'Formação',area:'Área',abr:'Abrangência',mod:'Modalidade',custo:'Custo'};
 function ativos(n){
   const f=[];
   if(st.tipo)f.push(['tipo',TIPOS.find(t=>t.k===st.tipo).lab]);
@@ -404,16 +413,16 @@ function ativos(n){
   if(st.q)f.push(['q','“'+st.q+'”']);
   const nf=f.filter(x=>x[0]!=='q').length,b=document.getElementById('nFiltros');b.hidden=!nf;b.textContent=nf;
   document.getElementById('bFiltros').setAttribute('aria-label','Filtros'+(nf?', '+nf+' ativo'+(nf>1?'s':''):''));
-  const np=LISTA.filter(i=>aberto(i)&&prev(i)).length,cn=n===1?'1 oportunidade':n+' oportunidades';document.getElementById('count').textContent=cn+(np?`, ${np} ainda sem edital`:'');
+  const np=LISTA.filter(i=>aberto(i)&&prev(i)).length,cn=n===1?'1 oportunidade':n+' oportunidades';document.getElementById('count').textContent=cn+(np?`, ${np} ainda sem edital`:'')+(st.form?(k=>k?`, ${k} sem exigência informada`:'')(LISTA.filter(semForm).length):'');
   document.getElementById('fativos').innerHTML=''+(f.length>1?'<button class="lnk" type="button" data-limpar>Limpar tudo</button>':'')+f.map(([k,v])=>`<button class="pill" type="button" data-rm="${k}" aria-label="Remover filtro ${esc(v)}">${esc(v)}<span aria-hidden="true">✕</span></button>`).join('');
 }
 function sincroniza(){
   document.getElementById('q').value=st.q;
   document.getElementById('soAbertos').setAttribute('aria-pressed',st.abertos);
   document.querySelectorAll('#tipos button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===st.tipo));
-  [['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo']].forEach(([id,k])=>document.getElementById(id).value=st[k]);
+  [['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo'],['fForm','form']].forEach(([id,k])=>document.getElementById(id).value=st[k]);
 }
-function limpa(){Object.assign(st,{q:'',tipo:'',area:'',abr:'',mod:'',custo:'',abertos:true});sincroniza();tudo()}
+function limpa(){Object.assign(st,{q:'',tipo:'',area:'',abr:'',mod:'',custo:'',form:'',abertos:true});sincroniza();tudo()}
 function remove(k){if(k==='abertos')st.abertos=true;else st[k]='';sincroniza();tudo();(document.querySelector('[data-rm]')||bF).focus()}
 const bF=document.getElementById('bFiltros'),pn=document.getElementById('painel');
 function painel(v){pn.hidden=!v;bF.setAttribute('aria-expanded',v);if(v)pn.querySelector('button').focus()}
@@ -421,15 +430,22 @@ bF.addEventListener('click',()=>painel(pn.hidden));
 document.getElementById('bVer').addEventListener('click',()=>{painel(false);bF.focus({preventScroll:true});altura();document.querySelector('main').scrollIntoView({behavior:'smooth',block:'start'})});
 document.getElementById('bLimpar').addEventListener('click',limpa);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!pn.hidden){painel(false);bF.focus()}});
-document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){remove(r.dataset.rm);return}if(e.target.closest('[data-limpar]')){limpa();document.getElementById('q').focus({preventScroll:true});return}const ir=e.target.closest('[data-ir]');if(ir){Object.assign(st,{tipo:'',area:'',mod:'',custo:'',abertos:true});location.hash=document.querySelector(`.tab[data-t=${ir.dataset.ir}]`).getAttribute('href')}});
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){remove(r.dataset.rm);return}if(e.target.closest('[data-limpar]')){limpa();document.getElementById('q').focus({preventScroll:true});return}const ir=e.target.closest('[data-ir]');if(ir){Object.assign(st,{tipo:'',area:'',mod:'',custo:'',form:'',abertos:true});location.hash=document.querySelector(`.tab[data-t=${ir.dataset.ir}]`).getAttribute('href')}});
 document.addEventListener('pointerdown',e=>{if(!pn.hidden&&!e.target.closest('.filters'))painel(false)});
 const ui=document.body;
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;tudo();const m=document.querySelector('main');if(m.getBoundingClientRect().top<0)m.scrollIntoView()});
 document.getElementById('soAbertos').addEventListener('click',e=>{st.abertos=!st.abertos;e.currentTarget.setAttribute('aria-pressed',st.abertos);tudo()});
 document.getElementById('tipos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.tipo=b.dataset.t;document.querySelectorAll('#tipos button').forEach(x=>x.setAttribute('aria-pressed',x===b));tudo()});
-[['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo']].forEach(([id,k])=>document.getElementById(id).addEventListener('change',e=>{st[k]=e.target.value;tudo()}));
-document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const pos=LISTA.findIndex(i=>i.id===c.dataset.id);if(pos>=vis)mostra(Math.ceil((pos+1)/PAG)*PAG);const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
-  document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'});it.querySelector('h3 a').focus({preventScroll:true})});
+[['fArea','area'],['fAbr','abr'],['fMod','mod'],['fCusto','custo'],['fForm','form']].forEach(([id,k])=>document.getElementById(id).addEventListener('change',e=>{st[k]=e.target.value;tudo()}));
+const RS=document.getElementById('rsvg'),DC=document.getElementById('dica');
+function dica(c){if(!c){DC.hidden=true;return}DC.textContent=c.getAttribute('aria-label');DC.hidden=false;const x=+c.getAttribute('cx'),y=+c.getAttribute('cy'),W=RS.clientWidth;DC.style.left=Math.max(0,Math.min(W-DC.offsetWidth,x-DC.offsetWidth/2))+'px';DC.style.top=(y>DC.offsetHeight+16?y-DC.offsetHeight-12:y+14)+'px'}
+RS.addEventListener('focusin',e=>dica(e.target.closest('circle[data-id]')));RS.addEventListener('focusout',()=>dica(null));
+RS.addEventListener('pointerover',e=>{const c=e.target.closest('circle[data-id]');if(c)dica(c)});RS.addEventListener('pointerout',()=>{const a=document.activeElement;dica(a&&a.matches&&a.matches('#rsvg circle')?a:null)});
+RS.addEventListener('keydown',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();abreItem(c);return}
+  const P=[...RS.querySelectorAll('circle[data-id]')],n=P.indexOf(c),k={ArrowRight:n+1,ArrowDown:n+1,ArrowLeft:n-1,ArrowUp:n-1,Home:0,End:P.length-1}[e.key];if(k===undefined)return;e.preventDefault();const a=P[(k+P.length)%P.length];c.setAttribute('tabindex','-1');a.setAttribute('tabindex','0');a.focus()});
+RS.addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(c)abreItem(c)});
+function abreItem(c){const pos=LISTA.findIndex(i=>i.id===c.dataset.id);if(pos>=vis)mostra(Math.ceil((pos+1)/PAG)*PAG);const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
+  document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'});it.querySelector('h3 a').focus({preventScroll:true})}
 addEventListener('hashchange',()=>{if(TODOS.length)rota()});
 document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const l=b.dataset.l;
   if(FAV.has(l))FAV.delete(l);else FAV.add(l);guardaFav();
@@ -442,7 +458,7 @@ function textoSalvos(){
     i.data_inicio?`   Realização: ${dmy(i.data_inicio)}${i.data_fim&&i.data_fim!==i.data_inicio?' a '+dmy(i.data_fim):''}`:'',
     `   Onde: ${[i.cidade,i.pais].filter(Boolean).join(', ')||'—'} (${i.modalidade})`,
     `   Custo: ${i.custo} · ${i.organizador}`,
-    `   Link: ${i.link}`].filter(Boolean).join('\n')).join('\n\n')+`\n\nRadar de oportunidades, curadoria de Fernanda Haltenburg (SETia): ${location.href.split('#')[0]}`;
+    `   Link: ${i.link}`].filter(Boolean).join('\n')).join('\n\n')+`\n\nRadar de oportunidades, curadoria de Fernanda Haltenburg: ${location.href.split('#')[0]}`;
 }
 const msg=t=>{document.getElementById('salvosMsg').textContent=t};
 async function copia(t){try{await navigator.clipboard.writeText(t);return true}catch(_){return false}}
