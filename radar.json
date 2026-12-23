@@ -2849,9 +2849,9 @@
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
    "link": "https://oportunidades.fapesp.br/terminologia-do-direito-e-da-saude-publica-termodisp-estudo-diacronico-em-prol-da-acessibilidade-terminologica/10091/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Mestrado (R$ 3.270/mês) aberto a graduados de qualquer área, com dedicação integral; constrói ontologia em português sobre arboviroses. O projeto TermoDisp consta na Biblioteca Virtual da FAPESP. Exige mudança para São José do Rio Preto e matrícula em programa de pós-graduação. A página oficial não pôde ser aberta em 05/12/2026. Confirme as informações no link antes de se candidatar."
+   "obs": "Mestrado (R$ 3.270/mês) aberto a graduados de qualquer área, com dedicação integral; constrói ontologia em português sobre arboviroses. O projeto TermoDisp consta na Biblioteca Virtual da FAPESP. Exige mudança para São José do Rio Preto e matrícula em programa de pós-graduação. O prazo consta na lista oficial de oportunidades da FAPESP; confira os demais dados na página da vaga."
   },
   {
    "titulo": "CESP 2027-2028 – Curso de Especialização em Saúde Pública (FSP-USP)",
@@ -3418,9 +3418,9 @@
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
    "link": "https://oportunidades.fapesp.br/greencare4health-heat-resilient-green-commons-and-communities-of-green-care-for-intergenerational-health-equity/10077/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Requisito: mestrado. Treinamento Técnico IV-A; exige mestrado em Física ou área afim, 4 anos de experiência, dados satelitais/georreferenciados e fluência em inglês e português; piloto em escola de Heliópolis (SP). A página oficial não foi conferida em 05/12/2026. Confirme as informações nela."
+   "obs": "Requisito: mestrado. Treinamento Técnico IV-A; exige mestrado em Física ou área afim, 4 anos de experiência, dados satelitais/georreferenciados e fluência em inglês e português; piloto em escola de Heliópolis (SP). O prazo consta na lista oficial de oportunidades da FAPESP; confira os demais dados na página da vaga."
   },
   {
    "titulo": "Bolsa TT-IV em Metagenômica – vírus emergentes em hemoterapia e transplante (Saúde Única)",
@@ -3448,9 +3448,9 @@
    "prazo_tipo": "inscrição por e-mail",
    "custo": "Com bolsa",
    "link": "https://oportunidades.fapesp.br/metagenomica-aplicada-no-contexto-da-saude-nica-integrando-a-descoberta-de-virus-a-saude-publica/10051/",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. Alerta: página não verificável em 2026-12-23."
+   "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. O prazo consta na lista oficial de oportunidades da FAPESP; confira os demais dados na página da vaga."
   },
   {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
@@ -6130,7 +6130,7 @@
    "prazo_tipo": "inscrição",
    "custo": "Com bolsa",
    "link": "https://oportunidades.fapesp.br/centro-de-pesquisas-em-direito-e-avaliacao-de-tecnologias-em-saude-cedats/10115/",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-23",
    "confianca": "media",
    "obs": "Requisito: título de doutor. O prazo consta na lista oficial de oportunidades da FAPESP (https://oportunidades.fapesp.br/). Confira na página da vaga os demais requisitos, o valor e a forma de inscrição; ela estava indisponível em 15/12/2026."
   },
@@ -8383,9 +8383,9 @@
    "prazo_tipo": "inscrição",
    "custo": "Com bolsa",
    "link": "https://oportunidades.fapesp.br/regressao-de-mistura-de-escalas-de-normais-matriz-variadas-para-dados-espaco-temporais/10024/",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde."
+   "obs": "Requisito: título de doutor. O projeto não é específico da saúde. O prazo consta na lista oficial de oportunidades da FAPESP (https://oportunidades.fapesp.br/); confira na página da vaga os demais requisitos, o valor e a forma de inscrição."
   },
   {
    "titulo": "2027 Utah Public Health Conference – chamada de pôsteres",
@@ -8875,6 +8875,34 @@
    "verificado_em": "2026-12-15",
    "confianca": "alta",
    "obs": "Autoinstrucional, para trabalhadores de saúde enviados a surtos de sarampo. Confirmação de participação ao concluir o conteúdo ou registro de aproveitamento a partir de 80%. Há versões em espanhol e ucraniano."
+  },
+  {
+   "titulo": "Bolsa de Pós-Doutorado em Transfer Learning – FSP-USP (PRONEX, FAPESP e CNPq)",
+   "titulo_curto": "Pós-doutorado em Transfer Learning na saúde, FSP-USP",
+   "tipo": "Bolsa/Fellowship",
+   "organizador": "Faculdade de Saúde Pública da USP, com FAPESP e CNPq",
+   "formacao": [
+    "Doutorado concluído"
+   ],
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância",
+    "Inteligência em saúde"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "São Paulo",
+   "pais": "Brasil",
+   "abrangencia": "São Paulo/SP",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": "2027-01-03",
+   "prazo_tipo": "inscrição",
+   "custo": "Com bolsa",
+   "link": "https://oportunidades.fapesp.br/acordos-de-cooperacao---cnpq---conselho-nacional-de-desenvolvimento-cientifico-e-tecnologico---pronex---projeto-de-pesquisa---tematico---redes-de-excelencia-em-temas-estrategicos---chamada-de-propostas-2026/10145/",
+   "verificado_em": "2026-12-23",
+   "confianca": "media",
+   "obs": "Requisito: título de doutor. O projeto vai desenvolver e validar algoritmos de aprendizado de máquina para prever desfechos adversos em estudos de coorte, com dados genômicos. Faz parte das Redes de Excelência em Temas Estratégicos (PRONEX). O prazo consta na lista oficial de oportunidades da FAPESP; confira na página da vaga os demais requisitos, o valor da bolsa e como se inscrever."
   }
  ],
  "notas": [
