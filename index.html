@@ -65,7 +65,7 @@ button,select,input{font:inherit;font-size:16px}
         <img src="assets/SETia_logo_fundo_escuro.svg" width="182" height="60" alt="SETia, saúde que aponta para o futuro">
         <span class="cur">Curadoria<b>Fernanda Haltenburg</b></span>
       </a>
-      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a></nav>
+      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a></nav>
       <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
       <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
       <ul class="kpis">
@@ -189,9 +189,10 @@ const ABAS={
  nac:{h:'Oportunidades no Brasil',f:i=>(i.abrangencia==='Brasil'||LOCAIS.includes(i.abrangencia))&&!emLinha(i),l:`${AREAS_TXT} Oportunidades presenciais ou híbridas em todo o Brasil, inclusive Brasília, Rio de Janeiro e São Paulo, e chamadas, bolsas e financiamentos brasileiros.`},
  int:{h:'Oportunidades internacionais',f:i=>['Internacional','América Latina e lusófonos'].includes(i.abrangencia)&&!online(i),l:`${AREAS_TXT} Oportunidades no exterior, na América Latina e nos países lusófonos, inclusive chamadas de artigos e bolsas.`},
  onl:{h:'Eventos e cursos on-line',f:online,l:`${AREAS_TXT} Congressos, cursos, pós-graduações a distância e desafios que acontecem totalmente on-line, no Brasil e no exterior.`},
+ cur:{h:'Cursos e certificações',f:i=>i.tipo==='Curso/Certificação',l:'Cursos de epidemiologia e vigilância, de tecnologia e dados aplicados à saúde e de Saúde Única, on-line ou presenciais, no Brasil e no exterior.'},
  su:{h:'Oportunidades em Saúde Única',f:i=>(i.areas||[]).includes('Saúde Única'),l:'Zoonoses, interface humano-animal-ambiente, resistência antimicrobiana, vigilância de patógenos, vetores e saúde ambiental, em todas as abrangências.'}};
 for(const k of ['df','rj','sp'])ABAS[k].l=`${AREAS_TXT} Somente oportunidades do ${REG[k].txt}.`;
-const HASH={'#internacional':'int','#online':'onl','#brasilia':'df','#rio':'rj','#sp':'sp','#nacional':'nac','#saude-unica':'su'};
+const HASH={'#cursos':'cur','#internacional':'int','#online':'onl','#brasilia':'df','#rio':'rj','#sp':'sp','#nacional':'nac','#saude-unica':'su'};
 function rota(){abre(HASH[location.hash]||'nac')}
 function abre(t){
   st.aba=t;const A=ABAS[t];
