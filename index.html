@@ -65,7 +65,7 @@ button,select,input{font:inherit;font-size:16px}
         <img src="assets/SETia_logo_fundo_escuro.svg" width="182" height="60" alt="SETia, saúde que aponta para o futuro">
         <span class="cur">Curadoria<b>Fernanda Haltenburg</b></span>
       </a>
-      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a></nav>
+      <nav class="tabs" aria-label="Abas"><a class="tab" href="#brasilia" data-t="df">Brasília</a><a class="tab" href="#rio" data-t="rj">Rio de Janeiro</a><a class="tab" href="#sp" data-t="sp">São Paulo</a><a class="tab" href="#nacional" data-t="nac" aria-current="page">Nacional</a><a class="tab" href="#internacional" data-t="int">Internacional</a><a class="tab" href="#online" data-t="onl">On-line</a><a class="tab" href="#cursos" data-t="cur">Cursos</a><a class="tab" href="#saude-unica" data-t="su">Saúde Única</a><a class="tab" href="#meu-radar" data-t="fav">♥ Meu radar <span id="nfav">0</span></a></nav>
       <h1 id="h1">Radar de cursos, eventos e chamadas em saúde, dados e inteligência</h1>
       <p class="lede" id="lede">Tecnologia, epidemiologia e vigilância, gestão hospitalar, inteligência em saúde, saúde e clima e saúde pública. Brasília, Brasil, América Latina, países lusófonos e internacional.</p>
       <ul class="kpis">
@@ -131,11 +131,18 @@ select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 
 .cal a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);text-decoration:none;font-size:15px}
 .cal a.g{background:var(--sea);border-color:var(--sea);color:#fff}
 .cal a:hover{border-color:var(--pink)}
+.fav{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:15px}
+.fav[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+.salvos{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;margin:0 0 8px;border:1px solid var(--pink);border-radius:12px}
+.salvos[hidden]{display:none}.salvos p{margin:0;flex:1 1 240px}
+.salvos button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--sea);background:var(--card);color:var(--ink);cursor:pointer}
+.salvos button.p{background:var(--sea);color:#fff;font-weight:600}
 @media(max-width:600px){.item{grid-template-columns:1fr;gap:6px}.when b{font-size:24px;display:inline}.when span{display:inline;margin-left:8px}}
 </style>
 <main class="band">
   <div class="wrap">
     <div class="cafe"><svg class="cafe-ic" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2 28H30V30H2z"/><path d="M24.5,11H8a2.002,2.002,0,0,0-2,2v8a5.0059,5.0059,0,0,0,5,5h8a5.0059,5.0059,0,0,0,5-5V20h.5a4.5,4.5,0,0,0,0-9ZM22,21a3.0033,3.0033,0,0,1-3,3H11a3.0033,3.0033,0,0,1-3-3V13H22Zm2.5-3H24V13h.5a2.5,2.5,0,0,1,0,5Z"/><path d="M19,9H17V8.854a1.9883,1.9883,0,0,0-1.1055-1.7886L13.2109,5.7236A3.9788,3.9788,0,0,1,11,2.146V1h2V2.146a1.9892,1.9892,0,0,0,1.1055,1.7886l2.6836,1.3418A3.9792,3.9792,0,0,1,19,8.854Z"/></svg><p>Se o radar ajudou você, pague um cafezinho para a curadora pelo Pix. Chave aleatória: <code id="pix">9ff0a0cb-dc32-4349-b108-df62560cf6b2</code></p><button type="button" id="copiaPix">Copiar chave Pix</button></div>
+    <div class="salvos" id="salvosBar" hidden><p id="salvosTxt">Dê like (♡ Curtir) nos itens que interessam em qualquer aba. Eles ficam guardados neste navegador.</p><button type="button" class="p" id="mail">Enviar por e-mail</button><button type="button" id="copiar">Copiar lista</button><button type="button" id="limpar">Esvaziar meu radar</button><span id="salvosMsg" role="status"></span></div>
     <ol class="list" id="list"></ol>
   </div>
 </main>
@@ -192,13 +199,17 @@ const ABAS={
  cur:{h:'Cursos e certificações',f:i=>i.tipo==='Curso/Certificação',l:'Cursos de epidemiologia e vigilância, de tecnologia e dados aplicados à saúde e de Saúde Única, on-line ou presenciais, no Brasil e no exterior.'},
  su:{h:'Oportunidades em Saúde Única',f:i=>(i.areas||[]).includes('Saúde Única'),l:'Zoonoses, interface humano-animal-ambiente, resistência antimicrobiana, vigilância de patógenos, vetores e saúde ambiental, em todas as abrangências.'}};
 for(const k of ['df','rj','sp'])ABAS[k].l=`${AREAS_TXT} Somente oportunidades do ${REG[k].txt}.`;
-const HASH={'#cursos':'cur','#internacional':'int','#online':'onl','#brasilia':'df','#rio':'rj','#sp':'sp','#nacional':'nac','#saude-unica':'su'};
+let FAV=new Set();try{FAV=new Set(JSON.parse(localStorage.getItem('radar_salvos')||'[]'))}catch(_){}
+const guardaFav=()=>{try{localStorage.setItem('radar_salvos',JSON.stringify([...FAV]))}catch(_){};document.getElementById('nfav').textContent=FAV.size};
+ABAS.fav={h:'Meu radar',f:i=>FAV.has(i.link),l:'Tudo em que você deu like (♡), guardado neste navegador. Envie por e-mail com prazos, local, custo e link, ou copie para onde quiser.'};
+const HASH={'#meu-radar':'fav','#salvos':'fav','#cursos':'cur','#internacional':'int','#online':'onl','#brasilia':'df','#rio':'rj','#sp':'sp','#nacional':'nac','#saude-unica':'su'};
 function rota(){abre(HASH[location.hash]||'nac')}
 function abre(t){
   st.aba=t;const A=ABAS[t];
   document.querySelectorAll('.tab').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   ITENS=TODOS.filter(A.f);
   document.getElementById('h1').textContent=A.h;document.getElementById('lede').textContent=A.l;
+  document.getElementById('salvosBar').hidden=t!=='fav';
   st.abr='';popula();kpis();tudo();
 }
 const chave=i=>i.prazo||i.data_inicio;
@@ -228,20 +239,20 @@ function agenda(i){
   const loc=[i.cidade,i.pais].filter(Boolean).join(', ')||i.modalidade||'';
   const g='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:nome,dates:ymd(ini)+'/'+ymd(fimEx),details:det,location:loc});
   const o='https://outlook.live.com/calendar/0/action/compose?'+new URLSearchParams({allday:'true',subject:nome,startdt:iso(ini),enddt:iso(fimEx),body:det,location:loc});
-  return `<div class="cal"><a class="g" href="${esc(g)}" target="_blank" rel="noopener">Adicionar ao Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">Outlook</a></div>`;
+  return `<a class="g" href="${esc(g)}" target="_blank" rel="noopener">Adicionar ao Google Agenda</a><a href="${esc(o)}" target="_blank" rel="noopener">Outlook</a>`;
 }
 function lista(){
   const L=filtra();
   document.getElementById('count').textContent=L.length+' de '+ITENS.length+' itens';
   const el=document.getElementById('list');
-  if(!L.length){el.innerHTML='<li class="empty">Nada com esses filtros. Tente limpar a busca ou desmarcar “Só prazos abertos”.</li>';return}
+  if(!L.length){el.innerHTML=st.aba==='fav'&&!FAV.size?'<li class="empty">Seu radar está vazio. Abra outra aba e dê like (♡ Curtir) nos itens que interessam.</li>':'<li class="empty">Nada com esses filtros. Tente limpar a busca ou desmarcar “Só prazos abertos”.</li>';return}
   el.innerHTML=L.map(i=>{const w=quando(i),T=TIPOS.find(t=>t.k===i.g);
    const datas=i.data_inicio?('Realização: '+fmt(i.data_inicio)+(i.data_fim&&i.data_fim!==i.data_inicio?' a '+fmt(i.data_fim):'')):'';
    return `<li class="item" id="it-${i.id}"><div class="when${w.u?' urg':''}"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></div><div>
    <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.titulo)}</a></h3>
    <p class="org">${esc(i.organizador)}${i.cidade?' · '+esc(i.cidade):''}${i.pais?' · '+esc(i.pais):''}</p>
    <ul class="tags"><li class="t" style="background:${T.c}">${esc(i.nivel||i.tipo)}</li>${(i.areas||[]).map(a=>`<li>${esc(a)}</li>`).join('')}<li>${esc(i.modalidade)}</li><li>${esc(i.custo)}</li>${i.idioma?`<li>${esc(i.idioma)}</li>`:''}${i.carga_horaria?`<li>${esc(i.carga_horaria)}</li>`:''}</ul>
-   ${i.obs?`<p class="obs">${esc(i.obs)}</p>`:''}<p class="conf">${esc(datas)}${datas?' · ':''}Conferido em ${esc(fmt(i.verificado_em))}${i.confianca==='media'?' · confirmar na fonte':''}</p>${agenda(i)}</div></li>`}).join('');
+   ${i.obs?`<p class="obs">${esc(i.obs)}</p>`:''}<p class="conf">${esc(datas)}${datas?' · ':''}Conferido em ${esc(fmt(i.verificado_em))}${i.confianca==='media'?' · confirmar na fonte':''}</p><div class="cal"><button type="button" class="fav" data-l="${esc(i.link)}" aria-pressed="${FAV.has(i.link)}">${FAV.has(i.link)?'♥ Curtido':'♡ Curtir'}</button>${agenda(i)}</div></div></li>`}).join('');
 }
 function radar(){
   const s=document.getElementById('rsvg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
@@ -283,6 +294,28 @@ document.getElementById('tipos').addEventListener('click',e=>{const b=e.target.c
 document.getElementById('rsvg').addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(!c)return;const it=document.getElementById('it-'+c.dataset.id);if(!it)return;
   document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));it.classList.add('hl');it.scrollIntoView({behavior:'smooth',block:'start'})});
 addEventListener('hashchange',()=>{if(TODOS.length)rota()});
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const l=b.dataset.l;
+  if(FAV.has(l))FAV.delete(l);else FAV.add(l);guardaFav();
+  if(st.aba==='fav'){ITENS=TODOS.filter(ABAS.fav.f);kpis();tudo()}else{b.setAttribute('aria-pressed',FAV.has(l));b.textContent=FAV.has(l)?'♥ Curtido':'♡ Curtir'}});
+const dmy=s=>{const d=pd(s);return d?String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear():''};
+function textoSalvos(){
+  const L=TODOS.filter(i=>FAV.has(i.link)).sort((a,b)=>(a.prazo||a.data_inicio||'9').localeCompare(b.prazo||b.data_inicio||'9'));
+  return L.map((i,n)=>[`${n+1}. ${i.titulo}`,
+    i.prazo?`   Prazo: ${i.prazo_tipo||'prazo'} até ${dmy(i.prazo)}`:`   Prazo: ${i.prazo_tipo||'não informado'}`,
+    i.data_inicio?`   Realização: ${dmy(i.data_inicio)}${i.data_fim&&i.data_fim!==i.data_inicio?' a '+dmy(i.data_fim):''}`:'',
+    `   Onde: ${[i.cidade,i.pais].filter(Boolean).join(', ')||'—'} (${i.modalidade})`,
+    `   Custo: ${i.custo} · ${i.organizador}`,
+    `   Link: ${i.link}`].filter(Boolean).join('\n')).join('\n\n')+`\n\nLista do Meu radar, gerada no Radar de oportunidades (curadoria de Fernanda Haltenburg, SETia): ${location.href.split('#')[0]}`;
+}
+const msg=t=>{document.getElementById('salvosMsg').textContent=t};
+async function copia(t){try{await navigator.clipboard.writeText(t);return true}catch(_){return false}}
+document.getElementById('copiar').addEventListener('click',async()=>{if(!FAV.size)return msg('Você ainda não deu like em nada.');msg(await copia(textoSalvos())?'Lista copiada.':'Não foi possível copiar neste navegador.')});
+document.getElementById('mail').addEventListener('click',async()=>{if(!FAV.size)return msg('Você ainda não deu like em nada.');
+  const t=textoSalvos(),assunto=`Meu radar de oportunidades: ${FAV.size} ${FAV.size>1?'itens':'item'}`;
+  if(t.length>1500){const ok=await copia(t);location.href='mailto:?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(ok?'(A lista é longa: cole aqui com Ctrl+V.)\n\n':'');msg(ok?'Lista longa: copiei; cole no corpo do e-mail.':'Lista longa: use Copiar lista.')}
+  else location.href='mailto:?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(t)});
+document.getElementById('limpar').addEventListener('click',()=>{if(!FAV.size||!confirm('Tirar todos os itens do seu radar?'))return;FAV.clear();guardaFav();if(st.aba==='fav'){ITENS=[];kpis();tudo()}});
+guardaFav();
 document.getElementById('copiaPix').addEventListener('click',e=>{const bt=e.currentTarget,k=document.getElementById('pix').textContent;
   const ok=()=>{bt.textContent='Chave copiada';setTimeout(()=>bt.textContent='Copiar chave Pix',2500)};
   const manual=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('pix'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);bt.textContent='Selecionada: copie com Ctrl+C'};
