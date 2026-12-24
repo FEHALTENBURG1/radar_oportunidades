@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-23",
- "periodo_inicio": "2026-12-23",
- "periodo_fim": "2027-06-23",
+ "atualizado_em": "2026-12-24",
+ "periodo_inicio": "2026-12-24",
+ "periodo_fim": "2027-06-24",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -758,7 +758,7 @@
    "link": "https://www.csteconference.org/",
    "verificado_em": "2026-12-03",
    "confianca": "alta",
-   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA. Confirme o prazo no portal de submissão. Alerta: página não verificável em 2026-12-23."
+   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA. Confirme o prazo no portal de submissão. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "HIMSS27 Europe – European Health Conference & Exhibition",
@@ -1786,7 +1786,7 @@
    "link": "https://masterpublichealthdisasters.eu/",
    "verificado_em": "2026-12-11",
    "confianca": "media",
-   "obs": "Candidaturas de 01/10 a 31/12/2026. A página não informa a que turma esse período se refere nem as regras de bolsa. Confira bolsa e elegibilidade nas seções do site. Alerta: página não verificável em 2026-12-23."
+   "obs": "Candidaturas de 01/10 a 31/12/2026. A página não informa a que turma esse período se refere nem as regras de bolsa. Confira bolsa e elegibilidade nas seções do site. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "Erasmus Mundus Joint Master in Infectious Diseases and One Health (IDOH), intake 2027",
@@ -2055,7 +2055,7 @@
    "link": "https://www.ppgenf.unb.br/",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Há edital semestral para ingresso no 2º semestre (Edital 001/2026). As datas do ciclo anterior não estão confirmadas: confira no edital. Início previsto para agosto de 2027. Alerta: página não verificável em 2026-12-15."
+   "obs": "Há edital semestral para ingresso no 2º semestre (Edital 001/2026). As datas do ciclo anterior não estão confirmadas: confira no edital. Início previsto para agosto de 2027. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -3542,7 +3542,7 @@
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-24",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "titulo_curto": "ICOH2027, conferência de Saúde Única: resumos",
    "tipo": "Congresso/Evento",
@@ -5465,10 +5465,10 @@
    "data_inicio": "2027-08-01",
    "data_fim": null,
    "prazo": "2027-01-07",
-   "prazo_tipo": "Submissão de proposta (até 23h59, horário de Brasília)",
+   "prazo_tipo": "submissão de propostas (até 23h59, horário de Brasília)",
    "custo": "Com bolsa",
    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-24",
    "confianca": "alta",
    "obs": "Requisito: título de doutor, vínculo formal com a instituição executora e Currículo Lattes atualizado. Para PQ e DT nível C, doutorado concluído até 2024; PQ-Sr exige ao menos 20 anos como bolsista PQ ou DT. Chamada de todas as áreas do conhecimento, não específica de saúde; uma proposta por pessoa. Bolsas a partir de 01/08/2027, por 36 a 60 meses conforme o nível. Divulgada pela Abrasco nas oportunidades de dezembro de 2026."
   },
@@ -5522,7 +5522,7 @@
    "link": "https://revistas.usp.br/sausoc/en/announcement/view/2171",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: página não verificável em 2026-12-23."
+   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "Programa de Aperfeiçoamento em Saúde Digital II (UNA-SUS/UFMA)",
@@ -5614,7 +5614,7 @@
    "link": "http://www.fai.com.br/novo-portal/blog/post/11110",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo); bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00. O edital de Saúde Coletiva exige ser brasileiro nato ou naturalizado. Inscrição até 23h59 de 03/01/2027 pelo site da CONSESP; prova objetiva on-line em 14/01/2027. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo). Alerta: página não verificável em 2026-12-23."
+   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo); bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00. O edital de Saúde Coletiva exige ser brasileiro nato ou naturalizado. Inscrição até 23h59 de 03/01/2027 pelo site da CONSESP; prova objetiva on-line em 14/01/2027. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo). Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "Introdução às tecnologias de controle vetorial de Aedes aegypti",
@@ -5876,7 +5876,7 @@
    "prazo_tipo": "submissão de artigos",
    "custo": "Pago",
    "link": "https://www.ssph-journal.org/research-topics/32/artificial-intelligence-ai-and-public-health",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-24",
    "confianca": "alta",
    "obs": "Revista de acesso aberto com taxa de publicação; há desconto para primeiros autores de países de baixa e média renda."
   },
@@ -5926,7 +5926,7 @@
    "prazo_tipo": "submissão de artigos",
    "custo": "Não informado",
    "link": "https://www.jmir.org/announcements/619",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-24",
    "confianca": "alta",
    "obs": "Implicações estratégicas da IA para a gestão da saúde digital. A página não informa o valor da taxa de publicação; conferir antes de submeter."
   },
@@ -6340,7 +6340,7 @@
    "link": "https://ichi2027.github.io/ICHI2027/call-for-health-data-challenge.html",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Desafio de avaliação automatizada de elegibilidade de pacientes para ensaios clínicos, com prontuários sintéticos. Aberto internacionalmente a estudantes, pesquisadores e profissionais, em equipes de até cinco pessoas; é obrigatório o uso do modelo de linguagem designado. A entrega do sistema vence em 08/01/2027. As datas do evento referem-se à conferência; a página não informa se a presença é exigida. Alerta: possível prorrogação não verificada em 2026-12-23."
+   "obs": "Desafio de avaliação automatizada de elegibilidade de pacientes para ensaios clínicos, com prontuários sintéticos. Aberto internacionalmente a estudantes, pesquisadores e profissionais, em equipes de até cinco pessoas; é obrigatório o uso do modelo de linguagem designado. A entrega do sistema vence em 08/01/2027. As datas do evento referem-se à conferência; a página não informa se a presença é exigida. Alerta: possível prorrogação não verificada em 2026-12-24."
   },
   {
    "titulo": "IEEE ICHI 2027 – International Conference on Healthcare Informatics: chamada de trabalhos",
@@ -7116,31 +7116,6 @@
    "obs": "Aceita pesquisas originais, estudos de implementação, análises de políticas e perspectivas interdisciplinares sobre a resposta dos sistemas de saúde às ameaças climáticas, inclusive doenças sensíveis ao clima e Saúde Única. A chamada não informa o valor da taxa de publicação."
   },
   {
-   "titulo": "BMC Global and Public Health – coleção \"Healthy life expectancy\"",
-   "titulo_curto": "BMC Global and Public Health: expectativa de vida saudável",
-   "tipo": "Chamada de trabalhos",
-   "organizador": "BMC / Springer Nature",
-   "formacao": [],
-   "areas": [
-    "Epidemiologia e vigilância",
-    "Saúde pública"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": null,
-   "abrangencia": "Internacional",
-   "idioma": "Inglês",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-21",
-   "prazo_tipo": "submissão de artigos",
-   "custo": "Não informado",
-   "link": "https://link.springer.com/collections/jhgijccbae",
-   "verificado_em": "2026-12-15",
-   "confianca": "alta",
-   "obs": "Coleção sobre expectativa de vida saudável. Confira o escopo completo, os tipos de artigo aceitos e a taxa de publicação na página da coleção antes de submeter. Alerta: possível prorrogação não verificada em 2026-12-23."
-  },
-  {
    "titulo": "BMC Global and Public Health – coleção \"Strengthening the use of wastewater surveillance under the One Health framework\"",
    "titulo_curto": "BMC Global and Public Health: vigilância de esgoto",
    "tipo": "Chamada de trabalhos",
@@ -7366,7 +7341,7 @@
    "link": "https://www.frontiersin.org/research-topics/82711/from-data-to-action-population-level-prevention-and-control-of-communicable-diseases",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor."
+   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "Frontiers in Public Health – tema \"Harnessing Digital Health Technologies to Strengthen Health Systems, Improve Population Health Outcomes, and Advance Universal Health Coverage in Low- and Middle-Income Countries\"",
@@ -7542,7 +7517,7 @@
    "link": "https://periodicos.ufpe.br/revistas/revistaenfermagem/announcement/view/1000",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas."
+   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "RBEST – dossiê \"Riscos psicossociais e saúde do trabalhador\"",
@@ -7566,7 +7541,7 @@
    "link": "https://econtents.sbu.unicamp.br/inpec/index.php/rbest/announcement/view/188",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas."
+   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "Revista Psicologia e Saúde – dossiê \"Saúde Coletiva, Bem-viver e Saberes Tradicionais: diálogos para imaginar outros mundos possíveis\"",
@@ -8154,7 +8129,7 @@
    "link": "https://www.esicm.org/product/datathon-2027/",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas. Taxa de 50 euros e assinatura de termo de uso dos dados de prontuário eletrônico. A página não informa as datas nem o formato da maratona; a data indicada é a da possível apresentação dos trabalhos em Milão. Alerta: página não verificável em 2026-12-23."
+   "obs": "Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas. Taxa de 50 euros e assinatura de termo de uso dos dados de prontuário eletrônico. A página não informa as datas nem o formato da maratona; a data indicada é a da possível apresentação dos trabalhos em Milão. Alerta: página não verificável em 2026-12-24."
   },
   {
    "titulo": "CLEF eHealth 2027 – anonimização de textos clínicos e preenchimento automático de formulários",
@@ -8359,7 +8334,7 @@
    "link": "https://oportunidades.fapesp.br/co-planejamento-para-justica-climatica-no-municipio-de-sao-vicente-desenvolvimento-de-ferramentas-para-tomada-de-decisao-baseada-no-territorio-com-evidencias-cientificas-e-comunitarias-/10088/",
    "verificado_em": "2026-12-15",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-23."
+   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-24."
   },
   {
    "titulo": "Bolsa de Pós-Doutorado em Estatística – regressão para dados espaço-temporais (FAPESP)",
@@ -8903,6 +8878,31 @@
    "verificado_em": "2026-12-23",
    "confianca": "media",
    "obs": "Requisito: título de doutor. O projeto vai desenvolver e validar algoritmos de aprendizado de máquina para prever desfechos adversos em estudos de coorte, com dados genômicos. Faz parte das Redes de Excelência em Temas Estratégicos (PRONEX). O prazo consta na lista oficial de oportunidades da FAPESP; confira na página da vaga os demais requisitos, o valor da bolsa e como se inscrever."
+  },
+  {
+   "titulo": "XLV Reunión Anual de la Sociedad Española de Epidemiología (SEE) y XXII Congresso da Associação Portuguesa de Epidemiologia (APE)",
+   "titulo_curto": "SEE e APE 2027: congresso de epidemiologia em Cartagena",
+   "tipo": "Congresso/Evento",
+   "organizador": "Sociedad Española de Epidemiología (SEE) e Associação Portuguesa de Epidemiologia (APE)",
+   "formacao": [],
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Cartagena",
+   "pais": "Espanha",
+   "abrangencia": "Internacional",
+   "idioma": "Espanhol e português",
+   "data_inicio": "2027-06-22",
+   "data_fim": "2027-06-25",
+   "prazo": null,
+   "prazo_tipo": "previsão",
+   "custo": "Não informado",
+   "link": "https://seepidemiologia.es/wp-content/uploads/2026/08/seenota-2026-juLio.pdf",
+   "verificado_em": "2026-12-24",
+   "confianca": "media",
+   "obs": "Congresso conjunto das sociedades espanhola e portuguesa de epidemiologia, de 22/06/2027 a 25/06/2027, em Cartagena (Região de Múrcia). Lema: \"Epidemiología y evidencia: faros para una salud global sin fronteras\". Prazo de resumos e valores de inscrição ainda não divulgados."
   }
  ],
  "notas": [
