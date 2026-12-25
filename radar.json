@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-24",
- "periodo_inicio": "2026-12-24",
- "periodo_fim": "2027-06-24",
+ "atualizado_em": "2026-12-25",
+ "periodo_inicio": "2026-12-25",
+ "periodo_fim": "2027-06-25",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -109,9 +109,9 @@
    "prazo_tipo": "candidatura",
    "custo": "Com bolsa",
    "link": "https://epiresearch.org/annual-meeting/",
-   "verificado_em": "2026-12-05",
-   "confianca": "media",
-   "obs": "Auxílio-viagem para o congresso SER 2027. A página oficial não informa quem pode concorrer (estudante, internacional, membro). Confira a página Student Opportunities."
+   "verificado_em": "2026-12-25",
+   "confianca": "alta",
+   "obs": "Requisito: ser membro estudante ou pós-doutorando da SER no momento da candidatura. É preciso submeter um resumo à chamada geral do congresso (resumos tardios não valem) e informar o número do resumo; uma só candidatura concorre a todas as bolsas. Valores: US$ 600 nas bolsas gerais, US$ 1.000 nas bolsas Bracken, Buka e Lane-Claypon, e duas bolsas Kathy Rose de US$ 500. Quem recebeu nos últimos dois anos não pode concorrer. Prazo: 13/01/2027, o mesmo dos resumos. Detalhes em https://epiresearch.org/annual-meeting/awards/spc-travel-scholarships. Congresso de 15 a 18/06/2027 no Detroit Marriott at the Renaissance Center (Detroit, EUA)."
   },
   {
    "titulo": "Europubhealth+ – European Master in Public Health (bolsa Erasmus Mundus, turma 2027)",
@@ -138,7 +138,7 @@
    "prazo_tipo": "candidatura",
    "custo": "Com bolsa",
    "link": "https://www.europubhealth.org/applications/application-procedure",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
    "obs": "Mestrado em saúde pública; prazo para candidatos à bolsa 08/01/2027 13h CET (autofinanciados até 24/03/2027); exige graduação e comprovação de proficiência linguística; entrevista online em 18/02/2027."
   },
@@ -410,9 +410,9 @@
    "prazo_tipo": "Submissão de trabalhos (resumos de 2.000 a 2.500 caracteres, até 3 por inscrito, sem pagamento da taxa no ato); 1º lote de inscrição vai até 2027-01-18",
    "custo": "Pago",
    "link": "https://abrasco.org.br/10o-simbravisa-inscricoes-abertas-e-site-no-ar/",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "Site oficial: https://simbravisa.org.br/ (submissão: https://simbravisa.org.br/trabalhos/index.php). 1º lote de inscrição até 18/01/2027, com desconto para associados da Abrasco adimplentes; submissão de resumos até 02/02/2027. O evento é em agosto de 2027. Há isenção de taxa para públicos de ações afirmativas, conforme critérios do site do evento. A página da Abrasco não informa os valores dos lotes."
+   "obs": "Site oficial: https://simbravisa.org.br/ (submissão: https://simbravisa.org.br/trabalhos/index.php). Inscrição em quatro lotes: até 18/01/2027 (de R$ 90 a R$ 470, conforme a categoria), até 04/03/2027, até 11/05/2027 e até 02/08/2027 (de R$ 250 a R$ 900). Associados da Abrasco adimplentes pagam menos. Não há inscrição no local. Submissão de resumos até 02/02/2027, de 2.000 a 2.500 caracteres, até três por inscrito, sem pagar a taxa no envio. Resultado a partir de 10/03/2027. Quem tiver trabalho aprovado paga a inscrição até 11/05/2027. Isenção de taxa para pessoas com deficiência, indígenas, quilombolas, pessoas ciganas, pessoas trans ou não binárias, estudantes negros de graduação e pós-graduação e pessoas refugiadas. Pré-simpósio em 15 e 16/08/2027, com inscrição paga à parte."
   },
   {
    "titulo": "18ª Conferência Nacional de Saúde – Etapa Estadual/Distrital (DF)",
@@ -598,7 +598,7 @@
     "Inteligência em saúde"
    ],
    "modalidade": "Presencial",
-   "cidade": null,
+   "cidade": "Atlanta",
    "pais": "EUA",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -608,9 +608,9 @@
    "prazo_tipo": null,
    "custo": "Não informado",
    "link": "https://www.cdc.gov/eis/php/conference/index.html",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-25",
    "confianca": "media",
-   "obs": "A página do CDC traz só o save the date; não confirma a cidade (a edição de 2026 foi em Atlanta), a modalidade nem o custo."
+   "obs": "Conferência anual do Serviço de Inteligência Epidemiológica do CDC, de 30/03 a 02/04/2027 no Georgia World Congress Center, Building C, em Atlanta (EUA). As inscrições estão abertas pelo site da conferência (cdceisconference.org/Register). A página não informa valores nem se há participação online."
   },
   {
    "titulo": "HIMSS27 Global Health Conference & Exhibition",
@@ -726,13 +726,13 @@
    "idioma": "Inglês/Espanhol",
    "data_inicio": "2027-05-12",
    "data_fim": "2027-05-18",
-   "prazo": "2026-12-19",
-   "prazo_tipo": "Chamada de propostas (palestras, charlas em espanhol, tutoriais e pôsteres) – encerrada",
+   "prazo": "2027-02-15",
+   "prazo_tipo": "Fim da inscrição early bird (chamada de propostas encerrada em 19/12/2026)",
    "custo": "Pago",
    "link": "https://us.pycon.org/2027/",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "Não é um evento de saúde: o tema é Python, útil para ciência de dados. A chamada de palestras, tutoriais, pôsteres e charlas encerrou em 19/12/2026, sem prorrogação, segundo a plataforma oficial de submissões (https://pretalx.com/pycon-us-2027/). Ainda é possível participar do evento, mas as datas de inscrição não estão confirmadas em página oficial. Acontece no Long Beach Convention Center (Long Beach, EUA): tutoriais em 12 e 13/05, conferência de 14 a 16/05 e sprints em 17 e 18/05/2027."
+   "obs": "Não é um evento de saúde: o tema é Python, útil para ciência de dados. A chamada de palestras, tutoriais, pôsteres e charlas está encerrada, sem prorrogação, segundo a plataforma oficial de submissões (https://pretalx.com/pycon-us-2027/). A inscrição com preço early bird está aberta e vale até 15/02/2027 ou até se esgotarem os 500 primeiros ingressos, o que ocorrer antes. Acontece no Long Beach Convention and Entertainment Center (Long Beach, EUA): tutoriais em 12 e 13/05, conferência de 14 a 16/05 e sprints em 17 e 18/05/2027."
   },
   {
    "titulo": "CSTE 2027 Annual Conference",
@@ -758,7 +758,7 @@
    "link": "https://www.csteconference.org/",
    "verificado_em": "2026-12-03",
    "confianca": "alta",
-   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA. Confirme o prazo no portal de submissão. Alerta: página não verificável em 2026-12-24."
+   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA. Confirme o prazo no portal de submissão. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "HIMSS27 Europe – European Health Conference & Exhibition",
@@ -901,12 +901,12 @@
    "data_inicio": "2027-04-27",
    "data_fim": "2027-04-28",
    "prazo": "2026-12-21",
-   "prazo_tipo": "Submissão de resumos (prorrogada, via EasyChair) – encerrada",
+   "prazo_tipo": "submissão de resumos (prorrogada, encerrada)",
    "custo": "Pago",
    "link": "https://conferenciasp.rcm.upr.edu/",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "Tema 'Transformar para trascender'. O prazo de resumos, já prorrogado, venceu em 21/12/2026, e a chamada oficial no EasyChair (https://easychair.org/cfp/VIICPSP_2027) não indicava nova prorrogação em 23/12/2026. A conferência ocorre em 27 e 28/04/2027 no Centro de Convenciones de Puerto Rico (San Juan). Os apresentadores aceitos pagam inscrição, cujas datas e valores não constam da chamada."
+   "obs": "Tema 'Transformar para trascender'. A submissão de resumos, já prorrogada, encerrou em 21/12/2026, e a chamada oficial no EasyChair (https://easychair.org/cfp/VIICPSP_2027) não indica nova prorrogação. A conferência ocorre em 27 e 28/04/2027 no Centro de Convenciones de Puerto Rico (San Juan). Os apresentadores aceitos pagam inscrição, cujos valores não constam da chamada."
   },
   {
    "titulo": "CAIS 2027 – Congreso Argentino de Informática y Salud (56 JAIIO)",
@@ -1602,7 +1602,7 @@
     "Epidemiologia e vigilância",
     "Tecnologia e dados"
    ],
-   "modalidade": "Híbrido (Londres ou online)",
+   "modalidade": "Híbrido",
    "pais": "Reino Unido",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -1612,7 +1612,7 @@
    "certificado": false,
    "link": "https://www.lshtm.ac.uk/study/courses/short-courses/risk-mapping-for-health",
    "confianca": "alta",
-   "obs": "Análise espacial e modelos geoestatísticos em R (exige experiência prévia em R e GLM); £1.900, com 50% de desconto para países de renda baixa e média (LMIC); a página não menciona certificado."
+   "obs": "Análise espacial e modelos geoestatísticos em R (exige experiência prévia em R e GLM); £1.900, com 50% de desconto para países de renda baixa e média (LMIC); a página não menciona certificado. Formato: Londres ou online."
   },
   {
    "tipo": "Curso/Certificação",
@@ -1630,7 +1630,7 @@
     "Tecnologia e dados",
     "Inteligência em saúde"
    ],
-   "modalidade": "Online autoinstrucional (e-learning no CDC TRAIN, webinar gravado e slides)",
+   "modalidade": "Online",
    "pais": "Estados Unidos",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -1640,7 +1640,7 @@
    "certificado": false,
    "link": "https://www.cdc.gov/training-publichealth101/php/training/introduction-to-public-health-informatics.html",
    "confianca": "alta",
-   "obs": "Curso introdutório com slides de domínio público, reaproveitáveis em aulas; a página não informa certificado nem carga horária."
+   "obs": "Curso introdutório com slides de domínio público, reaproveitáveis em aulas; a página não informa certificado nem carga horária. Formato autoinstrucional (e-learning no CDC TRAIN, webinar gravado e slides)."
   },
   {
    "tipo": "Curso/Certificação",
@@ -1658,7 +1658,7 @@
     "Tecnologia e dados",
     "Inteligência em saúde"
    ],
-   "modalidade": "Online (3 lições curtas)",
+   "modalidade": "Online",
    "pais": "Estados Unidos",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -1668,7 +1668,7 @@
    "certificado": false,
    "link": "https://learn.cste.org/courses/course/data-modernization-101",
    "confianca": "media",
-   "obs": "Introdução à modernização de dados em vigilância para epidemiologistas. Curso voltado a equipes de departamentos de saúde estaduais, tribais, locais e territoriais dos EUA. A página não informa custo, certificado nem se aceita participantes de fora dos EUA."
+   "obs": "Introdução à modernização de dados em vigilância para epidemiologistas. Curso voltado a equipes de departamentos de saúde estaduais, tribais, locais e territoriais dos EUA. A página não informa custo, certificado nem se aceita participantes de fora dos EUA. Formato: 3 lições curtas."
   },
   {
    "tipo": "Curso/Certificação",
@@ -1685,7 +1685,7 @@
    "areas": [
     "Tecnologia e dados"
    ],
-   "modalidade": "Online (vídeos)",
+   "modalidade": "Online",
    "pais": "Estados Unidos",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -1695,7 +1695,7 @@
    "certificado": false,
    "link": "https://projectredcap.org/resources/videos/",
    "confianca": "media",
-   "obs": "Vídeos sobre Online Designer, dicionário de dados, projetos longitudinais, DAGs, Data Queries e instrumentos repetitivos; não emite certificado e pode mostrar versões antigas do sistema."
+   "obs": "Vídeos sobre Online Designer, dicionário de dados, projetos longitudinais, DAGs, Data Queries e instrumentos repetitivos; não emite certificado e pode mostrar versões antigas do sistema. Formato: vídeos."
   },
   {
    "titulo": "Mestrado Profissional em Administração Pública – Ciência de Dados e IA no Setor Público (seleção 1.2027)",
@@ -1712,7 +1712,7 @@
     "Tecnologia e dados",
     "Inteligência em saúde"
    ],
-   "modalidade": "Presencial (quinzenal, sex/sáb)",
+   "modalidade": "Presencial",
    "cidade": "Brasília",
    "pais": "Brasil",
    "abrangencia": "Brasília/DF",
@@ -1725,7 +1725,7 @@
    "link": "https://en.idp.edu.br/mestrado/profissional-em-ciencia-de-dados/matriculas-abertas",
    "verificado_em": "2026-12-03",
    "confianca": "alta",
-   "obs": "Três blocos de preço, com datas-limite em 15/12/2026 e 26/01/2027; mensalidades de R$ 2,5 mil a 4,1 mil. Seleção por currículo, carta e arguição oral. Início previsto para fevereiro de 2027."
+   "obs": "Três blocos de preço, com datas-limite em 15/12/2026 e 26/01/2027; mensalidades de R$ 2,5 mil a 4,1 mil. Seleção por currículo, carta e arguição oral. Início previsto para fevereiro de 2027. Formato: quinzenal, sex/sáb."
   },
   {
    "titulo": "Europubhealth+ – European Master in Public Health (Erasmus Mundus), intake 2027",
@@ -1742,20 +1742,20 @@
     "Epidemiologia e vigilância",
     "Gestão hospitalar"
    ],
-   "modalidade": "Presencial (mobilidade entre países europeus)",
+   "modalidade": "Presencial",
    "cidade": "Vários (Europa)",
    "pais": "Europa (multinacional)",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
-   "data_inicio": "2027-09-01",
+   "data_inicio": null,
    "data_fim": null,
    "prazo": "2027-01-08",
    "prazo_tipo": "inscrição",
    "custo": "Com bolsa",
    "link": "https://www.europubhealth.org/applications/application-procedure",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "O prazo de 08/01/2027 vale para a bolsa Erasmus Mundus (autofinanciados até 24/03/2027). Teste de idioma obrigatório na candidatura. Aberto a não europeus. Início previsto para setembro de 2027."
+   "obs": "Turma 2027-2029. O prazo de 08/01/2027 (13h, horário da Europa Central) vale para quem disputa a bolsa Erasmus Mundus; autofinanciados podem se candidatar até 24/03/2027. A candidatura é em inglês, pelo eMundus, e exige comprovar a proficiência no idioma. Os mais bem classificados fazem entrevista online em 18/02/2027. Aberto a não europeus. A página não informa a data de início das aulas."
   },
   {
    "titulo": "Erasmus Mundus Joint Master in Public Health in Disasters (PHID), intake 2027",
@@ -1773,7 +1773,7 @@
     "Inteligência em saúde",
     "Saúde e clima"
    ],
-   "modalidade": "Presencial (mobilidade)",
+   "modalidade": "Presencial",
    "cidade": "Oviedo / Estocolmo / Nicósia",
    "pais": "Espanha, Suécia, Chipre",
    "abrangencia": "Internacional",
@@ -1786,7 +1786,7 @@
    "link": "https://masterpublichealthdisasters.eu/",
    "verificado_em": "2026-12-11",
    "confianca": "media",
-   "obs": "Candidaturas de 01/10 a 31/12/2026. A página não informa a que turma esse período se refere nem as regras de bolsa. Confira bolsa e elegibilidade nas seções do site. Alerta: página não verificável em 2026-12-24."
+   "obs": "Candidaturas de 01/10 a 31/12/2026. A página não informa a que turma esse período se refere nem as regras de bolsa. Confira bolsa e elegibilidade nas seções do site. Alerta: página não verificável em 2026-12-25. Formato: mobilidade."
   },
   {
    "titulo": "Erasmus Mundus Joint Master in Infectious Diseases and One Health (IDOH), intake 2027",
@@ -1805,7 +1805,7 @@
     "Saúde pública",
     "Saúde Única"
    ],
-   "modalidade": "Presencial (mobilidade)",
+   "modalidade": "Presencial",
    "cidade": "Tours e outras sedes",
    "pais": "França (multinacional)",
    "abrangencia": "Internacional",
@@ -1818,7 +1818,7 @@
    "link": "https://www.infectious-diseases-one-health.eu/",
    "verificado_em": "2026-12-03",
    "confianca": "alta",
-   "obs": "Portal aberto, com prazo até 15/01/2027. Mestrado de 2 anos. Valor e número de bolsas não estão confirmados na página principal (veja a aba Finances). Início previsto para setembro de 2027."
+   "obs": "Portal aberto, com prazo até 15/01/2027. Mestrado de 2 anos. Valor e número de bolsas não estão confirmados na página principal (veja a aba Finances). Início previsto para setembro de 2027. Formato: mobilidade."
   },
   {
    "titulo": "LSHTM Fund Scholarship 2027-28 (MSc presenciais em Londres)",
@@ -1865,7 +1865,7 @@
     "Epidemiologia e vigilância",
     "Saúde pública"
    ],
-   "modalidade": "Presencial (pós-laboral)",
+   "modalidade": "Presencial",
    "cidade": "Lisboa",
    "pais": "Portugal",
    "abrangencia": "América Latina e lusófonos",
@@ -1878,7 +1878,7 @@
    "link": "https://www.ensp.unl.pt/wp-content/uploads/2025/01/mestrado-saude-publica-2026-2027-edital.pdf",
    "verificado_em": "2026-12-08",
    "confianca": "media",
-   "obs": "Ainda não há edital 2027/28 confirmado. No ciclo 2026/27, a 1ª fase foi de 19/12/2025 a 06/03/2026 (2ª até 26/06), com propina internacional de €7.000. Início previsto para setembro de 2027."
+   "obs": "Ainda não há edital 2027/28 confirmado. No ciclo 2026/27, a 1ª fase foi de 19/12/2025 a 06/03/2026 (2ª até 26/06), com propina internacional de €7.000. Início previsto para setembro de 2027. Formato: pós-laboral."
   },
   {
    "titulo": "Mestrado em Gestão da Saúde 2027/2028",
@@ -1894,7 +1894,7 @@
    "areas": [
     "Gestão hospitalar"
    ],
-   "modalidade": "Presencial (pós-laboral)",
+   "modalidade": "Presencial",
    "cidade": "Lisboa",
    "pais": "Portugal",
    "abrangencia": "América Latina e lusófonos",
@@ -1907,7 +1907,7 @@
    "link": "https://www.ensp.unl.pt/wp-content/uploads/2025/01/mestrado-gestao-da-saude-2026-2027-edital.pdf",
    "verificado_em": "2026-12-12",
    "confianca": "media",
-   "obs": "Datas de 2027/2028 ainda não confirmadas. No ciclo 2026/2027, a 1ª fase foi de 19/12/2025 a 06/03/2026, a 2ª até 26/06 e a 3ª até 20/08, se houvesse vagas. Taxa de candidatura de €51; propina de €7.000 para internacionais (€4.500 para portugueses). Aulas às segundas e terças à noite. Início previsto para setembro de 2027."
+   "obs": "Datas de 2027/2028 ainda não confirmadas. No ciclo 2026/2027, a 1ª fase foi de 19/12/2025 a 06/03/2026, a 2ª até 26/06 e a 3ª até 20/08, se houvesse vagas. Taxa de candidatura de €51; propina de €7.000 para internacionais (€4.500 para portugueses). Aulas às segundas e terças à noite. Início previsto para setembro de 2027. Formato: pós-laboral."
   },
   {
    "titulo": "PPGSC/UnB – Mestrado Acadêmico em Saúde Coletiva (ingresso 2º/2027)",
@@ -2055,7 +2055,7 @@
    "link": "https://www.ppgenf.unb.br/",
    "verificado_em": "2026-12-03",
    "confianca": "media",
-   "obs": "Há edital semestral para ingresso no 2º semestre (Edital 001/2026). As datas do ciclo anterior não estão confirmadas: confira no edital. Início previsto para agosto de 2027. Alerta: página não verificável em 2026-12-24."
+   "obs": "Há edital semestral para ingresso no 2º semestre (Edital 001/2026). As datas do ciclo anterior não estão confirmadas: confira no edital. Início previsto para agosto de 2027. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -2679,7 +2679,7 @@
    "pais": "Brasil",
    "abrangencia": "Rio de Janeiro/RJ",
    "idioma": "Português",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-25",
    "titulo": "Especialização de Enfermagem em Doenças Infecciosas e Parasitárias (INI/Fiocruz) – turma 2027",
    "titulo_curto": "Especialização em Enfermagem em Infecciosas, INI (2027)",
    "tipo": "Pós-graduação",
@@ -3368,33 +3368,6 @@
    "obs": "Requisito: doutorado e experiência pós-doutoral. Exige doutorado, produção regular e pelo menos 2 anos de pós-doutorado em grupo fora do Brasil; projeto sediado em instituição de pesquisa do estado de São Paulo. A página oficial não foi conferida em 05/12/2026. Confirme as informações nela."
   },
   {
-   "titulo": "Bolsa de Pós-Doutorado em Ciência Cidadã – projeto REACH-Nexus (clima, saúde física e mental e justiça climática)",
-   "titulo_curto": "Pós-doutorado em Ciência Cidadã e clima, FSP-USP",
-   "tipo": "Bolsa/Fellowship",
-   "organizador": "FSP-USP, com FGV EAESP (FAPESP)",
-   "formacao": [
-    "Doutorado concluído"
-   ],
-   "areas": [
-    "Saúde e clima",
-    "Epidemiologia e vigilância"
-   ],
-   "modalidade": "Presencial",
-   "cidade": "São Paulo",
-   "pais": "Brasil",
-   "abrangencia": "São Paulo/SP",
-   "idioma": "Português",
-   "data_inicio": "2027-02-01",
-   "data_fim": null,
-   "prazo": "2026-12-11",
-   "prazo_tipo": "inscrição por e-mail",
-   "custo": "Com bolsa",
-   "link": "https://oportunidades.fapesp.br/nexos-urbanos-de-clima-e-saude-ampliando-a-resiliencia-e-a-equidade-na-saude-atraves-da-ciencia-cidada-da-modelacao-de-sistemas-dinamicos-e-da-inovacao-em-politicas-reach-nexus/10022/",
-   "verificado_em": "2026-12-06",
-   "confianca": "media",
-   "obs": "Requisito: título de doutor. Pós-doutorado (R$ 12.570/mês) em projeto com estudos de caso em São Paulo (Jardim Pantanal) e Manaus; exige doutorado concluído e dedicação ao projeto na FSP-USP. Alerta: possível prorrogação não verificada em 2026-12-15."
-  },
-  {
    "titulo": "Bolsa TT-IV-A em Sensoriamento Remoto e Monitoramento Climático – projeto GreenCare4Health (calor extremo e saúde)",
    "titulo_curto": "Bolsa TT-IV-A: sensoriamento remoto e calor, FM-USP",
    "tipo": "Bolsa/Fellowship",
@@ -3525,7 +3498,7 @@
     "Gestão hospitalar",
     "Saúde pública"
    ],
-   "modalidade": "Híbrida",
+   "modalidade": "Híbrido",
    "cidade": "São Paulo",
    "pais": "Brasil",
    "abrangencia": "Brasil",
@@ -4985,9 +4958,9 @@
    "prazo_tipo": "Submissão de propostas de mesa-redonda, palestra, curso ou oficina (até 23h59, horário de Brasília)",
    "custo": "Não informado",
    "link": "https://abrasco.org.br/13o-epi-aberta-chamada-para-proposta-de-atividades/",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "Tema: \"Epidemiologia e o direito ao futuro: ciência, soberania, territórios e participação social\". Congresso de 13 a 15/10/2027, com pré-congresso em 11 e 12/10. Podem propor pesquisadores, docentes, estudantes de graduação e pós-graduação, profissionais e equipes do SUS, grupos de pesquisa e coletivos. As atividades são presenciais e autofinanciadas. Resultado até 31/03/2027. Prazos de resumos e de inscrição ainda não divulgados. Chamada completa: https://abrasco.org.br/wp-content/uploads/2026/12/Chamada_Atividades_13EPI_FINAL.docx.pdf"
+   "obs": "Tema: \"Epidemiologia e o direito ao futuro: ciência, soberania, territórios e participação social\". Congresso de 12 a 15/10/2027, com mesas e palestras de 13 a 15/10 e cursos e oficinas de pré-congresso em 11 e 12/10. Podem propor pesquisadores, docentes, estudantes de graduação e pós-graduação, profissionais e equipes do SUS, grupos de pesquisa, programas de pós-graduação, GTs da Abrasco, movimentos sociais e coletivos. As atividades são presenciais e autofinanciadas. Resultado até 31/03/2027 e confirmação das equipes até 30/04/2027. Resumos vão até 06/04/2027 e o 1º lote de inscrição vai até 22/02/2027, no site https://www.epi.org.br/. Chamada completa: https://abrasco.org.br/wp-content/uploads/2026/12/Chamada_Atividades_13EPI_FINAL.docx.pdf"
   },
   {
    "titulo": "Introdução à Inteligência Artificial aplicada à Saúde (1ª oferta)",
@@ -5522,7 +5495,7 @@
    "link": "https://revistas.usp.br/sausoc/en/announcement/view/2171",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: página não verificável em 2026-12-24."
+   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "Programa de Aperfeiçoamento em Saúde Digital II (UNA-SUS/UFMA)",
@@ -5614,7 +5587,7 @@
    "link": "http://www.fai.com.br/novo-portal/blog/post/11110",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo); bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00. O edital de Saúde Coletiva exige ser brasileiro nato ou naturalizado. Inscrição até 23h59 de 03/01/2027 pelo site da CONSESP; prova objetiva on-line em 14/01/2027. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo). Alerta: página não verificável em 2026-12-24."
+   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo); bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00. O edital de Saúde Coletiva exige ser brasileiro nato ou naturalizado. Inscrição até 23h59 de 03/01/2027 pelo site da CONSESP; prova objetiva on-line em 14/01/2027. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo). Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "Introdução às tecnologias de controle vetorial de Aedes aegypti",
@@ -6340,7 +6313,7 @@
    "link": "https://ichi2027.github.io/ICHI2027/call-for-health-data-challenge.html",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Desafio de avaliação automatizada de elegibilidade de pacientes para ensaios clínicos, com prontuários sintéticos. Aberto internacionalmente a estudantes, pesquisadores e profissionais, em equipes de até cinco pessoas; é obrigatório o uso do modelo de linguagem designado. A entrega do sistema vence em 08/01/2027. As datas do evento referem-se à conferência; a página não informa se a presença é exigida. Alerta: possível prorrogação não verificada em 2026-12-24."
+   "obs": "Desafio de avaliação automatizada de elegibilidade de pacientes para ensaios clínicos, com prontuários sintéticos. Aberto internacionalmente a estudantes, pesquisadores e profissionais, em equipes de até cinco pessoas; é obrigatório o uso do modelo de linguagem designado. A entrega do sistema vence em 08/01/2027. As datas do evento referem-se à conferência; a página não informa se a presença é exigida. Alerta: possível prorrogação não verificada em 2026-12-25."
   },
   {
    "titulo": "IEEE ICHI 2027 – International Conference on Healthcare Informatics: chamada de trabalhos",
@@ -6387,12 +6360,12 @@
    "data_inicio": "2027-02-19",
    "data_fim": "2027-02-21",
    "prazo": "2026-12-22",
-   "prazo_tipo": "submissão ao consórcio doutoral – encerrada",
+   "prazo_tipo": "submissão ao consórcio doutoral (encerrada)",
    "custo": "Não informado",
    "link": "https://healthinf.scitevents.org/CallforPapers.aspx?y=2027",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
-   "obs": "Voltado a doutorandos em informática em saúde. O prazo do consórcio doutoral (22/12/2026) encerrou-se, e a chamada oficial não indicava prorrogação em 23/12/2026. As chamadas de artigos regulares, de posição e tardios também já se encerraram. A página específica do consórcio doutoral (https://healthinf.scitevents.org/DoctoralConsortium.aspx) traz o aviso \"CANCELLED\" com datas de 2024/2025; confirme a situação com a organização. Conferência de 19 a 21/02/2027 em Valletta (Malta)."
+   "obs": "Voltado a doutorandos em informática em saúde. A submissão ao consórcio doutoral encerrou em 22/12/2026, e a chamada oficial não indica prorrogação. As chamadas de artigos regulares, de posição e tardios também já se encerraram. A página específica do consórcio doutoral (https://healthinf.scitevents.org/DoctoralConsortium.aspx) traz o aviso \"CANCELLED\" com datas de 2024/2025; confirme a situação com a organização. Conferência de 19 a 21/02/2027 em Valletta (Malta)."
   },
   {
    "titulo": "CHIL 2027 – Conference on Health, Inference, and Learning: chamada de artigos",
@@ -7341,7 +7314,7 @@
    "link": "https://www.frontiersin.org/research-topics/82711/from-data-to-action-population-level-prevention-and-control-of-communicable-diseases",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-24."
+   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "Frontiers in Public Health – tema \"Harnessing Digital Health Technologies to Strengthen Health Systems, Improve Population Health Outcomes, and Advance Universal Health Coverage in Low- and Middle-Income Countries\"",
@@ -7517,7 +7490,7 @@
    "link": "https://periodicos.ufpe.br/revistas/revistaenfermagem/announcement/view/1000",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-24."
+   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "RBEST – dossiê \"Riscos psicossociais e saúde do trabalhador\"",
@@ -7541,7 +7514,7 @@
    "link": "https://econtents.sbu.unicamp.br/inpec/index.php/rbest/announcement/view/188",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-24."
+   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "Revista Psicologia e Saúde – dossiê \"Saúde Coletiva, Bem-viver e Saberes Tradicionais: diálogos para imaginar outros mundos possíveis\"",
@@ -7699,7 +7672,7 @@
    "prazo_tipo": "candidatura (pré-seleção)",
    "custo": "Com bolsa",
    "link": "https://www.lshtm.ac.uk/study/courses/doctoral-degrees/nagasaki-lshtm-phd",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-25",
    "confianca": "alta",
    "obs": "Requisito: mestrado em área pertinente (recomendado) ou graduação com qualificação equivalente, aptidão para pesquisa e inglês na faixa B da LSHTM. Há projetos sobre emergência de arboviroses, previsão de epidemias respiratórias com dados ambientais e IA para preparação a pandemias. O apoio é parcial: não cobre mensalidades, e o auxílio de manutenção vai para apenas dois ou três candidatos; há concurso para isenção de taxas. A página não impõe restrição de nacionalidade."
   },
@@ -7727,9 +7700,9 @@
    "prazo_tipo": "candidatura",
    "custo": "Com bolsa",
    "link": "https://www.cdc.gov/pef/",
-   "verificado_em": "2026-12-15",
-   "confianca": "media",
-   "obs": "Requisito: doutorado em área quantitativa. Estrangeiros são considerados apenas com visto ou autorização de trabalho compatível, como J-1 ou H-1B, e a aceitação de não cidadãos depende das normas federais vigentes. A agência trata as datas como sujeitas a alteração. A página principal não trata da elegibilidade de estrangeiros; confirmar antes de se candidatar."
+   "verificado_em": "2026-12-25",
+   "confianca": "alta",
+   "obs": "Requisito: doutorado (PhD ou equivalente) concluído antes do início, em economia, saúde pública, epidemiologia, ciência de dados, modelagem ou área afim; diploma estrangeiro pode exigir avaliação de equivalência. Estrangeiros podem se candidatar se tiverem autorização de trabalho nos EUA, como OPT STEM pelos dois anos, TN, J-1 (ou J-2) ou H-1B; não são aceitos cidadãos de países listados pelos EUA como patrocinadores do terrorismo, e a aceitação de não cidadãos depende das normas federais vigentes. Programa de dois anos em tempo integral, quase sempre na sede do CDC em Atlanta; a mudança é por conta do bolsista. Candidatura até 23h59 (horário de Nova York) de 08/01/2027; o CDC trata as datas como provisórias."
   },
   {
    "titulo": "Doutorado em Medicina de Precisão (MRC DTP) 2027 – Universidades de Edimburgo e Glasgow",
@@ -8129,7 +8102,7 @@
    "link": "https://www.esicm.org/product/datathon-2027/",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas. Taxa de 50 euros e assinatura de termo de uso dos dados de prontuário eletrônico. A página não informa as datas nem o formato da maratona; a data indicada é a da possível apresentação dos trabalhos em Milão. Alerta: página não verificável em 2026-12-24."
+   "obs": "Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas. Taxa de 50 euros e assinatura de termo de uso dos dados de prontuário eletrônico. A página não informa as datas nem o formato da maratona; a data indicada é a da possível apresentação dos trabalhos em Milão. Alerta: página não verificável em 2026-12-25."
   },
   {
    "titulo": "CLEF eHealth 2027 – anonimização de textos clínicos e preenchimento automático de formulários",
@@ -8334,7 +8307,7 @@
    "link": "https://oportunidades.fapesp.br/co-planejamento-para-justica-climatica-no-municipio-de-sao-vicente-desenvolvimento-de-ferramentas-para-tomada-de-decisao-baseada-no-territorio-com-evidencias-cientificas-e-comunitarias-/10088/",
    "verificado_em": "2026-12-15",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-24."
+   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-25."
   },
   {
    "titulo": "Bolsa de Pós-Doutorado em Estatística – regressão para dados espaço-temporais (FAPESP)",
@@ -8483,8 +8456,8 @@
    "custo": "Pago",
    "link": "https://www.epi.org.br/trabalhos/index.php",
    "confianca": "alta",
-   "obs": "Submissão de 22/12/2026 a 06/04/2027, às 23h59 (horário de Brasília), somente pelo site do congresso. Cada responsável envia até dois resumos de até 250 palavras, nas categorias relato de pesquisa, relato de experiência ou produção técnico-tecnológica, com até dez autores; a inscrição do responsável deve estar regularizada até 22/07/2027. O 1º lote de inscrição vai até 22/02/2027, de R$ 90 a R$ 470 conforme a categoria (https://www.epi.org.br/inscricoes/index.php); não há inscrição no local. Congresso no Centro de Convenções Salvador, com pré-congresso em 11 e 12/10/2027.",
-   "verificado_em": "2026-12-23"
+   "obs": "Submissão de 22/12/2026 a 06/04/2027, às 23h59 (horário de Brasília), somente pelo site do congresso. Cada responsável envia até dois resumos de até 250 palavras (título com até 90 caracteres), nas categorias relato de pesquisa, relato de experiência ou produção técnico-tecnológica, com até dez autores. Só entram trabalhos com resultados já obtidos. Resultado a partir de 04/06/2027. A inscrição do responsável deve estar paga até 22/07/2027. Inscrição em quatro lotes: até 22/02/2027 (de R$ 90 a R$ 470, conforme a categoria), até 05/05/2027, até 22/07/2027 e até 04/10/2027 (de R$ 250 a R$ 900), em https://www.epi.org.br/inscricoes/index.php. Não há inscrição no local. Isenção de taxa para pessoas com deficiência, indígenas, quilombolas, pessoas ciganas, pessoas trans ou não binárias, estudantes negros de graduação e pós-graduação e pessoas refugiadas. Haverá Prêmio Pesquisa, Prêmio Relato de Experiência, Prêmio 5º Plano Diretor (produção técnico-tecnológica) e Prêmio Formação e Novas Gerações (estudantes e residentes); o regulamento ainda será publicado. Congresso no Centro de Convenções Salvador, de 12 a 15/10/2027, com pré-congresso em 11 e 12/10/2027.",
+   "verificado_em": "2026-12-25"
   },
   {
    "titulo": "Investigação de Surtos e Epidemias",
@@ -8614,7 +8587,7 @@
    "areas": [
     "Epidemiologia e vigilância"
    ],
-   "modalidade": "Online autoinstrucional (e-learning no CDC TRAIN, webinar gravado e slides)",
+   "modalidade": "Online",
    "pais": "Estados Unidos",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -8624,7 +8597,7 @@
    "certificado": false,
    "link": "https://www.cdc.gov/training-publichealth101/php/training/introduction-to-public-health-surveillance.html",
    "confianca": "alta",
-   "obs": "Introdução à vigilância em saúde pública na série PH101; a página não informa certificado nem carga horária."
+   "obs": "Introdução à vigilância em saúde pública na série PH101; a página não informa certificado nem carga horária. Formato autoinstrucional (e-learning no CDC TRAIN, webinar gravado e slides)."
   },
   {
    "tipo": "Curso/Certificação",
@@ -8641,7 +8614,7 @@
    "areas": [
     "Epidemiologia e vigilância"
    ],
-   "modalidade": "Online (2 sessões gravadas)",
+   "modalidade": "Online",
    "pais": "Estados Unidos",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -8651,7 +8624,7 @@
    "certificado": true,
    "link": "https://www.cdc.gov/ncird-surveillance/resources/vpd-surv-training.html",
    "confianca": "alta",
-   "obs": "Vigilância de doenças imunopreveníveis virais e bacterianas; a educação continuada (CNE, CPH etc.) é emitida pelo CDC TRAIN com o código WD4893."
+   "obs": "Vigilância de doenças imunopreveníveis virais e bacterianas; a educação continuada (CNE, CPH etc.) é emitida pelo CDC TRAIN com o código WD4893. Formato: 2 sessões gravadas."
   },
   {
    "tipo": "Curso/Certificação",
@@ -8660,7 +8633,7 @@
    "data_inicio": null,
    "data_fim": null,
    "prazo": null,
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-25",
    "titulo": "Rapid Risk Assessment (RRA) e-learning course",
    "titulo_curto": "Avaliação rápida de risco (RRA), curso do ECDC",
    "organizador": "ECDC – European Centre for Disease Prevention and Control",
@@ -8674,7 +8647,7 @@
     "Inteligência em saúde",
     "Epidemiologia e vigilância"
    ],
-   "modalidade": "Online autoinstrucional",
+   "modalidade": "Online",
    "pais": "União Europeia",
    "abrangencia": "Internacional",
    "idioma": "Inglês",
@@ -8696,7 +8669,7 @@
    "areas": [
     "Epidemiologia e vigilância"
    ],
-   "modalidade": "Híbrido (etapa online e 5 dias presenciais)",
+   "modalidade": "Híbrido",
    "cidade": "Lyon",
    "pais": "França",
    "abrangencia": "Internacional",
@@ -8710,7 +8683,7 @@
    "link": "https://training.iarc.who.int/summer-school-in-lyon-calls",
    "verificado_em": "2026-12-14",
    "confianca": "media",
-   "obs": "Um módulo por participante (2 ou 4 semanas online seguidas de 5 dias presenciais em Lyon); datas dos módulos não informadas na página. Taxa escalonada pela renda do país da instituição (país de renda média-alta: EUR 900, ou EUR 400 para estudantes), mais viagem e hospedagem. Há bolsas limitadas da IARC, e o Brasil é um dos três países de renda média-alta elegíveis. Exige carta de apoio da chefia ou instituição, inglês fluente e certificado de curso preparatório online (GICR Module 0 ou trilha de prevenção). Tema restrito à epidemiologia do câncer."
+   "obs": "Um módulo por participante (2 ou 4 semanas online seguidas de 5 dias presenciais em Lyon); datas dos módulos não informadas na página. Taxa escalonada pela renda do país da instituição (país de renda média-alta: EUR 900, ou EUR 400 para estudantes), mais viagem e hospedagem. Há bolsas limitadas da IARC, e o Brasil é um dos três países de renda média-alta elegíveis. Exige carta de apoio da chefia ou instituição, inglês fluente e certificado de curso preparatório online (GICR Module 0 ou trilha de prevenção). Tema restrito à epidemiologia do câncer. Formato: etapa online e 5 dias presenciais."
   },
   {
    "titulo": "Vigilância em Saúde Pública (ProEpi)",
@@ -8903,6 +8876,87 @@
    "verificado_em": "2026-12-24",
    "confianca": "media",
    "obs": "Congresso conjunto das sociedades espanhola e portuguesa de epidemiologia, de 22/06/2027 a 25/06/2027, em Cartagena (Região de Múrcia). Lema: \"Epidemiología y evidencia: faros para una salud global sin fronteras\". Prazo de resumos e valores de inscrição ainda não divulgados."
+  },
+  {
+   "titulo": "Preventing Chronic Disease (CDC) – Call for Papers: 2027 Student Paper Collection",
+   "titulo_curto": "Coleção de artigos de estudantes 2027 da revista do CDC",
+   "tipo": "Chamada de trabalhos",
+   "nivel": "Graduação, pós-graduação e residência",
+   "organizador": "Centers for Disease Control and Prevention (CDC), revista Preventing Chronic Disease",
+   "formacao": [
+    "Graduação em andamento",
+    "Graduação concluída",
+    "Mestrado concluído",
+    "Doutorado concluído"
+   ],
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Saúde pública"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Estados Unidos",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": "2027-03-12",
+   "prazo_tipo": "submissão de artigos",
+   "custo": "Não informado",
+   "link": "https://www.cdc.gov/pcd/call_for_papers/2027_student_papers.htm",
+   "verificado_em": "2026-12-25",
+   "confianca": "alta",
+   "obs": "Requisito: ser estudante do ensino médio, graduação, pós-graduação ou medicina, ou residente. Quem concluiu mestrado, doutorado ou medicina nos últimos 12 meses e está em residência ou pós-doutorado também pode. O estudante deve ser primeiro autor e autor correspondente. Temas: prevenção, rastreamento, vigilância e intervenções populacionais em doenças crônicas. Prazo do manuscrito final: 12/03/2027, 17h (horário de Nova York). A página não cita taxa de publicação nem prêmio em dinheiro. Os vencedores são citados no editorial da revista."
+  },
+  {
+   "titulo": "Planetary Health and Sustainability Symposium 2027 (HELSUS, University of Helsinki) – Call for Abstracts",
+   "titulo_curto": "Simpósio de Saúde Planetária de Helsinque: resumos",
+   "tipo": "Chamada de trabalhos",
+   "organizador": "Helsinki Institute of Sustainability Science (HELSUS), Universidade de Helsinque",
+   "formacao": [],
+   "areas": [
+    "Saúde e clima",
+    "Saúde Única"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Helsinque",
+   "pais": "Finlândia",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-04-20",
+   "data_fim": "2027-04-20",
+   "prazo": "2027-01-15",
+   "prazo_tipo": "submissão de resumos",
+   "custo": "Gratuito",
+   "link": "https://www.helsinki.fi/en/helsinki-institute-sustainability-science/call-abstracts-planetary-health-and-sustainability-symposium-20-april-2027",
+   "verificado_em": "2026-12-25",
+   "confianca": "media",
+   "obs": "Simpósio gratuito em 20/04/2027, parte da Impact Week do ACCC. Dois eixos: transformação positiva para clima e natureza, e pessoas e ecossistemas saudáveis (biodiversidade e saúde, áreas verdes e azuis). Sessões orais e pôsteres. Resumos até 15/01/2027, resultado até 05/02/2027. Inscrição abre em 01/02/2027. A página não informa local exato nem o formato do resumo."
+  },
+  {
+   "titulo": "Global Health EDCTP3 Forum 2027 (12th EDCTP Forum)",
+   "titulo_curto": "Fórum EDCTP 2027 de pesquisa em saúde global, Madri",
+   "tipo": "Congresso/Evento",
+   "organizador": "Global Health EDCTP3 Joint Undertaking",
+   "formacao": [],
+   "areas": [
+    "Saúde pública",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Madri",
+   "pais": "Espanha",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-04-05",
+   "data_fim": "2027-04-09",
+   "prazo": null,
+   "prazo_tipo": "Evento",
+   "custo": "Não informado",
+   "link": "https://www.global-health-edctp3.europa.eu/news-and-events/news/edctp-forum-2027-calls-abstracts-scientific-symposia-and-workshops-now-open-2026-06-03_en",
+   "verificado_em": "2026-12-25",
+   "confianca": "media",
+   "obs": "Fórum de 05/04 a 09/04/2027 no IFEMA Palacio Municipal, em Madri, com cerca de 1.500 participantes. Foco em pesquisa clínica e saúde global, com destaque para doenças infecciosas ligadas à pobreza. Resumos encerrados em 02/09/2026. Valores e prazo de inscrição não aparecem no anúncio oficial; consulte o site edctpforum.eu."
   }
  ],
  "notas": [
