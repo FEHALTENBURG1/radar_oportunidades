@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-26",
- "periodo_inicio": "2026-12-26",
- "periodo_fim": "2027-06-26",
+ "atualizado_em": "2026-12-27",
+ "periodo_inicio": "2026-12-27",
+ "periodo_fim": "2027-06-27",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -3515,7 +3515,7 @@
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-24",
+   "verificado_em": "2026-12-27",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "titulo_curto": "ICOH2027, conferência de Saúde Única: resumos",
    "tipo": "Congresso/Evento",
@@ -3539,11 +3539,11 @@
    "data_inicio": "2027-06-15",
    "data_fim": "2027-06-18",
    "prazo": "2026-12-25",
-   "prazo_tipo": "Submissão de resumos",
+   "prazo_tipo": "submissão de resumos (encerrada)",
    "custo": "Pago",
    "link": "https://www.elsevier.com/events/conferences/all/international-conference-on-one-health",
    "confianca": "alta",
-   "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única. Coorganizado pela Elsevier e pela Shanghai Jiao Tong University, presencial. Notificação aos autores em 19/02/2027; inscrição de autores e inscrição antecipada até 19/03/2027; autores pagam taxa adicional por trabalho aceito além do primeiro. Valores não informados na página principal. Alerta: possível prorrogação não verificada em 2026-12-26."
+   "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única. Coorganizado pela Elsevier e pela Shanghai Jiao Tong University, presencial. Notificação aos autores em 19/02/2027; inscrição de autores e inscrição antecipada até 19/03/2027; autores pagam taxa adicional por trabalho aceito além do primeiro. Valores não informados na página principal. A submissão de resumos encerrou em 25/12/2026, e a página oficial não informa prorrogação."
   },
   {
    "verificado_em": "2026-12-15",
@@ -8307,7 +8307,7 @@
    "link": "https://oportunidades.fapesp.br/co-planejamento-para-justica-climatica-no-municipio-de-sao-vicente-desenvolvimento-de-ferramentas-para-tomada-de-decisao-baseada-no-territorio-com-evidencias-cientificas-e-comunitarias-/10088/",
    "verificado_em": "2026-12-15",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-26."
+   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-27."
   },
   {
    "titulo": "Bolsa de Pós-Doutorado em Estatística – regressão para dados espaço-temporais (FAPESP)",
