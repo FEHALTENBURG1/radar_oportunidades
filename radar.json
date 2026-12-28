@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-27",
- "periodo_inicio": "2026-12-27",
- "periodo_fim": "2027-06-27",
+ "atualizado_em": "2026-12-28",
+ "periodo_inicio": "2026-12-28",
+ "periodo_fim": "2027-06-28",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -438,7 +438,7 @@
    "link": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/conferencias/18a-conferencia-nacional-de-saude/resolucoes-18a-conferencia-nacional-de-saude/resolucao-no-813-de-11-de-junho-de-2026",
    "verificado_em": "2026-12-06",
    "confianca": "media",
-   "obs": "A Resolução CNS 813/2026 fixa só o período (março a maio de 2027) para as etapas estaduais e do DF; a data exata da etapa do DF não está confirmada. A etapa nacional será em julho de 2027, em Brasília."
+   "obs": "A Resolução CNS 813/2026 fixa só o período (março a maio de 2027) para as etapas estaduais e do DF; a data exata da etapa do DF não está confirmada. A etapa nacional está prevista para 26 a 29/07/2027, em Brasília, segundo minuta de resolução do CNS."
   },
   {
    "titulo": "Hospitalar 2027 – Feira Internacional de Produtos, Equipamentos, Serviços e Tecnologia para Saúde",
@@ -753,12 +753,12 @@
    "data_inicio": "2027-06-06",
    "data_fim": "2027-06-10",
    "prazo": "2027-01-05",
-   "prazo_tipo": "Submissão de resumos (late-breakers de 04/03 a 18/03/2027); apresentadores pagam inscrição",
+   "prazo_tipo": "submissão de resumos",
    "custo": "Pago",
    "link": "https://www.csteconference.org/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA. Confirme o prazo no portal de submissão. Alerta: página não verificável em 2026-12-26."
+   "obs": "É o principal encontro de epidemiologia aplicada e vigilância de saúde pública dos EUA, no Minneapolis Convention Center. Resumos até 23h59 (horário do leste dos EUA) de 05/01/2027. Resumos de última hora (late-breakers) de 04/03 a 18/03/2027. Todos os autores que apresentam devem se inscrever e pagar a taxa do congresso; a CSTE não custeia viagem nem hospedagem."
   },
   {
    "titulo": "HIMSS27 Europe – European Health Conference & Exhibition",
@@ -1784,9 +1784,9 @@
    "prazo_tipo": "inscrição",
    "custo": "Com bolsa",
    "link": "https://masterpublichealthdisasters.eu/",
-   "verificado_em": "2026-12-11",
-   "confianca": "media",
-   "obs": "Candidaturas de 01/10 a 31/12/2026. A página não informa a que turma esse período se refere nem as regras de bolsa. Confira bolsa e elegibilidade nas seções do site. Formato: mobilidade. Alerta: página não verificável em 2026-12-26."
+   "verificado_em": "2026-12-28",
+   "confianca": "alta",
+   "obs": "Candidaturas de 01/10 a 31/12/2026. Pelo calendário do curso, a seleção começa no ano anterior ao início das aulas, e o 1º período vai de setembro a janeiro, na Universidad de Oviedo. Início previsto para setembro de 2027. Bolsa Erasmus Mundus de 1.400 euros por mês, por até 24 meses, só para tempo integral; há também isenções de mensalidade. Mensalidade de 4.500 euros por semestre para estudantes de fora da União Europeia (18.000 euros no total). Aceita candidatos autofinanciados. Formato: mobilidade entre Oviedo, Estocolmo e Nicósia."
   },
   {
    "titulo": "Erasmus Mundus Joint Master in Infectious Diseases and One Health (IDOH), intake 2027",
@@ -2052,10 +2052,10 @@
    "prazo": null,
    "prazo_tipo": "previsão",
    "custo": "Gratuito",
-   "link": "https://www.ppgenf.unb.br/",
-   "verificado_em": "2026-12-03",
+   "link": "https://ppgenf.unb.br/selecao/",
+   "verificado_em": "2026-12-28",
    "confianca": "media",
-   "obs": "Há edital semestral para ingresso no 2º semestre (Edital 001/2026). As datas do ciclo anterior não estão confirmadas: confira no edital. Início previsto para agosto de 2027. Alerta: página não verificável em 2026-12-25."
+   "obs": "Há edital semestral para ingresso no 2º semestre. No ciclo anterior (Edital 001/2026), a abertura foi em 09/02/2026 e o resultado final saiu em 19/06/2026. Confira as datas no novo edital. Início previsto para agosto de 2027."
   },
   {
    "titulo": "FSP-USP – Doutorado e Doutorado Direto em Saúde Pública (edital 2027)",
@@ -2501,7 +2501,7 @@
    "pais": "Brasil",
    "abrangencia": "Rio de Janeiro/RJ",
    "idioma": "Português",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-28",
    "titulo": "PPEA/UFF – Mestrado Profissional em Enfermagem Assistencial (seleção 2027, turma sede)",
    "titulo_curto": "Mestrado Profissional em Enfermagem Assistencial, UFF",
    "tipo": "Pós-graduação",
@@ -2525,7 +2525,7 @@
    "custo": "Gratuito",
    "link": "https://mpea.uff.br/editais-2026/",
    "confianca": "media",
-   "obs": "Data estimada pelo Edital 08/2026 (turma sede, inscrições de 25 a 31/05/2026). Para graduados em Enfermagem. Confira no edital o número de vagas, a taxa e a exigência de experiência. As turmas COREN-MG/PA são restritas a convênios. Alerta: página não verificável em 2026-12-15."
+   "obs": "Data estimada pelo Edital 08/2026 (turma sede, inscrições de 25 a 31/05/2026, 28 vagas, taxa de R$ 400,00). Para enfermeiros com registro no COREN; o tempo de experiência só conta para desempate. As turmas COREN-MG/PA são restritas a convênios."
   },
   {
    "pais": "Brasil",
@@ -4347,7 +4347,7 @@
    "link": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/conferencias/18a-conferencia-nacional-de-saude/resolucoes-18a-conferencia-nacional-de-saude/resolucao-no-817-de-13-de-agosto-de-2026",
    "verificado_em": "2026-12-05",
    "confianca": "alta",
-   "obs": "Requisito: para organizar, ser segmento do CNS ou entidade sem fins lucrativos (movimentos, associações, instituições de ensino, sociedades científicas); podem eleger delegados para a etapa nacional (julho de 2027, Brasília)."
+   "obs": "Requisito: para organizar, ser segmento do CNS ou entidade sem fins lucrativos (movimentos, associações, instituições de ensino, sociedades científicas); podem eleger delegados para a etapa nacional (prevista para 26 a 29/07/2027, em Brasília, segundo minuta de resolução do CNS)."
   },
   {
    "titulo": "ICOH 2027 – 35th International Congress on Occupational Health",
@@ -4618,9 +4618,9 @@
    "carga_horaria": "24 meses",
    "certificado": true,
    "link": "https://ensino.ensp.fiocruz.br/pt-br/cursos/stricto-sensu/saude-publica-profissional/processos-seletivos/868",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "Requisito: mulheres graduadas em qualquer área que morem ou comprovem atuação em favelas e periferias urbanas (prioridade para lideranças comunitárias e ativistas); 30 vagas gratuitas (15 por ações afirmativas), inscrições de 25/11/2026 a 11/01/2027 no Acesso Fiocruz, com etapas presenciais na ENSP (Rio) e na Fiocruz Brasília custeadas pelo edital."
+   "obs": "Requisito: mulheres graduadas em qualquer área que morem ou atuem em favelas e periferias urbanas (prioridade para lideranças comunitárias e ativistas). 30 vagas gratuitas (15 por ações afirmativas), sem taxa de inscrição. Inscrições de 25/11/2026 até 16h de 11/01/2027 pela Plataforma SIEF. Aulas presenciais uma semana por mês, na ENSP (Rio) e na Fiocruz Brasília, a partir de 26/04/2027; as etapas presenciais são custeadas pelo edital."
   },
   {
    "titulo": "Especialização em Direitos Humanos e Saúde – turma 2027 (previsão)",
@@ -5585,9 +5585,9 @@
    "custo": "Com bolsa",
    "carga_horaria": "2 anos (60 h semanais)",
    "link": "http://www.fai.com.br/novo-portal/blog/post/11110",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo); bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00. O edital de Saúde Coletiva exige ser brasileiro nato ou naturalizado. Inscrição até 23h59 de 03/01/2027 pelo site da CONSESP; prova objetiva on-line em 14/01/2027. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo). Alerta: página não verificável em 2026-12-26."
+   "obs": "Requisito: graduação e registro no conselho da categoria. Saúde Coletiva e Atenção Básica: 6 vagas (Enfermagem, Fisioterapia e Nutrição, 2 cada). Saúde Mental Pública: 8 vagas (Educação Física, Enfermagem, Psicologia e Serviço Social, 2 cada). Dois anos, 60 h semanais com dedicação exclusiva, em Adamantina (interior de São Paulo), com início em 01/03/2027. Bolsa de R$ 4.106,09 por mês e taxa de inscrição de R$ 280,00, com redução de 50% para baixa renda ou desempregados. Os editais exigem ser brasileiro nato ou naturalizado. Inscrição até 03/01/2027 pelo site da CONSESP; prova objetiva em 14/01/2027, das 9h às 12h. A mesma página traz a residência médica em Medicina de Família e Comunidade (4 vagas, taxa de R$ 600,00, mesmo prazo)."
   },
   {
    "titulo": "Introdução às tecnologias de controle vetorial de Aedes aegypti",
@@ -5800,9 +5800,9 @@
    "prazo_tipo": "submissão de artigo completo",
    "custo": "Não informado",
    "link": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "Artigo completo até 11/01/2027, às 23h59 AoE. Inclui modelagem em saúde pública e saúde populacional; trabalhos que só aplicam técnicas existentes, sem novidade metodológica, podem ser recusados sem revisão. A trilha principal pede resumo até 04/01/2027; a página da trilha de saúde não menciona essa etapa, convém confirmar."
+   "obs": "Artigo completo até 11/01/2027, às 23h59 AoE. Inclui modelagem em saúde pública e saúde populacional; trabalhos que só aplicam técnicas existentes, sem novidade metodológica, podem ser recusados sem revisão. A página da trilha de saúde só mostra o prazo do artigo completo, mas as regras de submissão do IJCAI pedem título, autores e resumo até o prazo de resumo, que na trilha principal é 04/01/2027. Convém enviar o resumo até 04/01/2027."
   },
   {
    "titulo": "TUFH 2027 – Conferência Internacional The Network: Towards Unity for Health (Recife)",
@@ -7314,7 +7314,7 @@
    "link": "https://www.frontiersin.org/research-topics/82711/from-data-to-action-population-level-prevention-and-control-of-communicable-diseases",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-25."
+   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-28."
   },
   {
    "titulo": "Frontiers in Public Health – tema \"Harnessing Digital Health Technologies to Strengthen Health Systems, Improve Population Health Outcomes, and Advance Universal Health Coverage in Low- and Middle-Income Countries\"",
@@ -7490,7 +7490,7 @@
    "link": "https://periodicos.ufpe.br/revistas/revistaenfermagem/announcement/view/1000",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-25."
+   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-28."
   },
   {
    "titulo": "RBEST – dossiê \"Riscos psicossociais e saúde do trabalhador\"",
@@ -7514,7 +7514,7 @@
    "link": "https://econtents.sbu.unicamp.br/inpec/index.php/rbest/announcement/view/188",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-25."
+   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-28."
   },
   {
    "titulo": "Revista Psicologia e Saúde – dossiê \"Saúde Coletiva, Bem-viver e Saberes Tradicionais: diálogos para imaginar outros mundos possíveis\"",
@@ -7729,9 +7729,9 @@
    "prazo_tipo": "candidatura",
    "custo": "Com bolsa",
    "link": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria",
-   "verificado_em": "2026-12-15",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "Requisito: graduação com classificação equivalente a first ou upper second class em área científica ou tecnológica. A bolsa é integral para candidatos britânicos e internacionais: mensalidades, estipêndio, £5.000 anuais para pesquisa e £300 para viagens. O candidato escolhe um projeto da lista, que inclui temas de epidemiologia e dados clínicos de rotina."
+   "obs": "Requisito: graduação com classificação equivalente a first ou upper second class em área científica ou tecnológica. A bolsa é integral para candidatos britânicos e internacionais: mensalidades, estipêndio, £5.000 anuais para pesquisa e £300 para viagens. O candidato escolhe um projeto da lista, que inclui temas de epidemiologia e dados clínicos de rotina. Início previsto para setembro de 2027."
   },
   {
    "titulo": "INPhINIT \"la Caixa\" 2027 – Doutorado Incoming (30 bolsas em centros de excelência)",
@@ -8074,7 +8074,7 @@
    "obs": "Requisito: equipes de 2 a 5 estudantes de graduação ou pós-graduação com e-mail institucional, de qualquer país. Soluções computacionais para doenças raras com ciência aberta e dados genômicos. Vagas por ordem de inscrição (cerca de 60 equipes), sem participação remota. O auxílio-viagem NORD Scholars tem prazo anterior, em 29/01/2027."
   },
   {
-   "titulo": "ESICM Datathon 2027",
+   "titulo": "ESICM Datathon 2027 (9th Digital Critical Care Datathon)",
    "titulo_curto": "ESICM Datathon 2027",
    "tipo": "Hackathon/Desafio",
    "organizador": "European Society of Intensive Care Medicine (ESICM)",
@@ -8089,20 +8089,20 @@
     "Inteligência em saúde",
     "Gestão hospitalar"
    ],
-   "modalidade": "A confirmar",
-   "cidade": "Milão (apresentação final)",
-   "pais": "Itália",
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": null,
    "abrangencia": "Internacional",
    "idioma": "Inglês",
-   "data_inicio": "2027-02-04",
+   "data_inicio": "2027-01-08",
    "data_fim": "2027-02-04",
    "prazo": "2027-01-04",
    "prazo_tipo": "inscrição",
    "custo": "Pago",
-   "link": "https://www.esicm.org/product/datathon-2027/",
-   "verificado_em": "2026-12-15",
+   "link": "https://www.esicm.org/events/9th-digital-critical-care-datathon/",
+   "verificado_em": "2026-12-28",
    "confianca": "alta",
-   "obs": "Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas. Taxa de 50 euros e assinatura de termo de uso dos dados de prontuário eletrônico. A página não informa as datas nem o formato da maratona; a data indicada é a da possível apresentação dos trabalhos em Milão. Alerta: página não verificável em 2026-12-26."
+   "obs": "Maratona de dados on-line de 08 a 29/01/2027, com dados de prontuário eletrônico de terapia intensiva. As três melhores equipes apresentam na final presencial em Milão, em 04/02/2027, durante o Intensive Care Innovation. Inscrição até 14h (horário da Europa Central) de 04/01/2027, com taxa de 50 euros, assinatura de termo de uso dos dados e conta Gmail. Equipes de até 12 pessoas, com 16 vagas de equipe; cada equipe precisa de alguém de terapia intensiva, de aprendizado de máquina ou estatística e de SQL com Python ou R. Voltado a profissionais de terapia intensiva, anestesia e emergência, cientistas de dados, engenheiros, estatísticos e gestores; aceita residentes e estudantes dessas áreas."
   },
   {
    "titulo": "CLEF eHealth 2027 – anonimização de textos clínicos e preenchimento automático de formulários",
@@ -8281,33 +8281,6 @@
    "verificado_em": "2026-12-15",
    "confianca": "alta",
    "obs": "Vigilância inteligente e previsão além da detecção de surtos. Confira a taxa de publicação antes de submeter."
-  },
-  {
-   "titulo": "Bolsa de Pós-Doutorado em co-planejamento para justiça climática em São Vicente (FAPESP)",
-   "titulo_curto": "Pós-doutorado em justiça climática, São Vicente (FAPESP)",
-   "tipo": "Bolsa/Fellowship",
-   "organizador": "FAPESP",
-   "formacao": [
-    "Doutorado concluído"
-   ],
-   "areas": [
-    "Saúde e clima",
-    "Tecnologia e dados"
-   ],
-   "modalidade": "Presencial",
-   "cidade": null,
-   "pais": "Brasil",
-   "abrangencia": "São Paulo/SP",
-   "idioma": "Português",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-21",
-   "prazo_tipo": "inscrição",
-   "custo": "Com bolsa",
-   "link": "https://oportunidades.fapesp.br/co-planejamento-para-justica-climatica-no-municipio-de-sao-vicente-desenvolvimento-de-ferramentas-para-tomada-de-decisao-baseada-no-territorio-com-evidencias-cientificas-e-comunitarias-/10088/",
-   "verificado_em": "2026-12-15",
-   "confianca": "media",
-   "obs": "Requisito: título de doutor. Confira os demais requisitos, o valor e a forma de inscrição na página da vaga, a partir da lista de oportunidades da FAPESP (https://oportunidades.fapesp.br/). O projeto não é específico da saúde. Alerta: possível prorrogação não verificada em 2026-12-27."
   },
   {
    "titulo": "Bolsa de Pós-Doutorado em Estatística – regressão para dados espaço-temporais (FAPESP)",
@@ -8957,6 +8930,31 @@
    "verificado_em": "2026-12-25",
    "confianca": "media",
    "obs": "Fórum de 05/04 a 09/04/2027 no IFEMA Palacio Municipal, em Madri, com cerca de 1.500 participantes. Foco em pesquisa clínica e saúde global, com destaque para doenças infecciosas ligadas à pobreza. Resumos encerrados em 02/09/2026. Valores e prazo de inscrição não aparecem no anúncio oficial; consulte o site edctpforum.eu."
+  },
+  {
+   "titulo": "DMHW 2027: 5ª International Digital Mental Health and Wellbeing Conference",
+   "titulo_curto": "DMHW 2027: congresso de saúde mental digital, Itália",
+   "tipo": "Congresso/Evento",
+   "organizador": "SIREN (Sociedade Italiana de Redes Neurais) e IIASS",
+   "formacao": [],
+   "areas": [
+    "Tecnologia e dados",
+    "Saúde pública"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Vietri sul Mare",
+   "pais": "Itália",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-05-26",
+   "data_fim": "2027-05-28",
+   "prazo": "2027-03-26",
+   "prazo_tipo": "submissão de resumos",
+   "custo": "Não informado",
+   "link": "https://easychair.org/cfp/DMHW2027",
+   "verificado_em": "2026-12-28",
+   "confianca": "media",
+   "obs": "Resumos de até 500 palavras, de 01/12/2026 a 26/03/2027, pelo EasyChair, com resposta em até duas semanas após o envio. Basta o resumo, sem artigo completo. Apresentação oral de 10 minutos ou pôster. Temas: intervenções digitais em saúde mental, aplicativos, IA e aprendizado de máquina, modelos de linguagem, dispositivos vestíveis, realidade virtual, ética e políticas. Resumos aceitos saem nos anais on-line, e há previsão de número especial da revista Behaviour & Information Technology. Inscrição de 01/01/2027 a 16/04/2027. A chamada não informa o valor da taxa. Site do congresso: https://dmhw.net/"
   }
  ],
  "notas": [
