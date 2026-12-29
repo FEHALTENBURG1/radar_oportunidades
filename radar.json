@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-28",
- "periodo_inicio": "2026-12-28",
- "periodo_fim": "2027-06-28",
+ "atualizado_em": "2026-12-29",
+ "periodo_inicio": "2026-12-29",
+ "periodo_fim": "2027-06-29",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -4446,10 +4446,10 @@
    "prazo": "2027-01-12",
    "prazo_tipo": "Submissão de apresentações",
    "custo": "Pago",
-   "link": "https://academyhealth.org/events/2027-annual-research-meeting",
-   "verificado_em": "2026-12-05",
+   "link": "https://www.academyhealth.org/arm",
+   "verificado_em": "2026-12-29",
    "confianca": "media",
-   "obs": "Principal congresso de pesquisa em serviços e políticas de saúde dos EUA; inscrições para participar abrem em fevereiro de 2027. A página oficial não pôde ser aberta em 05/12/2026. Confirme prazo e condições no site do organizador."
+   "obs": "Principal congresso de pesquisa em serviços e políticas de saúde dos EUA, de 12/06/2027 a 15/06/2027, no Hynes Convention Center, em Boston. A chamada de apresentações está aberta, mas a página oficial não informa o prazo final; confirme a data no site antes de enviar. As inscrições para participar abrem em fevereiro de 2027."
   },
   {
    "titulo": "Public Health 2027 – Conferência Canadense de Saúde Pública (CPHA)",
@@ -7756,8 +7756,8 @@
    "prazo": "2027-01-12",
    "prazo_tipo": "candidatura",
    "custo": "Com bolsa",
-   "link": "https://lacaixafoundation.org/en/becas-doctorado-inphinit",
-   "verificado_em": "2026-12-15",
+   "link": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+   "verificado_em": "2026-12-29",
    "confianca": "alta",
    "obs": "Requisito: titulação que dê acesso ao doutorado, não possuir doutorado nem estar matriculado em um, e não ter residido mais de 12 meses na Espanha (ou em Portugal, para centros portugueses) nos três anos anteriores. Aberta a qualquer nacionalidade, para áreas STEM em centros acreditados da Espanha e de Portugal. Encerra-se às 14h (horário da Espanha peninsular)."
   },
@@ -8955,6 +8955,88 @@
    "verificado_em": "2026-12-28",
    "confianca": "media",
    "obs": "Resumos de até 500 palavras, de 01/12/2026 a 26/03/2027, pelo EasyChair, com resposta em até duas semanas após o envio. Basta o resumo, sem artigo completo. Apresentação oral de 10 minutos ou pôster. Temas: intervenções digitais em saúde mental, aplicativos, IA e aprendizado de máquina, modelos de linguagem, dispositivos vestíveis, realidade virtual, ética e políticas. Resumos aceitos saem nos anais on-line, e há previsão de número especial da revista Behaviour & Information Technology. Inscrição de 01/01/2027 a 16/04/2027. A chamada não informa o valor da taxa. Site do congresso: https://dmhw.net/"
+  },
+  {
+   "titulo": "SAHMRI Registry Centre Datathon 2027",
+   "titulo_curto": "Datathon de registros clínicos SAHMRI 2027, Adelaide",
+   "tipo": "Hackathon/Desafio",
+   "organizador": "South Australian Health and Medical Research Institute (SAHMRI), Registry Centre",
+   "formacao": [],
+   "areas": [
+    "Tecnologia e dados"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Adelaide",
+   "pais": "Austrália",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-03-16",
+   "data_fim": "2027-03-16",
+   "prazo": null,
+   "prazo_tipo": "inscrição (manifestação de interesse)",
+   "custo": "Gratuito",
+   "link": "https://events.humanitix.com/2027-sahmri-registry-centre-datathon",
+   "verificado_em": "2026-12-29",
+   "confianca": "media",
+   "obs": "Datathon de um dia, das 8h30 às 16h30, em que clínicos e cientistas de dados, inclusive em formação, trabalham em equipe sobre grandes registros desidentificados (diálise e transplante, UTI adulta e fratura de quadril). Vagas limitadas: a manifestação de interesse não garante a vaga, e os selecionados são avisados até 29/01/2027. A página não informa data limite para o formulário. Exige assinar termo de confidencialidade, participar de um webinar prévio e ficar o dia todo. Gratuito."
+  },
+  {
+   "titulo": "SISMID 2027 – Summer Institute in Statistics and Modeling in Infectious Diseases (Emory University)",
+   "titulo_curto": "SISMID 2027: estatística e modelagem de infecções",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "Emory University, Rollins School of Public Health",
+   "formacao": [],
+   "areas": [
+    "Epidemiologia e vigilância",
+    "Tecnologia e dados"
+   ],
+   "modalidade": "Híbrido",
+   "cidade": null,
+   "pais": "Estados Unidos",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-06-21",
+   "data_fim": "2027-07-23",
+   "prazo": null,
+   "prazo_tipo": "inscrição",
+   "custo": "Pago",
+   "link": "https://sismid.sph.emory.edu/",
+   "verificado_em": "2026-12-29",
+   "confianca": "media",
+   "obs": "Módulos de estatística e modelagem de doenças infecciosas. Datas provisórias: módulos on-line de 21/06/2027 a 25/06/2027 e presenciais de 12/07/2027 a 23/07/2027. O site será atualizado em janeiro de 2027, com abertura e prazos das inscrições. Em 2026, cada módulo custou de US$ 395 a 545 (on-line) e de US$ 595 a 895 (presencial), e houve bolsas que cobriam a taxa de pós-graduandos e pós-doutorandos, com candidatura a partir de 01/02/2026."
+  },
+  {
+   "titulo": "Grupo de Estudos R (R Study Group) – linguagem R para Saúde Pública (ProEpi)",
+   "titulo_curto": "Grupo de Estudos R para saúde pública (ProEpi)",
+   "tipo": "Curso/Certificação",
+   "nivel": "Curso",
+   "organizador": "ProEpi (Associação Brasileira de Profissionais de Epidemiologia de Campo)",
+   "formacao": [
+    "Graduação em andamento",
+    "Graduação concluída",
+    "Mestrado concluído",
+    "Doutorado concluído"
+   ],
+   "areas": [
+    "Tecnologia e dados",
+    "Epidemiologia e vigilância"
+   ],
+   "modalidade": "Online",
+   "cidade": null,
+   "pais": "Brasil",
+   "abrangencia": "Brasil",
+   "idioma": "Português",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": null,
+   "prazo_tipo": "Fluxo contínuo",
+   "custo": "Gratuito",
+   "certificado": true,
+   "link": "https://www.proepi.org.br/r-study-group/",
+   "verificado_em": "2026-12-29",
+   "confianca": "media",
+   "obs": "Encontros semanais ao vivo pelo Zoom, às quintas-feiras, para aprender R aplicado à saúde pública, com base no manual R for Epidemiologists. Gratuito e aberto a qualquer pessoa, sem exigir conhecimento prévio no ciclo básico. A inscrição é feita a cada encontro, na página do grupo. Certificado anual para quem tiver 70% de presença e concluir 3 dos 5 desafios do ano. As gravações saem no portal de sócios da ProEpi e, 90 dias depois, no YouTube."
   }
  ],
  "notas": [
