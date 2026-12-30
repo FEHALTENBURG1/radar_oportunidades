@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-29",
- "periodo_inicio": "2026-12-29",
- "periodo_fim": "2027-06-29",
+ "atualizado_em": "2026-12-30",
+ "periodo_inicio": "2026-12-30",
+ "periodo_fim": "2027-06-30",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -85,7 +85,7 @@
    "prazo_tipo": "submissão",
    "custo": "Pago",
    "link": "https://epiresearch.org/annual-meeting/abstract-submission/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-30",
    "confianca": "alta",
    "obs": "Resumo em inglês (máx. 2.000 caracteres), não pode derivar de artigo já publicado; janela de latebreakers de 13/02 a 03/03/2027 para pesquisa urgente."
   },
@@ -213,7 +213,7 @@
    "prazo_tipo": "submissão",
    "custo": "Não informado",
    "link": "https://www.jmir.org/announcements/645",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2026-12-30",
    "confianca": "alta",
    "obs": "Chamada temática de periódico aberta a pesquisadores, clínicos e tecnólogos, inclusive com versões ampliadas de trabalhos do MCBIOS 2026. Temas: IA em medicina, genômica computacional e oncologia de precisão, radiogenômica, descoberta e reposicionamento de fármacos, modelos de linguagem em genômica e dados clínicos, gêmeos digitais. Há taxa de publicação (APC), cujo valor a página não informa; desconto de 15% quando o primeiro, último ou correspondente autor é membro do MCBIOS. Prazo de 31/12/2026, conforme a página oficial (https://bioinform.jmir.org/announcements/645)."
   },
@@ -805,7 +805,7 @@
    "prazo_tipo": "Submissão de resumos; os late-breakers vão até 2027-03-03 e a inscrição abre em jan/2027",
    "custo": "Pago",
    "link": "https://epiresearch.org/annual-meeting/",
-   "verificado_em": "2026-12-03",
+   "verificado_em": "2026-12-30",
    "confianca": "alta",
    "obs": "As oficinas de 15/06 têm versões presencial e virtual; a página não diz se as sessões principais terão transmissão ao vivo."
   },
@@ -2585,7 +2585,7 @@
    "pais": "Brasil",
    "abrangencia": "Rio de Janeiro/RJ",
    "idioma": "Português",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-30",
    "titulo": "ENSP/Fiocruz – Disciplinas isoladas para candidatos externos do PPG em Epidemiologia em Saúde Pública (2º semestre e disciplinas de inverno 2027)",
    "titulo_curto": "Disciplinas isoladas em Epidemiologia, ENSP (inverno/2027)",
    "tipo": "Curso/Certificação",
@@ -2616,7 +2616,7 @@
    "pais": "Brasil",
    "abrangencia": "Rio de Janeiro/RJ",
    "idioma": "Português",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-30",
    "titulo": "Curso de Atualização em Análise Espacial e Geoprocessamento em Saúde (Icict/Fiocruz) – edição 2027",
    "titulo_curto": "Análise Espacial e Geoprocessamento em Saúde, Icict (2027)",
    "tipo": "Curso/Certificação",
@@ -2648,7 +2648,7 @@
    "pais": "Brasil",
    "abrangencia": "Rio de Janeiro/RJ",
    "idioma": "Português",
-   "verificado_em": "2026-12-04",
+   "verificado_em": "2026-12-30",
    "titulo": "Especialização em Entomologia Médica (IOC/Fiocruz) – turma 2027",
    "titulo_curto": "Especialização em Entomologia Médica, Fiocruz (2027)",
    "tipo": "Pós-graduação",
@@ -3515,7 +3515,7 @@
   },
   {
    "nivel": "Graduação ao pós-doutorado",
-   "verificado_em": "2026-12-27",
+   "verificado_em": "2026-12-30",
    "titulo": "International Conference on One Health 2027 (ICOH2027) – submissão de resumos",
    "titulo_curto": "ICOH2027, conferência de Saúde Única: resumos",
    "tipo": "Congresso/Evento",
@@ -3538,12 +3538,12 @@
    "idioma": "Inglês",
    "data_inicio": "2027-06-15",
    "data_fim": "2027-06-18",
-   "prazo": "2026-12-25",
-   "prazo_tipo": "submissão de resumos (encerrada)",
+   "prazo": "2027-01-15",
+   "prazo_tipo": "submissão de resumos (prorrogada)",
    "custo": "Pago",
    "link": "https://www.elsevier.com/events/conferences/all/international-conference-on-one-health",
    "confianca": "alta",
-   "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única. Coorganizado pela Elsevier e pela Shanghai Jiao Tong University, presencial. Notificação aos autores em 19/02/2027; inscrição de autores e inscrição antecipada até 19/03/2027; autores pagam taxa adicional por trabalho aceito além do primeiro. Valores não informados na página principal. A submissão de resumos encerrou em 25/12/2026, e a página oficial não informa prorrogação."
+   "obs": "Temas incluem zoonoses emergentes, resistência antimicrobiana, segurança dos alimentos, doenças vetoriais e IA para Saúde Única. Coorganizado pela Elsevier e pela Shanghai Jiao Tong University, presencial. Notificação aos autores em 19/02/2027; inscrição de autores e inscrição antecipada até 19/03/2027; autores pagam taxa adicional por trabalho aceito além do primeiro. Valores não informados na página principal. A submissão de resumos foi prorrogada até 15/01/2027, conforme a página de participação (https://www.elsevier.com/events/conferences/all/international-conference-on-one-health/participate)."
   },
   {
    "verificado_em": "2026-12-15",
@@ -9064,6 +9064,36 @@
    "verificado_em": "2026-12-29",
    "confianca": "media",
    "obs": "Requisito: experiência em emergências humanitárias, ou atuação presente ou futura em resposta a emergências. Curso em tempo integral, de 14/06/2027 a 25/06/2027, em espanhol, sobre avaliação e resposta de saúde pública em emergências, desastres, conflitos armados e migração. São 30 vagas para profissionais de saúde, epidemiologistas, gestores, engenheiros sanitários e ambientais, assessores jurídicos humanitários, docentes e técnicos de organismos internacionais. Candidatura pelo formulário até 31/01/2027, às 18h, com foto quadrada recente. Os selecionados pagam matrícula de US$ 775, não reembolsável. Certificado com 7 créditos da ENSAP. A convocatória indica Brasília como local, em parceria com o Departamento de Emergências em Saúde Pública do Ministério da Saúde, mas não informa o endereço; confirme com a coordenação (gmesasr15@gmail.com)."
+  },
+  {
+   "titulo": "European Master in Health Economics and Management (Eu-HEM), Erasmus Mundus, turma 2027",
+   "titulo_curto": "Mestrado Europeu em Economia e Gestão da Saúde, Eu-HEM",
+   "tipo": "Pós-graduação",
+   "nivel": "Mestrado acadêmico",
+   "organizador": "Consórcio Eu-HEM (Erasmus University Rotterdam, Universidade de Oslo, MCI Innsbruck e parceiros)",
+   "formacao": [
+    "Graduação concluída",
+    "Mestrado concluído",
+    "Doutorado concluído"
+   ],
+   "areas": [
+    "Gestão hospitalar",
+    "Saúde pública"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Innsbruck",
+   "pais": "Áustria",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": null,
+   "data_fim": null,
+   "prazo": "2027-04-11",
+   "prazo_tipo": "candidatura (entrada pela MCI Innsbruck)",
+   "custo": "Não informado",
+   "link": "https://www.eur.nl/en/master/european-master-health-economics-and-management/application",
+   "verificado_em": "2026-12-30",
+   "confianca": "media",
+   "obs": "Mestrado Erasmus Mundus em economia e gestão da saúde, com mobilidade entre universidades europeias. A entrada pela MCI Innsbruck aceita candidaturas de todos os estudantes até 11/04/2027, com nova data em 30/05/2027 se ainda houver vagas. O prazo da Universidade de Oslo para candidatos de fora da União Europeia terminou em 01/12/2026. Confira bolsas, custos e documentos no site do consórcio."
   }
  ],
  "notas": [
