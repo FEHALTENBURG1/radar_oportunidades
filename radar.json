@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-31",
- "periodo_inicio": "2026-12-31",
- "periodo_fim": "2027-06-30",
+ "atualizado_em": "2027-01-01",
+ "periodo_inicio": "2027-01-01",
+ "periodo_fim": "2027-07-01",
  "itens": [
   {
    "titulo": "HSIL Hackathon 2027 – Building High-Value Health Systems Leveraging AI (polo Brasília/Ministério da Saúde)",
@@ -193,31 +193,6 @@
    "obs": "Registro do resumo até 31/01/2027 e artigo completo até 07/02/2027 (AoE); aberto a qualquer pesquisador; perfil mais técnico (IA aplicada à medicina)."
   },
   {
-   "titulo": "JMIR Bioinformatics and Biotechnology – tema 'Bridging Data, AI, and Innovation to Transform Health'",
-   "titulo_curto": "JMIR Bioinformatics: chamada sobre dados e IA em saúde",
-   "tipo": "Chamada de trabalhos",
-   "organizador": "JMIR Publications",
-   "formacao": [],
-   "areas": [
-    "Tecnologia e dados",
-    "Inteligência em saúde"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": "Internacional",
-   "abrangencia": "Internacional",
-   "idioma": "Inglês",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-31",
-   "prazo_tipo": "submissão",
-   "custo": "Não informado",
-   "link": "https://www.jmir.org/announcements/645",
-   "verificado_em": "2026-12-30",
-   "confianca": "alta",
-   "obs": "Chamada temática de periódico aberta a pesquisadores, clínicos e tecnólogos, inclusive com versões ampliadas de trabalhos do MCBIOS 2026. Temas: IA em medicina, genômica computacional e oncologia de precisão, radiogenômica, descoberta e reposicionamento de fármacos, modelos de linguagem em genômica e dados clínicos, gêmeos digitais. Há taxa de publicação (APC), cujo valor a página não informa; desconto de 15% quando o primeiro, último ou correspondente autor é membro do MCBIOS. Prazo de 31/12/2026, conforme a página oficial (https://bioinform.jmir.org/announcements/645)."
-  },
-  {
    "titulo": "POSETTE 2027: An Event for Postgres – call for proposals",
    "titulo_curto": "POSETTE 2027: chamada de palestras sobre Postgres",
    "tipo": "Chamada de trabalhos",
@@ -242,7 +217,7 @@
    "prazo_tipo": "submissão",
    "custo": "Gratuito",
    "link": "https://sessionize.com/posette2027",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2027-01-01",
    "confianca": "alta",
    "obs": "Evento gratuito e virtual, com duas transmissões (Américas e EMEA/APAC); palestras pré-gravadas de 20 min ou relâmpago de 5 min sobre qualquer tema de Postgres (tema do ano: educação), em inglês, até 4 propostas por pessoa; aberto a qualquer pessoa. A chamada encerra às 23h59 (horário do Pacífico, UTC-8) de 03/01/2027."
   },
@@ -1758,37 +1733,6 @@
    "obs": "Turma 2027-2029. O prazo de 08/01/2027 (13h, horário da Europa Central) vale para quem disputa a bolsa Erasmus Mundus; autofinanciados podem se candidatar até 24/03/2027. A candidatura é em inglês, pelo eMundus, e exige comprovar a proficiência no idioma. Os mais bem classificados fazem entrevista online em 18/02/2027. Aberto a não europeus. A página não informa a data de início das aulas."
   },
   {
-   "titulo": "Erasmus Mundus Joint Master in Public Health in Disasters (PHID), intake 2027",
-   "titulo_curto": "Mestrado em Saúde Pública em Desastres, PHID (2027)",
-   "tipo": "Pós-graduação",
-   "nivel": "Mestrado acadêmico",
-   "organizador": "Universidad de Oviedo, Karolinska Institutet e University of Nicosia",
-   "formacao": [
-    "Graduação concluída",
-    "Mestrado concluído",
-    "Doutorado concluído"
-   ],
-   "areas": [
-    "Epidemiologia e vigilância",
-    "Inteligência em saúde",
-    "Saúde e clima"
-   ],
-   "modalidade": "Presencial",
-   "cidade": "Oviedo / Estocolmo / Nicósia",
-   "pais": "Espanha, Suécia, Chipre",
-   "abrangencia": "Internacional",
-   "idioma": "Inglês",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-31",
-   "prazo_tipo": "inscrição",
-   "custo": "Com bolsa",
-   "link": "https://masterpublichealthdisasters.eu/",
-   "verificado_em": "2026-12-28",
-   "confianca": "alta",
-   "obs": "Candidaturas de 01/10 a 31/12/2026. Pelo calendário do curso, a seleção começa no ano anterior ao início das aulas, e o 1º período vai de setembro a janeiro, na Universidad de Oviedo. Início previsto para setembro de 2027. Bolsa Erasmus Mundus de 1.400 euros por mês, por até 24 meses, só para tempo integral; há também isenções de mensalidade. Mensalidade de 4.500 euros por semestre para estudantes de fora da União Europeia (18.000 euros no total). Aceita candidatos autofinanciados. Formato: mobilidade entre Oviedo, Estocolmo e Nicósia."
-  },
-  {
    "titulo": "Erasmus Mundus Joint Master in Infectious Diseases and One Health (IDOH), intake 2027",
    "titulo_curto": "Mestrado em Doenças Infecciosas e One Health, IDOH (2027)",
    "tipo": "Pós-graduação",
@@ -1818,7 +1762,7 @@
    "link": "https://www.infectious-diseases-one-health.eu/",
    "verificado_em": "2026-12-03",
    "confianca": "alta",
-   "obs": "Portal aberto, com prazo até 15/01/2027. Mestrado de 2 anos. Valor e número de bolsas não estão confirmados na página principal (veja a aba Finances). Início previsto para setembro de 2027. Formato: mobilidade."
+   "obs": "Portal aberto, com prazo até 15/01/2027. Mestrado de 2 anos. Valor e número de bolsas não estão confirmados na página principal (veja a aba Finances). Início previsto para setembro de 2027. Formato: mobilidade. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "LSHTM Fund Scholarship 2027-28 (MSc presenciais em Londres)",
@@ -2911,7 +2855,7 @@
    "link": "https://www.saude.sp.gov.br/instituto-de-saude/formacao/mestrado-profissional/ingresso-e-regimento",
    "verificado_em": "2026-12-05",
    "confianca": "media",
-   "obs": "25 vagas para nível superior, inscrições de 01/12/2026 a 15/01/2027 e prova em 01/03/2027, segundo o agregador Atlas Público, que cita publicação no DOE-SP de 27/11/2026. O edital não foi encontrado em página oficial (saude.sp.gov.br ou DOE-SP); o único edital 2026/27 encontrado no site do Instituto de Saúde é o da especialização. Confira o edital no DOE-SP antes de se inscrever."
+   "obs": "25 vagas para nível superior, inscrições de 01/12/2026 a 15/01/2027 e prova em 01/03/2027, segundo o agregador Atlas Público, que cita publicação no DOE-SP de 27/11/2026. O edital não foi encontrado em página oficial (saude.sp.gov.br ou DOE-SP); o único edital 2026/27 encontrado no site do Instituto de Saúde é o da especialização. Confira o edital no DOE-SP antes de se inscrever. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "Doutorado e Doutorado Direto em Saúde Global e Sustentabilidade – FSP-USP (ciclo 2027)",
@@ -3423,7 +3367,7 @@
    "link": "https://oportunidades.fapesp.br/metagenomica-aplicada-no-contexto-da-saude-nica-integrando-a-descoberta-de-virus-a-saude-publica/10051/",
    "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. O prazo consta na lista oficial de oportunidades da FAPESP; confira os demais dados na página da vaga. Alerta: página não verificável em 2026-12-31"
+   "obs": "Requisito: formação em biologia e experiência de bancada. Treinamento Técnico IV em laboratório; exige graduação em Biologia, Biomedicina, Biotecnologia, Farmácia ou afins e 2 anos de experiência após a graduação ou mestrado na área. O prazo consta na lista oficial de oportunidades da FAPESP; confira os demais dados na página da vaga. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "Doutorado em Saúde Coletiva – FCM Santa Casa de São Paulo (processo seletivo 2027)",
@@ -4032,7 +3976,7 @@
   },
   {
    "nivel": "Profissionais e pós-graduandos",
-   "verificado_em": "2026-12-31",
+   "verificado_em": "2027-01-01",
    "titulo": "OMI-Pasteur Course: Pandémies – origine, réponse et préparation (2027)",
    "titulo_curto": "Curso Pandemias, Institut Pasteur e OMI (2027)",
    "tipo": "Curso/Certificação",
@@ -4058,7 +4002,7 @@
    "custo": "Com bolsa",
    "link": "https://www.pasteur.fr/fr/nous-connaitre/nos-missions/lenseignement/formations/cours-pasteur/omi-pasteur-course-pandemies-origine-reponse-et-preparation",
    "confianca": "media",
-   "obs": "Curso sobre emergência de doenças infecciosas e preparação para pandemias, em inglês, com 36 vagas; a OMI cobre alimentação, hospedagem no local e custos associados (inscrição, estada e viagem acima de 380 dólares). O local aparece de forma contraditória na página (OMI-México e château Arenberg), que indica ainda '4 dias' para um curso de 8 a 10/03/2027. Candidatos da Rede Pasteur enviam CV e carta a p4p@pasteur.fr; os demais escrevem para smsi@openmedicalinstitute.org. O prazo de 31/12/2026 consta na página oficial."
+   "obs": "Curso sobre emergência de doenças infecciosas e preparação para pandemias, em inglês, com 36 vagas; a OMI cobre alimentação, hospedagem no local e custos associados (inscrição, estada e viagem acima de 380 dólares). O local aparece de forma contraditória na página (OMI-México e château Arenberg), que indica ainda '4 dias' para um curso de 8 a 10/03/2027. Candidatos da Rede Pasteur enviam CV e carta a p4p@pasteur.fr; os demais escrevem para smsi@openmedicalinstitute.org. O prazo de 31/12/2026 consta na página oficial. Candidaturas encerradas em 31/12/2026, sem prorrogação anunciada."
   },
   {
    "nivel": "Pesquisadores",
@@ -4556,9 +4500,9 @@
    "prazo_tipo": "Candidatura (até a meia-noite, horário da costa leste dos EUA)",
    "custo": "Não informado",
    "link": "https://hsph.harvard.edu/fellowship-special-program/takemi/apply-to-the-program/",
-   "verificado_em": "2026-12-31",
+   "verificado_em": "2027-01-01",
    "confianca": "alta",
-   "obs": "Requisito: pós-graduação concluída, publicações em periódicos internacionais e experiência de pesquisa e liderança (meio de carreira), com proficiência em inglês. Programa de 11 meses a partir de 01/08/2027. O programa não oferece financiamento: o bolsista precisa comprovar ao menos US$ 36.410 por ano para o visto J-1, e a página estima custo real de US$ 60 mil a 77 mil no ano, além de seguro-saúde obrigatório."
+   "obs": "Requisito: pós-graduação concluída, publicações em periódicos internacionais e experiência de pesquisa e liderança (meio de carreira), com proficiência em inglês. Programa de 11 meses a partir de 01/08/2027. O programa não oferece financiamento: o bolsista precisa comprovar ao menos US$ 36.410 por ano para o visto J-1, e a página estima custo real de US$ 60 mil a 77 mil no ano, além de seguro-saúde obrigatório. Candidaturas encerradas em 31/12/2026, sem prorrogação anunciada."
   },
   {
    "titulo": "Especialização em Prevenção da Violência contra as Mulheres e Meninas: Gênero, Masculinidades e Territórios (EAD) – turma 2027",
@@ -4773,7 +4717,7 @@
    "carga_horaria": null,
    "certificado": true,
    "link": "https://www.itg.be/en/study/courses/master-msc-in-public-health-orientation-health-systems-and-disease-control/2027-2028",
-   "verificado_em": "2026-12-05",
+   "verificado_em": "2027-01-01",
    "confianca": "alta",
    "obs": "Requisito: graduação em ciências da saúde ou área afim (outras áreas com experiência em saúde pública) e alguma experiência profissional em saúde pública, além de inglês; anuidade de € 17.325 para quem não é do EEE; curso de 06/09/2027 a 06/07/2028."
   },
@@ -5469,7 +5413,7 @@
    "prazo_tipo": "Candidatura (até 23h59, horário da costa leste dos EUA)",
    "custo": "Com bolsa",
    "link": "https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/",
-   "verificado_em": "2026-12-23",
+   "verificado_em": "2027-01-01",
    "confianca": "alta",
    "obs": "Requisito: título de doutor ou equivalente obtido entre maio de 2022 e agosto de 2027 e compromisso de um docente de Harvard (professor assistente, associado ou titular) como mentor, com carta de apoio. Pesquisa em mudança do clima e saúde humana; US$ 90 mil por ano, por dois anos, com residência na região de Boston e dedicação mínima de 75%; início em 01/09/2027. Estrangeiros podem concorrer se puderem obter visto J-1. A outra bolsa Burke (Global Health) é restrita a docentes de Harvard. O prazo de 03/01/2027 consta na seção geral das bolsas Burke da página oficial, consultada em 23/12/2026."
   },
@@ -5495,7 +5439,7 @@
    "link": "https://revistas.usp.br/sausoc/en/announcement/view/2171",
    "verificado_em": "2026-12-26",
    "confianca": "alta",
-   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: página não verificável em 2026-12-25."
+   "obs": "Artigos com análise crítica de políticas, práticas, formação, cuidado e gestão em saúde bucal no SUS, em diálogo com as ciências sociais e a saúde coletiva. O prazo de 31/12/2026 consta na página da chamada. Confira normas e eventuais taxas antes de submeter. Alerta: possível prorrogação não verificada em 2027-01-01"
   },
   {
    "titulo": "Programa de Aperfeiçoamento em Saúde Digital II (UNA-SUS/UFMA)",
@@ -5845,13 +5789,13 @@
    "idioma": "Inglês",
    "data_inicio": null,
    "data_fim": null,
-   "prazo": "2026-12-31",
-   "prazo_tipo": "submissão de artigos",
+   "prazo": "2027-01-30",
+   "prazo_tipo": "submissão de artigos (prorrogada)",
    "custo": "Pago",
    "link": "https://www.ssph-journal.org/research-topics/32/artificial-intelligence-ai-and-public-health",
-   "verificado_em": "2026-12-24",
+   "verificado_em": "2027-01-01",
    "confianca": "alta",
-   "obs": "Revista de acesso aberto com taxa de publicação; há desconto para primeiros autores de países de baixa e média renda."
+   "obs": "Revista de acesso aberto com taxa de publicação; há desconto para primeiros autores de países de baixa e média renda. Submissão de artigos prorrogada até 30/01/2027; o prazo anterior era 31/12/2026."
   },
   {
    "titulo": "Journal of Medical Internet Research – número temático \"Digital Inclusion in the Global South\"",
@@ -5877,31 +5821,6 @@
    "verificado_em": "2026-12-15",
    "confianca": "alta",
    "obs": "Inclusão digital no Sul Global: medição de acesso e uso, desigualdade de gênero e ferramentas digitais nos sistemas de saúde. Revista de acesso aberto; conferir a taxa de publicação antes de submeter."
-  },
-  {
-   "titulo": "Journal of Medical Internet Research – número temático \"Navigating AI-Enabled Uncertainty\"",
-   "titulo_curto": "JMIR: número sobre IA e incerteza na saúde digital",
-   "tipo": "Chamada de trabalhos",
-   "organizador": "JMIR Publications",
-   "formacao": [],
-   "areas": [
-    "Tecnologia e dados",
-    "Gestão hospitalar"
-   ],
-   "modalidade": "Online",
-   "cidade": null,
-   "pais": null,
-   "abrangencia": "Internacional",
-   "idioma": "Inglês",
-   "data_inicio": null,
-   "data_fim": null,
-   "prazo": "2026-12-31",
-   "prazo_tipo": "submissão de artigos",
-   "custo": "Não informado",
-   "link": "https://www.jmir.org/announcements/619",
-   "verificado_em": "2026-12-24",
-   "confianca": "alta",
-   "obs": "Implicações estratégicas da IA para a gestão da saúde digital. A página não informa o valor da taxa de publicação; conferir antes de submeter."
   },
   {
    "titulo": "Online Journal of Public Health Informatics – chamada sobre IA na informática em saúde pública",
@@ -6002,7 +5921,7 @@
    "link": "https://callforpapers.taylorandfrancis.com/special_issues/jors-or-ai-healthcare/",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Pesquisa operacional e IA no planejamento e na oferta de serviços de saúde: fluxo de pacientes, escalas, apoio à decisão e gêmeos digitais. Primeiras decisões previstas para abril de 2027."
+   "obs": "Pesquisa operacional e IA no planejamento e na oferta de serviços de saúde: fluxo de pacientes, escalas, apoio à decisão e gêmeos digitais. Primeiras decisões previstas para abril de 2027. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "BMC Public Health – coleção \"Digital exclusion and health equity\"",
@@ -6079,7 +5998,7 @@
    "link": "https://www.faperj.br/?id=1167.7.4",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Requisito: doutorado obtido até 03/12/2021 e atuação no estado do Rio de Janeiro. Todas as áreas do conhecimento. Até 44 bolsas de R$ 6.500,00 por mês, por 12 meses, com uma renovação possível. O pedido depende de orientador com bolsa de produtividade do CNPq ou Cientista/Jovem Cientista do Nosso Estado, em programa com conceito CAPES 4 a 7. Vínculo empregatício é vedado, com exceções limitadas a 20 h semanais. Submissão pelo SisFAPERJ. Alerta: página não verificável em 2026-12-31"
+   "obs": "Requisito: doutorado obtido até 03/12/2021 e atuação no estado do Rio de Janeiro. Todas as áreas do conhecimento. Até 44 bolsas de R$ 6.500,00 por mês, por 12 meses, com uma renovação possível. O pedido depende de orientador com bolsa de produtividade do CNPq ou Cientista/Jovem Cientista do Nosso Estado, em programa com conceito CAPES 4 a 7. Vínculo empregatício é vedado, com exceções limitadas a 20 h semanais. Submissão pelo SisFAPERJ. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "Bolsa de Pós-Doutorado em Judicialização da Saúde – CEDATS (FGV Direito SP)",
@@ -6464,7 +6383,7 @@
    "link": "https://www.icwsm.org/2027/submit/",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Última rodada da edição, de interesse para infodemiologia e vigilância digital. Propostas de workshops vencem em 22/01/2027. A página não informa as datas completas da conferência, apenas o dia de workshops em 15/06/2027, ainda provisório."
+   "obs": "Última rodada da edição, de interesse para infodemiologia e vigilância digital. Propostas de workshops vencem em 22/01/2027. A página não informa as datas completas da conferência, apenas o dia de workshops em 15/06/2027, ainda provisório. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "SHI 2027 – 19ª Conferência Escandinava de Informática em Saúde: chamada de trabalhos",
@@ -7314,7 +7233,7 @@
    "link": "https://www.frontiersin.org/research-topics/82711/from-data-to-action-population-level-prevention-and-control-of-communicable-diseases",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2026-12-31"
+   "obs": "Trata da coleta, qualidade, governança e uso de dados na prevenção e no controle de doenças transmissíveis, com sistemas de vigilância, detecção de surtos e dados FAIR. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "Frontiers in Public Health – tema \"Harnessing Digital Health Technologies to Strengthen Health Systems, Improve Population Health Outcomes, and Advance Universal Health Coverage in Low- and Middle-Income Countries\"",
@@ -7339,7 +7258,7 @@
    "link": "https://www.frontiersin.org/research-topics/83292/harnessing-digital-health-technologies-to-strengthen-health-systems-improve-population-health-outcomes-and-advance-universal-health-coverage-in-low--and-middle-income-countries",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Voltado a países de baixa e média renda: saúde móvel, IA em diagnóstico e vigilância, telessaúde, sistemas e governança de dados e equidade digital. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor."
+   "obs": "Voltado a países de baixa e média renda: saúde móvel, IA em diagnóstico e vigilância, telessaúde, sistemas e governança de dados e equidade digital. Os artigos aceitos estão sujeitos a taxa de publicação, cobrada de autores, instituições ou financiadores; a página não informa o valor. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "Frontiers in Public Health – tema \"AI and Digital Public Infrastructure for Public Health Resilience\"",
@@ -7490,7 +7409,7 @@
    "link": "https://periodicos.ufpe.br/revistas/revistaenfermagem/announcement/view/1000",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-31"
+   "obs": "Aceita manuscritos originais e revisões de escopo ou sistemáticas, em quatro eixos, entre eles políticas públicas e equidade, tecnologias e saúde do trabalhador. A carta ao editor deve indicar a chamada especial e o eixo temático. A chamada não menciona taxas. Alerta: possível prorrogação não verificada em 2027-01-01"
   },
   {
    "titulo": "RBEST – dossiê \"Riscos psicossociais e saúde do trabalhador\"",
@@ -7514,7 +7433,7 @@
    "link": "https://econtents.sbu.unicamp.br/inpec/index.php/rbest/announcement/view/188",
    "verificado_em": "2026-12-15",
    "confianca": "alta",
-   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: página não verificável em 2026-12-31"
+   "obs": "Recebe artigos teóricos e empíricos sobre saúde ocupacional e riscos psicossociais na América Latina, inclusive teletrabalho, plataformas digitais, informalidade e saúde mental. A chamada não menciona taxas. Alerta: possível prorrogação não verificada em 2027-01-01"
   },
   {
    "titulo": "Revista Psicologia e Saúde – dossiê \"Saúde Coletiva, Bem-viver e Saberes Tradicionais: diálogos para imaginar outros mundos possíveis\"",
@@ -8823,7 +8742,7 @@
    "link": "https://oportunidades.fapesp.br/acordos-de-cooperacao---cnpq---conselho-nacional-de-desenvolvimento-cientifico-e-tecnologico---pronex---projeto-de-pesquisa---tematico---redes-de-excelencia-em-temas-estrategicos---chamada-de-propostas-2026/10145/",
    "verificado_em": "2026-12-23",
    "confianca": "media",
-   "obs": "Requisito: título de doutor. O projeto vai desenvolver e validar algoritmos de aprendizado de máquina para prever desfechos adversos em estudos de coorte, com dados genômicos. Faz parte das Redes de Excelência em Temas Estratégicos (PRONEX). O prazo consta na lista oficial de oportunidades da FAPESP; confira na página da vaga os demais requisitos, o valor da bolsa e como se inscrever."
+   "obs": "Requisito: título de doutor. O projeto vai desenvolver e validar algoritmos de aprendizado de máquina para prever desfechos adversos em estudos de coorte, com dados genômicos. Faz parte das Redes de Excelência em Temas Estratégicos (PRONEX). O prazo consta na lista oficial de oportunidades da FAPESP; confira na página da vaga os demais requisitos, o valor da bolsa e como se inscrever. Alerta: página não verificável em 2027-01-01"
   },
   {
    "titulo": "XLV Reunión Anual de la Sociedad Española de Epidemiología (SEE) y XXII Congresso da Associação Portuguesa de Epidemiologia (APE)",
@@ -9145,6 +9064,35 @@
    "verificado_em": "2026-12-31",
    "confianca": "alta",
    "obs": "Aberta a pesquisadores de todas as disciplinas, sem exigir vínculo com a EUPeace; doutorandos e pesquisadores em início de carreira são incentivados. Resumo curto em inglês, com até 300 palavras, enviado pelo formulário on-line indicado na chamada. A página não informa taxa de inscrição."
+  },
+  {
+   "titulo": "Mayo Clinic Datathon and Data Summit 2027",
+   "titulo_curto": "Mayo Clinic Datathon 2027, Jacksonville",
+   "tipo": "Hackathon/Desafio",
+   "organizador": "Mayo Clinic (Educação Continuada)",
+   "formacao": [
+    "Graduação em andamento",
+    "Graduação concluída",
+    "Mestrado concluído",
+    "Doutorado concluído"
+   ],
+   "areas": [
+    "Tecnologia e dados"
+   ],
+   "modalidade": "Presencial",
+   "cidade": "Jacksonville",
+   "pais": "Estados Unidos",
+   "abrangencia": "Internacional",
+   "idioma": "Inglês",
+   "data_inicio": "2027-04-01",
+   "data_fim": "2027-04-04",
+   "prazo": null,
+   "prazo_tipo": "inscrição",
+   "custo": "Pago",
+   "link": "https://ce.mayo.edu/content/mayo-clinic-datathon-and-data-summit-2027",
+   "verificado_em": "2027-01-01",
+   "confianca": "media",
+   "obs": "Equipes aplicam IA e análise de dados a problemas reais de saúde, com bases de dados reais. Aberto a profissionais de saúde, pesquisadores, cientistas de dados, engenheiros, gestores, residentes e estudantes. Pré-curso de IA em medicina em 01/04/2027 e datathon de 02 a 04/04/2027, só presencial. Limite de 100 participantes; a página não informa data final de inscrição e recomenda inscrever-se cedo. Taxa de US$ 150 para estudantes e residentes, US$ 250 para enfermeiros, US$ 500 para outros profissionais de saúde e US$ 750 para médicos e doutores; pré-curso de US$ 500."
   }
  ],
  "notas": [
